@@ -831,8 +831,8 @@ msgstr "<div id=\\\"item-prices-container\\\"></div>"
 
 #. Content of the 'uom_help_html' (HTML) field in DocType 'Item'
 #: erpnext/stock/doctype/item/item.json:1085
-msgid "<div style=\"margin-bottom:10px; color: var(--gray-500) !important;\">Define alternate units for this item. Eg: 1 Box = 12 Nos, set conversion factor as 12. (Will also apply for variants) <a href=\"https://docs.frappe.io/erpnext/uom\" target=\"_blank\">Learn more &#8594;</a></div>"
-msgstr "<div style=\"margin-bottom:10px; color: var(--gray-500) !important;\">Xác định các đơn vị thay thế cho mặt hàng này. Ví dụ: 1 Hộp = 12 Cái, đặt hệ số chuyển đổi là 12. (Cũng sẽ áp dụng cho các biến thể) <a href=\"https://docs.frappe.io/erpnext/uom\" target=\"_blank\">Tìm hiểu thêm &#8594;</a></div>"
+msgid "<div style=\"margin-bottom:10px; color: var(--gray-500) !important;\">Define alternate units for this item. Eg: 1 Box = 12 Nos, set conversion factor as 12. (Will also apply for variants)</div>"
+msgstr "<div style=\"margin-bottom:10px; color: var(--gray-500) !important;\">Xác định các đơn vị thay thế cho mặt hàng này. Ví dụ: 1 Hộp = 12 Cái, đặt hệ số chuyển đổi là 12. (Cũng sẽ áp dụng cho các biến thể)</div>"
 
 #. Content of the 'settings' (HTML) field in DocType 'Cheque Print Template'
 #: erpnext/accounts/doctype/cheque_print_template/cheque_print_template.json:56
@@ -1163,8 +1163,8 @@ msgstr "Phiếu đóng gói chỉ có thể được tạo cho Phiếu giao hàn
 
 #: erpnext/accounts/services/gl_validator.py:127
 #, python-brace-format
-msgid "A Period Closing Voucher is already submitted and an Opening Entry can no longer be created. {0} to learn more."
-msgstr "Chứng từ khóa sổ kỳ đã được gửi và không thể tạo Bút toán đầu kỳ nữa. {0} để tìm hiểu thêm."
+msgid "A Period Closing Voucher is already submitted and an Opening Entry can no longer be created."
+msgstr "Chứng từ khóa sổ kỳ đã được gửi và không thể tạo Bút toán đầu kỳ nữa."
 
 #: erpnext/accounts/doctype/process_period_closing_voucher/process_period_closing_voucher.py:51
 #, python-brace-format
@@ -1227,13 +1227,13 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Add a supplier'
 #: erpnext/buying/onboarding_step/create_supplier/create_supplier.json:5
-msgid "A business or person you buy from. See [Supplier](https://docs.frappe.io/erpnext/user/manual/en/supplier)."
-msgstr "Doanh nghiệp hoặc cá nhân mà quý vị mua hàng. Xem [Nhà cung cấp](https://docs.frappe.io/erpnext/user/manual/en/supplier)."
+msgid "A business or person you buy from."
+msgstr "Doanh nghiệp hoặc cá nhân mà quý vị mua hàng."
 
 #. Description of the Onboarding Step 'Add a customer'
 #: erpnext/selling/onboarding_step/create_customer/create_customer.json:5
-msgid "A business or person you sell to. See [Customer](https://docs.frappe.io/erpnext/user/manual/en/customer)."
-msgstr "Doanh nghiệp hoặc cá nhân mà quý vị bán hàng cho. Xem [Khách hàng](https://docs.frappe.io/erpnext/user/manual/en/customer)."
+msgid "A business or person you sell to."
+msgstr "Doanh nghiệp hoặc cá nhân mà quý vị bán hàng cho."
 
 #: erpnext/public/js/sales_order_proforma.js:312
 msgid "A cancelled Proforma Invoice cannot be emailed."
@@ -1579,8 +1579,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Add an item you sell'
 #: erpnext/selling/onboarding_step/create_selling_item/create_selling_item.json:5
-msgid "A product or a service you sell. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item)."
-msgstr "Sản phẩm hoặc dịch vụ quý vị bán. Xem [Mặt hàng](https://docs.frappe.io/erpnext/user/manual/en/item)."
+msgid "A product or a service you sell."
+msgstr "Sản phẩm hoặc dịch vụ quý vị bán."
 
 #. Description of a DocType
 #: erpnext/stock/doctype/item/item.json:7
@@ -3209,7 +3209,7 @@ msgstr "Các hành động đã thực hiện"
 msgid "Activate Serial / Batch No for Item"
 msgstr "Kích hoạt Số Serial / Lô cho Mặt hàng"
 
-#. Label of a number card in the ERPNext Settings Workspace
+#. Label of a number card in the ClickNBalance Settings Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:27
 msgid "Active Customers"
 msgstr "Khách hàng đang hoạt động"
@@ -3223,7 +3223,7 @@ msgstr "Cơ hội đang hoạt động"
 msgid "Active Status"
 msgstr "Trạng thái Hoạt động"
 
-#. Label of a number card in the ERPNext Settings Workspace
+#. Label of a number card in the ClickNBalance Settings Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:31
 msgid "Active Suppliers"
 msgstr "Nhà cung cấp đang hoạt động"
@@ -6435,13 +6435,13 @@ msgstr "Cần một trong các bộ lọc sau: kho, Mã mặt hàng, Nhóm mặt
 
 #. Description of the Onboarding Step 'Start a project'
 #: erpnext/projects/onboarding_step/create_project/create_project.json:5
-msgid "Anything with a start and an end: a client job, an installation, an internal initiative. See [Project](https://docs.frappe.io/erpnext/user/manual/en/project)."
-msgstr "Bất cứ việc gì có điểm bắt đầu và kết thúc: công việc cho khách hàng, lắp đặt, sáng kiến nội bộ. Xem [Dự án](https://docs.frappe.io/erpnext/user/manual/en/project)."
+msgid "Anything with a start and an end: a client job, an installation, an internal initiative."
+msgstr "Bất cứ việc gì có điểm bắt đầu và kết thúc: công việc cho khách hàng, lắp đặt, sáng kiến nội bộ."
 
 #. Description of the Onboarding Step 'Add an item you stock'
 #: erpnext/stock/onboarding_step/create_item/create_item.json:5
-msgid "Anything you keep on shelves and count. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item)."
-msgstr "Bất cứ thứ gì bạn để trên kệ và đếm. Xem [Mặt hàng](https://docs.frappe.io/erpnext/user/manual/en/item)."
+msgid "Anything you keep on shelves and count."
+msgstr "Bất cứ thứ gì bạn để trên kệ và đếm."
 
 #: erpnext/setup/setup_wizard/data/industry_type.txt:6
 msgid "Apparel & Accessories"
@@ -7736,8 +7736,8 @@ msgstr "Tài sản {assets_link} đã được tạo cho {item_code}"
 
 #. Description of the Onboarding Step 'Know what you own and owe'
 #: erpnext/accounts/onboarding_step/view_balance_sheet/view_balance_sheet.json:5
-msgid "Assets, liabilities and equity on any date, straight from your ledger. See [Balance Sheet](https://docs.frappe.io/erpnext/user/manual/en/balance-sheet)."
-msgstr "Tài sản, nợ phải trả và vốn chủ sở hữu tại bất kỳ ngày nào, lấy trực tiếp từ sổ cái của bạn. Xem [Bảng cân đối kế toán](https://docs.frappe.io/erpnext/user/manual/en/balance-sheet)."
+msgid "Assets, liabilities and equity on any date, straight from your ledger."
+msgstr "Tài sản, nợ phải trả và vốn chủ sở hữu tại bất kỳ ngày nào, lấy trực tiếp từ sổ cái của bạn."
 
 #. Description of a report in the Onboarding Step 'Know what you own and owe'
 #: erpnext/accounts/onboarding_step/view_balance_sheet/view_balance_sheet.json:18
@@ -10118,8 +10118,8 @@ msgstr "Hóa đơn vật liệu"
 
 #. Description of the Onboarding Step 'Send your first invoice'
 #: erpnext/selling/onboarding_step/create_sales_invoice/create_sales_invoice.json:5
-msgid "Bill your customer for the item. Submit it, then use **Print** to see it on paper or send it as a PDF. See [Sales Invoice](https://docs.frappe.io/erpnext/user/manual/en/sales-invoice)."
-msgstr "Lập hóa đơn cho khách hàng của bạn về mặt hàng này. Gửi hóa đơn, sau đó dùng **In** để xem trên giấy hoặc gửi dưới dạng PDF. Xem [Hóa đơn bán hàng](https://docs.frappe.io/erpnext/user/manual/en/sales-invoice)."
+msgid "Bill your customer for the item. Submit it, then use **Print** to see it on paper or send it as a PDF."
+msgstr "Lập hóa đơn cho khách hàng của bạn về mặt hàng này. Gửi hóa đơn, sau đó dùng **In** để xem trên giấy hoặc gửi dưới dạng PDF."
 
 #: erpnext/public/js/project_overview.js:302
 msgid "Billable time not invoiced"
@@ -11211,8 +11211,8 @@ msgid "By Workstation"
 msgstr "Theo trạm làm việc"
 
 #: erpnext/buying/doctype/buying_settings/buying_settings.js:62
-msgid "By default, the Supplier Name is set as per the Supplier Name entered. If you want Suppliers to be named by a <a href='https://docs.erpnext.com/docs/user/manual/en/setting-up/settings/naming-series' target='_blank'>Naming Series</a> choose the 'Naming Series' option."
-msgstr "Theo mặc định, Tên Nhà cung cấp được đặt theo Tên Nhà cung cấp đã nhập. Nếu bạn muốn Nhà cung cấp được đặt tên theo <a href='https://docs.erpnext.com/docs/user/manual/en/setting-up/settings/naming-series' target='_blank'>Chuỗi đặt tên</a>, hãy chọn tùy chọn 'Chuỗi đặt tên'."
+msgid "By default, the Supplier Name is set as per the Supplier Name entered. If you want Suppliers to be named by a Naming Series choose the 'Naming Series' option."
+msgstr "Theo mặc định, Tên Nhà cung cấp được đặt theo Tên Nhà cung cấp đã nhập. Nếu bạn muốn Nhà cung cấp được đặt tên theo Chuỗi đặt tên, hãy chọn tùy chọn 'Chuỗi đặt tên'."
 
 #: islands/src/project_costing/components/CostBreakdown.vue:20
 #: islands/src/project_costing/components/CostTrend.vue:22
@@ -14549,8 +14549,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Review how a goal is going'
 #: erpnext/quality_management/onboarding_step/create_quality_review/create_quality_review.json:5
-msgid "Compare the results against the goal, and decide what to change. See [Quality Management](https://docs.frappe.io/erpnext/user/manual/en/quality-management)."
-msgstr "So sánh kết quả với mục tiêu và quyết định những gì cần thay đổi. Xem [Quản lý Chất lượng](https://docs.frappe.io/erpnext/user/manual/en/quality-management)."
+msgid "Compare the results against the goal, and decide what to change."
+msgstr "So sánh kết quả với mục tiêu và quyết định những gì cần thay đổi."
 
 #: erpnext/manufacturing/doctype/bom_creator/bom_creator.js:100
 msgid "Compare with Previous Revision"
@@ -14809,8 +14809,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Set up an asset category'
 #: erpnext/assets/onboarding_step/create_asset_category/create_asset_category.json:5
-msgid "Computers, vehicles, furniture: how each kind depreciates, and which accounts it posts to. See [Asset Category](https://docs.frappe.io/erpnext/user/manual/en/asset-category)."
-msgstr "Máy tính, phương tiện, nội thất: cách mỗi loại được khấu hao và các tài khoản mà nó hạch toán vào. Xem [Danh mục Tài sản](https://docs.frappe.io/erpnext/user/manual/en/asset-category)."
+msgid "Computers, vehicles, furniture: how each kind depreciates, and which accounts it posts to."
+msgstr "Máy tính, phương tiện, nội thất: cách mỗi loại được khấu hao và các tài khoản mà nó hạch toán vào."
 
 #. Label of the condition (Code) field in DocType 'Inventory Dimension'
 #: erpnext/stock/doctype/inventory_dimension/inventory_dimension.json:89
@@ -14888,8 +14888,8 @@ msgstr "Xác nhận trước khi đặt lại ngày hạch toán"
 
 #. Description of the Onboarding Step 'Confirm a sales order'
 #: erpnext/selling/onboarding_step/create_sales_order/create_sales_order.json:5
-msgid "Confirm what the customer ordered and when it is due. Deliver and invoice from the order itself. See [Sales Order](https://docs.frappe.io/erpnext/user/manual/en/sales-order)."
-msgstr "Xác nhận khách hàng đã đặt những gì và thời hạn giao hàng. Giao hàng và xuất hóa đơn trực tiếp từ chính đơn hàng. Xem [Đơn bán hàng](https://docs.frappe.io/erpnext/user/manual/en/sales-order)."
+msgid "Confirm what the customer ordered and when it is due. Deliver and invoice from the order itself."
+msgstr "Xác nhận khách hàng đã đặt những gì và thời hạn giao hàng. Giao hàng và xuất hóa đơn trực tiếp từ chính đơn hàng."
 
 #. Label of the final_confirmation_date (Date) field in DocType 'Employee'
 #: erpnext/setup/doctype/employee/employee.json:326
@@ -18800,8 +18800,8 @@ msgstr "Con nợ"
 
 #. Description of the Onboarding Step 'Plan a work order'
 #: erpnext/manufacturing/onboarding_step/create_work_order/create_work_order.json:5
-msgid "Decide how many to make. The raw materials you need are worked out from the BOM. See [Work Order](https://docs.frappe.io/erpnext/user/manual/en/work-order)."
-msgstr "Quyết định số lượng cần sản xuất. Nguyên vật liệu cần thiết được tính toán từ BOM. Xem [Lệnh sản xuất](https://docs.frappe.io/erpnext/user/manual/en/work-order)."
+msgid "Decide how many to make. The raw materials you need are worked out from the BOM."
+msgstr "Quyết định số lượng cần sản xuất. Nguyên vật liệu cần thiết được tính toán từ BOM."
 
 #. Title of an Onboarding Step
 #: erpnext/quality_management/onboarding_step/create_quality_inspection_template/create_quality_inspection_template.json:19
@@ -20283,8 +20283,8 @@ msgstr "Khấu hao đã loại bỏ qua đảo"
 
 #. Description of the Onboarding Step 'Check its depreciation'
 #: erpnext/assets/onboarding_step/view_asset_depreciation/view_asset_depreciation.json:5
-msgid "Depreciation is posted on schedule, asset by asset, without a journal entry from you. See [Depreciation](https://docs.frappe.io/erpnext/user/manual/en/asset-depreciation)."
-msgstr "Khấu hao được ghi sổ theo lịch trình, từng tài sản một, mà không cần bút toán nhật ký từ phía bạn. Xem [Khấu hao](https://docs.frappe.io/erpnext/user/manual/en/asset-depreciation)."
+msgid "Depreciation is posted on schedule, asset by asset, without a journal entry from you."
+msgstr "Khấu hao được ghi sổ theo lịch trình, từng tài sản một, mà không cần bút toán nhật ký từ phía bạn."
 
 #. Label of the description_rules (Table) field in DocType 'Bank Transaction
 #. Rule'
@@ -21946,8 +21946,8 @@ msgstr "EMU của dòng điện"
 #. Label of a Desktop Icon
 #: erpnext/desktop_icon/erpnext.json:9
 #: erpnext/public/js/shop_floor/shop_floor.js:105
-msgid "ERPNext"
-msgstr "ERPNext"
+msgid "ClickNBalance"
+msgstr "ClickNBalance"
 
 #. Label of a Desktop Icon
 #. Name of a Workspace
@@ -21955,18 +21955,18 @@ msgstr "ERPNext"
 #: erpnext/desktop_icon/erpnext_settings.json:10
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:19
 #: erpnext/workspace_sidebar/erpnext_settings.json:243
-msgid "ERPNext Settings"
-msgstr "Cài đặt ERPNext"
+msgid "ClickNBalance Settings"
+msgstr "Cài đặt ClickNBalance"
 
 #. Label of the user_id (Data) field in DocType 'Employee Group Table'
 #: erpnext/setup/doctype/employee_group_table/employee_group_table.json:32
-msgid "ERPNext User ID"
-msgstr "ID người dùng ERPNext"
+msgid "User ID"
+msgstr "ID người dùng "
 
 #. Description of the 'Maintain Stock' (Check) field in DocType 'Item'
 #: erpnext/stock/doctype/item/item.json:244
-msgid "ERPNext will make a stock ledger entry for each transaction of this item. Keep unchecked for non-stock or service items."
-msgstr "ERPNext sẽ tạo một Bút toán sổ tồn kho cho mỗi giao dịch của mặt hàng này. Bỏ chọn đối với mặt hàng không tồn kho hoặc mặt hàng dịch vụ."
+msgid "ClickNBalance will make a stock ledger entry for each transaction of this item. Keep unchecked for non-stock or service items."
+msgstr "ClickNBalance sẽ tạo một Bút toán sổ tồn kho cho mỗi giao dịch của mặt hàng này. Bỏ chọn đối với mặt hàng không tồn kho hoặc mặt hàng dịch vụ."
 
 #. Option for the 'How often should project be updated of Total Purchase Cost
 #. ?' (Select) field in DocType 'Buying Settings'
@@ -23308,8 +23308,8 @@ msgstr "Mọi khấu hao đã ghi sổ, theo từng tài sản."
 
 #. Description of the Onboarding Step 'Follow every movement'
 #: erpnext/stock/onboarding_step/view_stock_ledger/view_stock_ledger.json:5
-msgid "Every movement of every item, in and out, with the balance after each. See [Stock Ledger](https://docs.frappe.io/erpnext/user/manual/en/stock-ledger)."
-msgstr "Mọi di chuyển của mọi mặt hàng, nhập và xuất, kèm số dư sau mỗi lần. Xem [Sổ tồn kho](https://docs.frappe.io/erpnext/user/manual/en/stock-ledger)."
+msgid "Every movement of every item, in and out, with the balance after each."
+msgstr "Mọi di chuyển của mọi mặt hàng, nhập và xuất, kèm số dư sau mỗi lần."
 
 #. Description of a report in the Onboarding Step 'Follow every movement'
 #: erpnext/stock/onboarding_step/view_stock_ledger/view_stock_ledger.json:17
@@ -23318,8 +23318,8 @@ msgstr "Mọi di chuyển của mọi mặt hàng, nhập và xuất."
 
 #. Description of the Onboarding Step 'Trace every posting'
 #: erpnext/accounts/onboarding_step/view_general_ledger/view_general_ledger.json:5
-msgid "Every posting from your invoices and payments, with its debit and credit. See [General Ledger](https://docs.frappe.io/erpnext/user/manual/en/general-ledger)."
-msgstr "Mọi mục ghi sổ từ hóa đơn và thanh toán của bạn, kèm ghi nợ và ghi có. Xem [Sổ cái](https://docs.frappe.io/erpnext/user/manual/en/general-ledger)."
+msgid "Every posting from your invoices and payments, with its debit and credit."
+msgstr "Mọi mục ghi sổ từ hóa đơn và thanh toán của bạn, kèm ghi nợ và ghi có."
 
 #. Description of a report in the Onboarding Step 'Trace every posting'
 #: erpnext/accounts/onboarding_step/view_general_ledger/view_general_ledger.json:18
@@ -23351,8 +23351,8 @@ msgstr "Mọi lệnh sản xuất, tiến độ và những lệnh đang bị mu
 
 #. Description of the Onboarding Step 'See how production is going'
 #: erpnext/manufacturing/onboarding_step/view_work_order_summary_report/view_work_order_summary_report.json:5
-msgid "Every work order, how far along it is, and what is running late. See [Work Order Summary](https://docs.frappe.io/erpnext/user/manual/en/work-order-summary)."
-msgstr "Mọi lệnh sản xuất, tiến độ và những lệnh đang bị muộn. Xem [Tóm tắt Lệnh sản xuất](https://docs.frappe.io/erpnext/user/manual/en/work-order-summary)."
+msgid "Every work order, how far along it is, and what is running late."
+msgstr "Mọi lệnh sản xuất, tiến độ và những lệnh đang bị muộn."
 
 #: erpnext/manufacturing/page/production_plan_visualizer/production_plan_visualizer.js:331
 msgid "Everything requested or in stock"
@@ -25402,8 +25402,8 @@ msgstr "Đối với mặt hàng {0}, số lượng phải là số dương"
 
 #. Description of the Onboarding Step 'Post a journal entry'
 #: erpnext/accounts/onboarding_step/create_journal_entry/create_journal_entry.json:5
-msgid "For anything that isn't an invoice or a payment: accruals, depreciation, or fixing a mistake. See [Journal Entry](https://docs.frappe.io/erpnext/user/manual/en/journal-entry)."
-msgstr "Dành cho mọi thứ không phải hóa đơn hoặc thanh toán: trích trước, khấu hao hoặc sửa lỗi. Xem [Bút toán nhật ký](https://docs.frappe.io/erpnext/user/manual/en/journal-entry)."
+msgid "For anything that isn't an invoice or a payment: accruals, depreciation, or fixing a mistake."
+msgstr "Dành cho mọi thứ không phải hóa đơn hoặc thanh toán: trích trước, khấu hao hoặc sửa lỗi."
 
 #. Description of the 'Income Account' (Link) field in DocType 'Dunning'
 #: erpnext/accounts/doctype/dunning/dunning.json:257
@@ -25662,8 +25662,8 @@ msgid "Frappe CRM Allowed User"
 msgstr "Người dùng được phép của Frappe CRM"
 
 #: erpnext/crm/frappe_crm_api.py:196
-msgid "Frappe CRM data synchronization is not enabled on ERPNext. Contact System Manager of ERPNext."
-msgstr "Đồng bộ hóa dữ liệu Frappe CRM chưa được bật trên ERPNext. Vui lòng liên hệ Quản lý hệ thống của ERPNext."
+msgid "Frappe CRM data synchronization is not enabled on ClickNBalance. Contact your System Manager."
+msgstr "Đồng bộ hóa dữ liệu Frappe CRM chưa được bật trên ClickNBalance. Vui lòng liên hệ Quản lý hệ thống của ClickNBalance."
 
 #: erpnext/setup/install.py:317
 msgid "Frappe School"
@@ -26053,8 +26053,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Move stock between warehouses'
 #: erpnext/stock/onboarding_step/move_stock/move_stock.json:5
-msgid "From the store to the shop floor, or between branches. See [Stock Entry](https://docs.frappe.io/erpnext/user/manual/en/stock-entry)."
-msgstr "Từ kho đến xưởng sản xuất, hoặc giữa các chi nhánh. Xem [Bút toán tồn kho](https://docs.frappe.io/erpnext/user/manual/en/stock-entry)."
+msgid "From the store to the shop floor, or between branches."
+msgstr "Từ kho đến xưởng sản xuất, hoặc giữa các chi nhánh."
 
 #. Label of the from_time (Time) field in DocType 'Project'
 #: erpnext/projects/doctype/project/project.json:428
@@ -26755,8 +26755,8 @@ msgstr "Lấy các điểm dừng từ"
 
 #. Title of the Module Onboarding 'Organization Onboarding'
 #: erpnext/setup/module_onboarding/organization_onboarding/organization_onboarding.json:55
-msgid "Get to know ERPNext"
-msgstr "Làm quen với ERPNext"
+msgid "Get to know ClickNBalance"
+msgstr "Làm quen với ClickNBalance"
 
 #. Title of the Module Onboarding 'Accounting Onboarding'
 #. Title of an Onboarding Step
@@ -26834,8 +26834,8 @@ msgstr "Hàng hóa đã được nhận đối với bút toán xuất {0}"
 
 #. Description of the Onboarding Step 'Add an item you buy'
 #: erpnext/buying/onboarding_step/create_buying_item/create_buying_item.json:5
-msgid "Goods or services you buy from suppliers. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item)."
-msgstr "Hàng hóa hoặc dịch vụ bạn mua từ nhà cung cấp. Xem [Mặt hàng](https://docs.frappe.io/erpnext/user/manual/en/item)."
+msgid "Goods or services you buy from suppliers."
+msgstr "Hàng hóa hoặc dịch vụ bạn mua từ nhà cung cấp."
 
 #: erpnext/setup/setup_wizard/operations/install_fixtures.py:199
 msgid "Government"
@@ -27829,8 +27829,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Enter the stock you have today'
 #: erpnext/stock/onboarding_step/create_opening_stock/create_opening_stock.json:5
-msgid "How much of each item is on your shelves, and what it is worth. From here, every receipt and delivery keeps it up to date. See [Stock Reconciliation](https://docs.frappe.io/erpnext/user/manual/en/stock-reconciliation)."
-msgstr "Mỗi mặt hàng còn bao nhiêu trên kệ của quý vị và có giá trị ra sao. Từ đây, mọi phiếu nhập và giao hàng đều cập nhật thông tin này. Xem [Đối soát tồn kho](https://docs.frappe.io/erpnext/user/manual/en/stock-reconciliation)."
+msgid "How much of each item is on your shelves, and what it is worth. From here, every receipt and delivery keeps it up to date."
+msgstr "Mỗi mặt hàng còn bao nhiêu trên kệ của quý vị và có giá trị ra sao. Từ đây, mọi phiếu nhập và giao hàng đều cập nhật thông tin này."
 
 #. Description of a DocType
 #: erpnext/manufacturing/doctype/master_production_schedule/master_production_schedule.json:6
@@ -28156,18 +28156,14 @@ msgstr "Nếu được bật, không cập nhật giá trị serial / lô trong 
 #. Description of the 'Consider Projected Qty in Calculation' (Check) field in
 #. DocType 'Production Plan'
 #: erpnext/manufacturing/doctype/production_plan/production_plan.json:425
-msgid "If enabled, formula for <b>Qty to Order</b>: <br>\n"
-"Required Qty (BOM) - <a href=\"https://docs.frappe.io/erpnext/user/manual/en/projected-quantity\" rel=\"noopener noreferrer\">Projected Qty</a>. <br> This helps avoid over-ordering."
-msgstr "Nếu được bật, công thức cho <b>Số lượng đặt</b>: <br>\n"
-"Số lượng yêu cầu (BOM) - <a href=\"https://docs.frappe.io/erpnext/user/manual/en/projected-quantity\" rel=\"noopener noreferrer\">Số lượng dự kiến</a>. <br> Điều này giúp tránh đặt quá nhiều."
+msgid "If enabled, formula for <b>Qty to Order</b>: <br>\nRequired Qty (BOM) - Projected Qty. <br> This helps avoid over-ordering."
+msgstr "Nếu được bật, công thức cho <b>Số lượng đặt</b>: <br>\nSố lượng yêu cầu (BOM) - Số lượng dự kiến. <br> Điều này giúp tránh đặt quá nhiều."
 
 #. Description of the 'Consider Projected Qty in Calculation (RM)' (Check)
 #. field in DocType 'Production Plan'
 #: erpnext/manufacturing/doctype/production_plan/production_plan.json:243
-msgid "If enabled, formula for <b>Required Qty</b>: <br>\n"
-"Required Qty (BOM) - <a href=\"https://docs.frappe.io/erpnext/user/manual/en/projected-quantity\" rel=\"noopener noreferrer\">Projected Qty</a>. <br> This helps avoid over-ordering."
-msgstr "Nếu được bật, công thức cho <b>Số lượng yêu cầu</b>: <br>\n"
-"Số lượng yêu cầu (BOM) - <a href=\"https://docs.frappe.io/erpnext/user/manual/en/projected-quantity\" rel=\"noopener noreferrer\">Số lượng dự kiến</a>. <br> Điều này giúp tránh đặt quá nhiều."
+msgid "If enabled, formula for <b>Required Qty</b>: <br>\nRequired Qty (BOM) - Projected Qty. <br> This helps avoid over-ordering."
+msgstr "Nếu được bật, công thức cho <b>Số lượng yêu cầu</b>: <br>\nSố lượng yêu cầu (BOM) - Số lượng dự kiến. <br> Điều này giúp tránh đặt quá nhiều."
 
 #. Description of the 'Create Ledger Entries for Change Amount' (Check) field
 #. in DocType 'POS Settings'
@@ -28443,12 +28439,12 @@ msgid "If this item has variants, then it cannot be selected in sales orders etc
 msgstr "Nếu mặt hàng này có biến thể, thì nó không thể được chọn trong đơn đặt hàng, v.v."
 
 #: erpnext/buying/doctype/buying_settings/buying_settings.js:76
-msgid "If this option is configured 'Yes', ERPNext will prevent you from creating a Purchase Invoice or Receipt without creating a Purchase Order first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Order' checkbox in the Supplier master."
-msgstr "Nếu tùy chọn này được đặt là 'Có', ERPNext sẽ ngăn bạn tạo Hóa đơn mua hàng hoặc Phiếu nhận hàng mà không tạo Đơn đặt hàng trước. Cấu hình này có thể được ghi đè cho một nhà cung cấp cụ thể bằng cách bật hộp kiểm 'Cho phép tạo hóa đơn mua hàng mà không cần đơn đặt hàng' trong mẫu nhà cung cấp."
+msgid "If this option is configured 'Yes', ClickNBalance will prevent you from creating a Purchase Invoice or Receipt without creating a Purchase Order first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Order' checkbox in the Supplier master."
+msgstr "Nếu tùy chọn này được đặt là 'Có', ClickNBalance sẽ ngăn bạn tạo Hóa đơn mua hàng hoặc Phiếu nhận hàng mà không tạo Đơn đặt hàng trước. Cấu hình này có thể được ghi đè cho một nhà cung cấp cụ thể bằng cách bật hộp kiểm 'Cho phép tạo hóa đơn mua hàng mà không cần đơn đặt hàng' trong mẫu nhà cung cấp."
 
 #: erpnext/buying/doctype/buying_settings/buying_settings.js:83
-msgid "If this option is configured 'Yes', ERPNext will prevent you from creating a Purchase Invoice without creating a Purchase Receipt first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Receipt' checkbox in the Supplier master."
-msgstr "Nếu tùy chọn này được đặt là 'Có', ERPNext sẽ ngăn bạn tạo Hóa đơn mua hàng mà không tạo Phiếu nhận hàng trước. Cấu hình này có thể được ghi đè cho một nhà cung cấp cụ thể bằng cách bật hộp kiểm 'Cho phép tạo hóa đơn mua hàng mà không cần phiếu nhận hàng' trong mẫu nhà cung cấp."
+msgid "If this option is configured 'Yes', ClickNBalance will prevent you from creating a Purchase Invoice without creating a Purchase Receipt first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Receipt' checkbox in the Supplier master."
+msgstr "Nếu tùy chọn này được đặt là 'Có', ClickNBalance sẽ ngăn bạn tạo Hóa đơn mua hàng mà không tạo Phiếu nhận hàng trước. Cấu hình này có thể được ghi đè cho một nhà cung cấp cụ thể bằng cách bật hộp kiểm 'Cho phép tạo hóa đơn mua hàng mà không cần phiếu nhận hàng' trong mẫu nhà cung cấp."
 
 #: erpnext/manufacturing/doctype/manufacturing_settings/manufacturing_settings.js:10
 msgid "If ticked, multiple materials can be used for a single Work Order. This is useful if one or more time consuming products are being manufactured."
@@ -28473,8 +28469,8 @@ msgid "If yes, then this warehouse will be used to store rejected materials"
 msgstr "Nếu có, thì kho này sẽ được sử dụng để lưu trữ nguyên vật liệu bị từ chối"
 
 #: erpnext/stock/doctype/item/item.js:1644
-msgid "If you are maintaining stock of this Item in your Inventory, ERPNext will make a stock ledger entry for each transaction of this item."
-msgstr "Nếu bạn đang duy trì tồn kho của mặt hàng này trong Kho của mình, ERPNext sẽ tạo một mục sổ tồn kho cho mỗi giao dịch của mặt hàng này."
+msgid "If you are maintaining stock of this Item in your Inventory, ClickNBalance will make a stock ledger entry for each transaction of this item."
+msgstr "Nếu bạn đang duy trì tồn kho của mặt hàng này trong Kho của mình, ClickNBalance sẽ tạo một mục sổ tồn kho cho mỗi giao dịch của mặt hàng này."
 
 #. Description of the 'Unreconciled Entries' (Section Break) field in DocType
 #. 'Payment Reconciliation'
@@ -28726,8 +28722,8 @@ msgstr "Nhập bằng tệp CSV"
 
 #. Description of the Onboarding Step 'Match your bank statement'
 #: erpnext/accounts/onboarding_step/open_banking/open_banking.json:5
-msgid "Import a statement from your bank and pair each line with a payment, so your books agree with it. See [Bank Reconciliation](https://docs.frappe.io/erpnext/user/manual/en/bank-reconciliation)."
-msgstr "Nhập sao kê từ ngân hàng của quý vị và ghép từng dòng với một khoản thanh toán để sổ của quý vị khớp với sao kê. Xem [Đối chiếu ngân hàng](https://docs.frappe.io/erpnext/user/manual/en/bank-reconciliation)."
+msgid "Import a statement from your bank and pair each line with a payment, so your books agree with it."
+msgstr "Nhập sao kê từ ngân hàng của quý vị và ghép từng dòng với một khoản thanh toán để sổ của quý vị khớp với sao kê."
 
 #: erpnext/edi/doctype/code_list/code_list_import.js:131
 #, python-brace-format
@@ -31585,8 +31581,8 @@ msgstr "Có thể mất vài giờ để giá trị tồn kho chính xác đư�
 
 #. Description of the Onboarding Step 'Pay your supplier'
 #: erpnext/buying/onboarding_step/pay_supplier/pay_supplier.json:5
-msgid "It clears their bill and takes the money out of your bank or cash account. See [Payment Entry](https://docs.frappe.io/erpnext/user/manual/en/payment-entry)."
-msgstr "Bút toán này thanh toán hóa đơn của nhà cung cấp và trừ số tiền từ tài khoản ngân hàng hoặc tài khoản tiền mặt của Quý khách. Xem [Bút toán thanh toán](https://docs.frappe.io/erpnext/user/manual/en/payment-entry)."
+msgid "It clears their bill and takes the money out of your bank or cash account."
+msgstr "Bút toán này thanh toán hóa đơn của nhà cung cấp và trừ số tiền từ tài khoản ngân hàng hoặc tài khoản tiền mặt của Quý khách."
 
 #: erpnext/stock/report/stock_valuation_comparison/stock_valuation_comparison.py:536
 #: erpnext/stock/valuation_adjustment.py:396
@@ -31595,8 +31591,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Enter a supplier's bill'
 #: erpnext/accounts/onboarding_step/create_accounting_purchase_invoice/create_accounting_purchase_invoice.json:5
-msgid "It posts the expense, and what you owe the supplier, to your ledger. See [Purchase Invoice](https://docs.frappe.io/erpnext/user/manual/en/purchase-invoice)."
-msgstr "Bút toán này ghi nhận chi phí và khoản phải trả nhà cung cấp vào sổ cái của Quý khách. Xem [Hóa đơn mua hàng](https://docs.frappe.io/erpnext/user/manual/en/purchase-invoice)."
+msgid "It posts the expense, and what you owe the supplier, to your ledger."
+msgstr "Bút toán này ghi nhận chi phí và khoản phải trả nhà cung cấp vào sổ cái của Quý khách."
 
 #: banking/src/components/features/BankReconciliation/BankBalance.tsx:138
 msgid "It takes into account all the transactions that have been posted and subtracts the transactions that have not cleared yet."
@@ -34307,12 +34303,6 @@ msgstr "Khách hàng tiềm năng"
 #: erpnext/utilities/activation.py:80
 msgid "Leads help you get business, add all your contacts and more as your leads"
 msgstr "Khách hàng tiềm năng giúp bạn có công việc kinh doanh, thêm tất cả các liên hệ của bạn và hơn thế nữa là khách hàng tiềm năng của bạn"
-
-#. Description of the 'Enable Common Party Accounting' (Check) field in DocType
-#. 'Accounts Settings'
-#: erpnext/accounts/doctype/accounts_settings/accounts_settings.json:322
-msgid "Learn about <a href=\"https://docs.frappe.io/erpnext/user/manual/en/common_party_accounting\" rel=\"noopener noreferrer\">Common Party</a>"
-msgstr "Tìm hiểu về <a href=\"https://docs.frappe.io/erpnext/user/manual/en/common_party_accounting\" rel=\"noopener noreferrer\">Đảng chung</a>"
 
 #. Label of the leave_encashed (Select) field in DocType 'Employee'
 #: erpnext/setup/doctype/employee/employee.json:651
@@ -39363,8 +39353,8 @@ msgstr "Chưa bắt đầu"
 
 #. Description of the Onboarding Step 'Record a supplier's quote'
 #: erpnext/buying/onboarding_step/create_supplier_quotation/create_supplier_quotation.json:5
-msgid "Note down a price a supplier offered, so you can compare suppliers before you order. See [Supplier Quotation](https://docs.frappe.io/erpnext/user/manual/en/supplier-quotation)."
-msgstr "Ghi lại mức giá mà nhà cung cấp đã chào, để bạn có thể so sánh các nhà cung cấp trước khi đặt hàng. Xem [Báo giá nhà cung cấp](https://docs.frappe.io/erpnext/user/manual/en/supplier-quotation)."
+msgid "Note down a price a supplier offered, so you can compare suppliers before you order."
+msgstr "Ghi lại mức giá mà nhà cung cấp đã chào, để bạn có thể so sánh các nhà cung cấp trước khi đặt hàng."
 
 #: erpnext/manufacturing/doctype/bom_update_log/bom_update_log_list.js:21
 msgid "Note: Automatic log deletion only applies to logs of type <i>Update Cost</i>"
@@ -39888,8 +39878,8 @@ msgstr "Sau khi Lệnh sản xuất đã đóng, không thể tiếp tục."
 
 #. Description of the Onboarding Step 'Quote a price'
 #: erpnext/selling/onboarding_step/create_quotation/create_quotation.json:5
-msgid "Once the customer agrees, turn it into a sales order or an invoice from the quotation itself. See [Quotation](https://docs.frappe.io/erpnext/user/manual/en/quotation)."
-msgstr "Khi khách hàng đồng ý, hãy chuyển trực tiếp báo giá thành đơn bán hàng hoặc hóa đơn. Xem [Báo giá](https://docs.frappe.io/erpnext/user/manual/en/quotation)."
+msgid "Once the customer agrees, turn it into a sales order or an invoice from the quotation itself."
+msgstr "Khi khách hàng đồng ý, hãy chuyển trực tiếp báo giá thành đơn bán hàng hoặc hóa đơn."
 
 #: erpnext/stock/doctype/item_standard_cost/item_standard_cost.py:76
 #, python-brace-format
@@ -41189,8 +41179,8 @@ msgstr "Giá trị đặt hàng"
 
 #. Description of the Onboarding Step 'Place a purchase order'
 #: erpnext/buying/onboarding_step/create_purchase_order/create_purchase_order.json:5
-msgid "Order from the supplier. When the goods arrive, receive them and record the bill from the order itself. See [Purchase Order](https://docs.frappe.io/erpnext/user/manual/en/purchase-order)."
-msgstr "Đặt hàng từ nhà cung cấp. Khi hàng hóa về đến nơi, hãy nhận hàng và ghi nhận hóa đơn trực tiếp từ chính đơn hàng đó. Xem [Đơn mua hàng](https://docs.frappe.io/erpnext/user/manual/en/purchase-order)."
+msgid "Order from the supplier. When the goods arrive, receive them and record the bill from the order itself."
+msgstr "Đặt hàng từ nhà cung cấp. Khi hàng hóa về đến nơi, hãy nhận hàng và ghi nhận hóa đơn trực tiếp từ chính đơn hàng đó."
 
 #. Title of the Module Onboarding 'Buying Onboarding'
 #. Title of an Onboarding Step
@@ -51626,8 +51616,8 @@ msgstr "Nguyên vật liệu {0} được ánh xạ tới {1}, không phải th�
 
 #. Description of the Onboarding Step 'Finish making it'
 #: erpnext/manufacturing/onboarding_step/finish_work_order/finish_work_order.json:5
-msgid "Raw materials come out of stock and the finished products go in. From the work order, **Finish** fills this in for you. See [Stock Entry](https://docs.frappe.io/erpnext/user/manual/en/stock-entry)."
-msgstr "Nguyên vật liệu xuất khỏi kho và thành phẩm nhập vào kho. Từ lệnh sản xuất, **Hoàn thành** sẽ tự động điền thông tin này cho bạn. Xem [Bút toán tồn kho](https://docs.frappe.io/erpnext/user/manual/en/stock-entry)."
+msgid "Raw materials come out of stock and the finished products go in. From the work order, **Finish** fills this in for you."
+msgstr "Nguyên vật liệu xuất khỏi kho và thành phẩm nhập vào kho. Từ lệnh sản xuất, **Hoàn thành** sẽ tự động điền thông tin này cho bạn."
 
 #. Description of the 'Validate consumed quantity (as per BOM)' (Check) field
 #. in DocType 'Buying Settings'
@@ -52305,18 +52295,18 @@ msgstr "Ghi nhận chuyển nội bộ sang ngân hàng/thẻ tín dụng/tài k
 
 #. Description of the Onboarding Step 'Log time against it'
 #: erpnext/projects/onboarding_step/create_timesheet/create_timesheet.json:5
-msgid "Record the hours spent on tasks. Bill them to the customer or use them to cost the project. See [Timesheet](https://docs.frappe.io/erpnext/user/manual/en/timesheets)."
-msgstr "Ghi lại số giờ đã dành cho các nhiệm vụ. Lập hóa đơn cho khách hàng hoặc sử dụng để tính chi phí dự án. Xem [Bảng chấm công](https://docs.frappe.io/erpnext/user/manual/en/timesheets)."
+msgid "Record the hours spent on tasks. Bill them to the customer or use them to cost the project."
+msgstr "Ghi lại số giờ đã dành cho các nhiệm vụ. Lập hóa đơn cho khách hàng hoặc sử dụng để tính chi phí dự án."
 
 #. Description of the Onboarding Step 'Inspect goods coming in or going out'
 #: erpnext/quality_management/onboarding_step/create_quality_inspection/create_quality_inspection.json:5
-msgid "Record the results against a receipt or a delivery, and accept or reject the goods. See [Quality Inspection](https://docs.frappe.io/erpnext/user/manual/en/quality-inspection)."
-msgstr "Ghi lại kết quả cho một phiếu nhập hoặc một đơn giao hàng, rồi chấp nhận hoặc từ chối hàng hóa. Xem [Kiểm tra chất lượng](https://docs.frappe.io/erpnext/user/manual/en/quality-inspection)."
+msgid "Record the results against a receipt or a delivery, and accept or reject the goods."
+msgstr "Ghi lại kết quả cho một phiếu nhập hoặc một đơn giao hàng, rồi chấp nhận hoặc từ chối hàng hóa."
 
 #. Description of the Onboarding Step 'Hand it to a person or place'
 #: erpnext/assets/onboarding_step/create_asset_movement/create_asset_movement.json:5
-msgid "Record who has it and where it is, so you always know. See [Asset Movement](https://docs.frappe.io/erpnext/user/manual/en/asset-movement)."
-msgstr "Ghi trong bản ghi ai đang giữ và nó nằm ở đâu, để luôn nắm rõ. Xem [Di chuyển Tài sản](https://docs.frappe.io/erpnext/user/manual/en/asset-movement)."
+msgid "Record who has it and where it is, so you always know."
+msgstr "Ghi trong bản ghi ai đang giữ và nó nằm ở đâu, để luôn nắm rõ."
 
 #. Label of the recording_html (HTML) field in DocType 'Call Log'
 #: erpnext/telephony/doctype/call_log/call_log.json:91
@@ -52654,8 +52644,8 @@ msgstr "Thông thường"
 
 #. Description of the Onboarding Step 'Plan maintenance visits'
 #: erpnext/quality_management/onboarding_step/create_maintenance_schedule/create_maintenance_schedule.json:5
-msgid "Regular service visits for equipment you sold, planned ahead for the whole contract. See [Maintenance Schedule](https://docs.frappe.io/erpnext/user/manual/en/maintenance-schedule)."
-msgstr "Các chuyến thăm dịch vụ định kỳ cho thiết bị đã bán, được lên kế hoạch trước cho toàn bộ hợp đồng. Xem [Lịch bảo trì](https://docs.frappe.io/erpnext/user/manual/en/maintenance-schedule)."
+msgid "Regular service visits for equipment you sold, planned ahead for the whole contract."
+msgstr "Các chuyến thăm dịch vụ định kỳ cho thiết bị đã bán, được lên kế hoạch trước cho toàn bộ hợp đồng."
 
 #: erpnext/stock/doctype/inventory_dimension/inventory_dimension.py:230
 msgid "Rejected "
@@ -57436,7 +57426,7 @@ msgstr ""
 
 #. Description of the '3D Model' (Attach) field in DocType 'BOM Creator Item'
 #: erpnext/manufacturing/doctype/bom_creator_item/bom_creator_item.json:331
-msgid "STEP, STL or GLB file of a material added in ERPNext, used to place it in the 3D model."
+msgid "STEP, STL or GLB file of a material added in ClickNBalance, used to place it in the 3D model."
 msgstr ""
 
 #. Label of the swift_number (Read Only) field in DocType 'Payment Request'
@@ -58394,11 +58384,6 @@ msgstr "Bán hàng và Trả lại"
 #: erpnext/selling/onboarding_step/view_sales_analytics/view_sales_analytics.json:17
 msgid "Sales by customer, item or territory, over any period."
 msgstr "Bán hàng theo khách hàng, mặt hàng hoặc khu vực, trong bất kỳ kỳ nào."
-
-#. Description of the Onboarding Step 'Spot your best sellers'
-#: erpnext/selling/onboarding_step/view_sales_analytics/view_sales_analytics.json:5
-msgid "Sales by customer, item or territory, over any period. See [Sales Analytics](https://docs.frappe.io/erpnext/user/manual/en/sales-analytics)."
-msgstr "Bán hàng theo khách hàng, mặt hàng hoặc khu vực, trong bất kỳ kỳ nào. Xem [Phân tích bán hàng](https://docs.frappe.io/erpnext/user/manual/en/sales-analytics)."
 
 #: islands/src/project_costing/components/BillingCard.vue:183
 msgid "Sales invoice"
@@ -60620,8 +60605,8 @@ msgstr "Dịch vụ"
 
 #. Description of the Onboarding Step 'Schedule its upkeep'
 #: erpnext/assets/onboarding_step/create_asset_maintenance/create_asset_maintenance.json:5
-msgid "Servicing, inspections and calibration, with reminders to the team doing it. See [Asset Maintenance](https://docs.frappe.io/erpnext/user/manual/en/asset-maintenance)."
-msgstr "Bảo dưỡng, kiểm tra và hiệu chuẩn, kèm lời nhắc cho nhóm thực hiện. Xem [Bảo trì Tài sản](https://docs.frappe.io/erpnext/user/manual/en/asset-maintenance)."
+msgid "Servicing, inspections and calibration, with reminders to the team doing it."
+msgstr "Bảo dưỡng, kiểm tra và hiệu chuẩn, kèm lời nhắc cho nhóm thực hiện."
 
 #. Label of the set_warehouse (Link) field in DocType 'Purchase Invoice'
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.json:590
@@ -62110,8 +62095,8 @@ msgstr "Đã xảy ra lỗi, vui lòng thử lại"
 
 #. Description of the Onboarding Step 'Record an asset you already own'
 #: erpnext/assets/onboarding_step/create_existing_asset/create_existing_asset.json:5
-msgid "Something you bought before using ERPNext, with what you paid, where it is, and how much has already depreciated. See [Asset](https://docs.frappe.io/erpnext/user/manual/en/asset)."
-msgstr "Thứ đã mua trước khi sử dụng ERPNext, kèm theo số tiền đã thanh toán, vị trí và mức đã khấu hao. Xem [Tài sản](https://docs.frappe.io/erpnext/user/manual/en/asset)."
+msgid "Something you bought before using ClickNBalance, with what you paid, where it is, and how much has already depreciated."
+msgstr "Thứ đã mua trước khi sử dụng ClickNBalance, kèm theo số tiền đã thanh toán, vị trí và mức đã khấu hao."
 
 #. Description of a DocType
 #: erpnext/quality_management/doctype/quality_goal/quality_goal.json:5
@@ -62120,13 +62105,13 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Add a raw material'
 #: erpnext/manufacturing/onboarding_step/create_raw_materials/create_raw_materials.json:5
-msgid "Something you use to make your products, kept in the Raw Material group. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item)."
-msgstr "Thứ dùng để sản xuất sản phẩm, được lưu trong nhóm Nguyên vật liệu. Xem [Mặt hàng](https://docs.frappe.io/erpnext/user/manual/en/item)."
+msgid "Something you use to make your products, kept in the Raw Material group."
+msgstr "Thứ dùng để sản xuất sản phẩm, được lưu trong nhóm Nguyên vật liệu."
 
 #. Description of the Onboarding Step 'Set a quality goal'
 #: erpnext/quality_management/onboarding_step/create_quality_goal/create_quality_goal.json:5
-msgid "Something you want to measure and improve, like on-time delivery or returns, reviewed on a schedule you choose. See [Quality Management](https://docs.frappe.io/erpnext/user/manual/en/quality-management)."
-msgstr "Thứ bạn muốn đo lường và cải thiện, như giao hàng đúng hạn hoặc trả hàng, được xem xét theo lịch trình bạn chọn. Xem [Quản lý chất lượng](https://docs.frappe.io/erpnext/user/manual/en/quality-management)."
+msgid "Something you want to measure and improve, like on-time delivery or returns, reviewed on a schedule you choose."
+msgstr "Thứ bạn muốn đo lường và cải thiện, như giao hàng đúng hạn hoặc trả hàng, được xem xét theo lịch trình bạn chọn."
 
 #. Description of a DocType
 #: erpnext/assets/doctype/asset/asset.json:7
@@ -63845,13 +63830,13 @@ msgstr "Kho bị khóa đến"
 
 #. Description of the Onboarding Step 'Ship to a customer'
 #: erpnext/stock/onboarding_step/create_delivery_note/create_delivery_note.json:5
-msgid "Stock goes down as the goods leave, and the invoice can be made from the delivery. See [Delivery Note](https://docs.frappe.io/erpnext/user/manual/en/delivery-note)."
-msgstr "Kho giảm khi hàng hóa xuất đi, và hóa đơn có thể được tạo từ việc giao hàng. Xem [Phiếu giao hàng](https://docs.frappe.io/erpnext/user/manual/en/delivery-note)."
+msgid "Stock goes down as the goods leave, and the invoice can be made from the delivery."
+msgstr "Kho giảm khi hàng hóa xuất đi, và hóa đơn có thể được tạo từ việc giao hàng."
 
 #. Description of the Onboarding Step 'Receive goods from a supplier'
 #: erpnext/stock/onboarding_step/create_purchase_receipt/create_purchase_receipt.json:5
-msgid "Stock goes up in the warehouse you receive into, and the bill can be made from the receipt. See [Purchase Receipt](https://docs.frappe.io/erpnext/user/manual/en/purchase-receipt)."
-msgstr "Kho tăng tại kho hàng mà bạn nhận hàng vào, và hóa đơn có thể được tạo từ phiếu nhập. Xem [Phiếu nhập kho mua hàng](https://docs.frappe.io/erpnext/user/manual/en/purchase-receipt)."
+msgid "Stock goes up in the warehouse you receive into, and the bill can be made from the receipt."
+msgstr "Kho tăng tại kho hàng mà bạn nhận hàng vào, và hóa đơn có thể được tạo từ phiếu nhập."
 
 #: erpnext/stock/doctype/stock_reservation_entry/stock_reservation_entry.py:1339
 #, python-brace-format
@@ -66848,7 +66833,7 @@ msgid "The 3D file could not be loaded."
 msgstr ""
 
 #: erpnext/public/js/bom_creator/model_loaders.js:98
-msgid "The 3D viewer files are missing. Run yarn install for ERPNext."
+msgid "The 3D viewer files are missing. Run yarn install for ClickNBalance."
 msgstr ""
 
 #. Description of the 'Routing' (Link) field in DocType 'BOM Creator'
@@ -67076,8 +67061,8 @@ msgstr "Không thể thay đổi loại tài khoản của {0} từ {1} vì đã
 
 #. Description of the Onboarding Step 'Add the bank account you use'
 #: erpnext/accounts/onboarding_step/add_bank_account/add_bank_account.json:5
-msgid "The account your customers pay into and you pay from, linked to its account in your chart of accounts. See [Bank Account](https://docs.frappe.io/erpnext/user/manual/en/bank-account)."
-msgstr "Tài khoản mà khách hàng của bạn thanh toán vào và bạn chi trả từ đó, được liên kết với tài khoản tương ứng trong hệ thống tài khoản của bạn. Xem [Tài khoản ngân hàng](https://docs.frappe.io/erpnext/user/manual/en/bank-account)."
+msgid "The account your customers pay into and you pay from, linked to its account in your chart of accounts."
+msgstr "Tài khoản mà khách hàng của bạn thanh toán vào và bạn chi trả từ đó, được liên kết với tài khoản tương ứng trong hệ thống tài khoản của bạn."
 
 #: erpnext/accounts/doctype/cheque_print_template/cheque_print_template.py:264
 #, python-brace-format
@@ -67128,8 +67113,8 @@ msgstr "Các lô được tiêu thụ trong Bút toán tồn kho {0} chỉ có t
 
 #. Description of the Onboarding Step 'Enter their bill'
 #: erpnext/buying/onboarding_step/create_purchase_invoice/create_purchase_invoice.json:5
-msgid "The bill your supplier sent, so you know what you owe and when it is due. See [Purchase Invoice](https://docs.frappe.io/erpnext/user/manual/en/purchase-invoice)."
-msgstr "Hóa đơn nhà cung cấp của bạn đã gửi, để bạn biết mình cần thanh toán bao nhiêu và đến hạn khi nào. Xem [Hóa đơn mua hàng](https://docs.frappe.io/erpnext/user/manual/en/purchase-invoice)."
+msgid "The bill your supplier sent, so you know what you owe and when it is due."
+msgstr "Hóa đơn nhà cung cấp của bạn đã gửi, để bạn biết mình cần thanh toán bao nhiêu và đến hạn khi nào."
 
 #: erpnext/controllers/taxes_and_totals.py:307
 msgid "The cash or non-trade discount cannot be combined with discounts carried from other documents."
@@ -67440,8 +67425,8 @@ msgstr "Thẻ công việc {0} đang ở trạng thái {1} và bạn không th�
 
 #. Description of the Onboarding Step 'Add an asset item'
 #: erpnext/assets/onboarding_step/create_asset_item/create_asset_item.json:5
-msgid "The kind of thing you own, marked as a fixed asset. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item)."
-msgstr "Loại tài sản mà quý vị sở hữu, được đánh dấu là tài sản cố định. Xem [Mặt hàng](https://docs.frappe.io/erpnext/user/manual/en/item)."
+msgid "The kind of thing you own, marked as a fixed asset."
+msgstr "Loại tài sản mà quý vị sở hữu, được đánh dấu là tài sản cố định."
 
 #: erpnext/accounts/doctype/bank_transaction_rule/bank_transaction_rule.py:129
 msgid "The last account row must not have any debit or credit amounts set."
@@ -67537,8 +67522,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Decide what to check'
 #: erpnext/quality_management/onboarding_step/create_quality_inspection_template/create_quality_inspection_template.json:5
-msgid "The parameters to inspect and what counts as a pass, reused on every inspection. See [Quality Inspection Template](https://docs.frappe.io/erpnext/user/manual/en/quality-inspection-template)."
-msgstr "Các thông số cần kiểm tra và tiêu chí được coi là Đạt, được dùng lại trong mọi lần kiểm tra. Xem [Mẫu kiểm tra chất lượng](https://docs.frappe.io/erpnext/user/manual/en/quality-inspection-template)."
+msgid "The parameters to inspect and what counts as a pass, reused on every inspection."
+msgstr "Các thông số cần kiểm tra và tiêu chí được coi là Đạt, được dùng lại trong mọi lần kiểm tra."
 
 #: erpnext/accounts/doctype/chart_of_accounts_importer/chart_of_accounts_importer.py:237
 #, python-brace-format
@@ -67655,10 +67640,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Write its bill of materials'
 #: erpnext/manufacturing/onboarding_step/create_bill_of_materials/create_bill_of_materials.json:5
-msgid "The raw materials, and how much of each, that go into one unit of your product. Submit it to use it in production. See [BOM](https://docs.frappe.io/erpnext/user/manual/en/bill-of-materials).\n\n"
-"Sending some of the work to a supplier? See [Subcontracting](https://docs.frappe.io/erpnext/user/manual/en/subcontracting)."
-msgstr "Các nguyên vật liệu và số lượng từng loại cần cho một đơn vị sản phẩm của quý vị. Gửi để sử dụng trong sản xuất. Xem [BOM](https://docs.frappe.io/erpnext/user/manual/en/bill-of-materials).\n\n"
-"Quý vị có gửi một phần công việc cho nhà cung cấp không? Xem [Thuê gia công](https://docs.frappe.io/erpnext/user/manual/en/subcontracting)."
+msgid "The raw materials, and how much of each, that go into one unit of your product. Submit it to use it in production."
+msgstr "Các nguyên vật liệu và số lượng từng loại cần cho một đơn vị sản phẩm của quý vị. Gửi để sử dụng trong sản xuất."
 
 #: banking/src/pages/BankStatementImporter.tsx:205
 msgid "The reference number of the transaction"
@@ -67796,13 +67779,13 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Write down how the work is done'
 #: erpnext/quality_management/onboarding_step/create_quality_procedure/create_quality_procedure.json:5
-msgid "The steps your team follows, so it is done the same way every time. See [Quality Management](https://docs.frappe.io/erpnext/user/manual/en/quality-management)."
-msgstr "Các bước mà nhóm của quý vị thực hiện, để công việc luôn được thực hiện theo cùng một cách. Xem [Quản lý chất lượng](https://docs.frappe.io/erpnext/user/manual/en/quality-management)."
+msgid "The steps your team follows, so it is done the same way every time."
+msgstr "Các bước mà nhóm của quý vị thực hiện, để công việc luôn được thực hiện theo cùng một cách."
 
 #: erpnext/stock/stock_ledger.py:1276
 #, python-brace-format
-msgid "The stock for the item {0} in the {1} warehouse was negative on the {2}. You should create a positive entry {3} before the date {4} and time {5} to post the correct valuation rate. For more details, please read the <a href='https://docs.erpnext.com/docs/user/manual/en/stock-adjustment-cogs-with-negative-stock'>documentation</a>."
-msgstr "Hàng tồn kho cho mặt hàng {0} trong kho {1} âm vào ngày {2}. Bạn nên tạo một mục dương {3} trước ngày {4} và thời gian {5} để đăng tỷ giá định giá chính xác. Để biết thêm chi tiết, vui lòng đọc <a href='https://docs.erpnext.com/docs/user/manual/en/stock-adjustment-cogs-with-negative-stock'>tài liệu</a>."
+msgid "The stock for the item {0} in the {1} warehouse was negative on the {2}. You should create a positive entry {3} before the date {4} and time {5} to post the correct valuation rate."
+msgstr "Hàng tồn kho cho mặt hàng {0} trong kho {1} âm vào ngày {2}. Bạn nên tạo một mục dương {3} trước ngày {4} và thời gian {5} để đăng tỷ giá định giá chính xác."
 
 #: erpnext/stock/doctype/stock_reconciliation/stock_reconciliation.py:981
 #, python-brace-format
@@ -67862,8 +67845,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Review your taxes'
 #: erpnext/accounts/onboarding_step/review_taxes/review_taxes.json:5
-msgid "The taxes that fill in on every invoice. We added your country's where we had them; check the rates match what you charge. Purchase taxes live in [Purchase Taxes and Charges Template](/desk/purchase-taxes-and-charges-template). See [Setting Up Taxes](https://docs.frappe.io/erpnext/user/manual/en/setting-up-taxes)."
-msgstr "Các thuế được điền trên mọi Hóa đơn. Chúng tôi đã thêm thuế của quốc gia bạn ở nơi chúng tôi có sẵn; hãy kiểm tra xem mức thuế có khớp với mức bạn áp dụng không. Thuế mua hàng nằm trong [Mẫu Thuế và Phí Mua hàng](/desk/purchase-taxes-and-charges-template). Xem [Thiết lập Thuế](https://docs.frappe.io/erpnext/user/manual/en/setting-up-taxes)."
+msgid "The taxes that fill in on every invoice. We added your country's where we had them; check the rates match what you charge. Purchase taxes live in [Purchase Taxes and Charges Template](/desk/purchase-taxes-and-charges-template)."
+msgstr "Các thuế được điền trên mọi Hóa đơn. Chúng tôi đã thêm thuế của quốc gia bạn ở nơi chúng tôi có sẵn; hãy kiểm tra xem mức thuế có khớp với mức bạn áp dụng không. Thuế mua hàng nằm trong [Mẫu Thuế và Phí Mua hàng](/desk/purchase-taxes-and-charges-template). Xem Thiết lập Thuế."
 
 #: erpnext/stock/doctype/material_request/material_request.py:500
 #, python-brace-format
@@ -68058,8 +68041,8 @@ msgid "There are no transactions in the system for the selected bank account and
 msgstr "Không có giao dịch nào trong hệ thống cho tài khoản ngân hàng và ngày đã chọn khớp với bộ lọc."
 
 #: erpnext/stock/doctype/item/item.js:1663
-msgid "There are two options to maintain valuation of stock. FIFO (first in - first out) and Moving Average. To understand this topic in detail please visit <a href='https://docs.frappe.io/erpnext/user/manual/en/calculation-of-valuation-rate-in-fifo-and-moving-average' target='_blank'>Item Valuation, FIFO and Moving Average.</a>"
-msgstr "Có hai tùy chọn để duy trì định giá hàng tồn kho. FIFO (nhập trước - xuất trước) và Bình quân di động. Để hiểu rõ hơn về chủ đề này, vui lòng truy cập <a href='https://docs.frappe.io/erpnext/user/manual/en/calculation-of-valuation-rate-in-fifo-and-moving-average' target='_blank'>Định giá hàng tồn kho, FIFO và Bình quân di động.</a>"
+msgid "There are two options to maintain valuation of stock. FIFO (first in - first out) and Moving Average."
+msgstr "Có hai tùy chọn để duy trì định giá hàng tồn kho. FIFO (nhập trước - xuất trước) và Bình quân di động."
 
 #: banking/src/components/features/BankReconciliation/MatchAndReconcile.tsx:982
 #, python-brace-format
@@ -68228,8 +68211,8 @@ msgid "This action will stop future billing. Are you sure you want to cancel thi
 msgstr "Hành động này sẽ dừng thanh toán trong tương lai. Bạn có chắc chắn muốn hủy đăng ký này không?"
 
 #: erpnext/accounts/doctype/bank_account/bank_account.js:35
-msgid "This action will unlink this account from any external service integrating ERPNext with your bank accounts. It cannot be undone. Are you certain ?"
-msgstr "Hành động này sẽ hủy liên kết tài khoản này khỏi bất kỳ dịch vụ bên ngoài nào tích hợp ERPNext với tài khoản ngân hàng của bạn. Điều này không thể hoàn tác. Bạn có chắc chắn không?"
+msgid "This action will unlink this account from any external service integrating ClickNBalance with your bank accounts. It cannot be undone. Are you certain ?"
+msgstr "Hành động này sẽ hủy liên kết tài khoản này khỏi bất kỳ dịch vụ bên ngoài nào tích hợp ClickNBalance với tài khoản ngân hàng của bạn. Điều này không thể hoàn tác. Bạn có chắc chắn không?"
 
 #. Description of the 'Allow Sales Order creation for expired Quotation'
 #. (Check) field in DocType 'Selling Settings'
@@ -69317,7 +69300,7 @@ msgstr "Tấn-Lực (Hệ mét)"
 msgid "Too many columns. Export the report and print it using a spreadsheet application."
 msgstr "Quá nhiều cột. Xuất báo cáo và in nó bằng ứng dụng bảng tính."
 
-#. Label of a chart in the ERPNext Settings Workspace
+#. Label of a chart in the ClickNBalance Settings Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:6
 msgid "Top Customers"
 msgstr "Khách hàng hàng đầu"
@@ -70210,7 +70193,7 @@ msgstr "Tổng chi phí hóa đơn nhà cung cấp (Tiền tệ công ty)"
 msgid "Total Views"
 msgstr "Tổng lượt xem"
 
-#. Label of a number card in the ERPNext Settings Workspace
+#. Label of a number card in the ClickNBalance Settings Workspace
 #. Label of a number card in the Stock Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:35
 #: erpnext/stock/workspace/stock/stock.json:789
@@ -72375,8 +72358,8 @@ msgid "User has not applied rule on the invoice {0}"
 msgstr "Người dùng đã không áp dụng quy tắc trên hóa đơn {0}"
 
 #: erpnext/crm/frappe_crm_api.py:208
-msgid "User not allowed to synchronize data from Frappe CRM on ERPNext. Contact System Manager of ERPNext."
-msgstr "Người dùng không được phép đồng bộ dữ liệu từ Frappe CRM sang ERPNext. Liên hệ Quản lý hệ thống của ERPNext."
+msgid "User not allowed to synchronize data from Frappe CRM on ClickNBalance. Contact your System Manager."
+msgstr "Người dùng không được phép đồng bộ dữ liệu từ Frappe CRM sang ClickNBalance. Liên hệ Quản lý hệ thống của ClickNBalance."
 
 #: erpnext/setup/doctype/employee/employee.py:361
 #, python-brace-format
@@ -73522,8 +73505,8 @@ msgid "Vouchers"
 msgstr "Chứng từ"
 
 #: erpnext/patches/v15_0/remove_exotel_integration.py:33
-msgid "WARNING: Exotel app has been separated from ERPNext, please install the app to continue using Exotel integration."
-msgstr "CẢNH BÁO: Ứng dụng Exotel đã được tách khỏi ERPNext, vui lòng cài đặt ứng dụng để tiếp tục sử dụng tích hợp Exotel."
+msgid "WARNING: Exotel app has been separated from ClickNBalance, please install the app to continue using Exotel integration."
+msgstr "CẢNH BÁO: Ứng dụng Exotel đã được tách khỏi ClickNBalance, vui lòng cài đặt ứng dụng để tiếp tục sử dụng tích hợp Exotel."
 
 #. Label of the wip_composite_asset (Link) field in DocType 'Purchase Invoice
 #. Item'
@@ -74044,8 +74027,8 @@ msgstr "Chúng tôi không thể thiết lập các cài đặt cơ bản"
 
 #. Description of the Onboarding Step 'Review your warehouses'
 #: erpnext/stock/onboarding_step/setup_warehouse/setup_warehouse.json:5
-msgid "We created a few to start with. Rename them, or add the places you actually keep stock. See [Warehouse](https://docs.frappe.io/erpnext/user/manual/en/warehouse)."
-msgstr "Chúng tôi đã tạo sẵn một vài kho để bắt đầu. Hãy đổi tên chúng hoặc thêm các địa điểm bạn thực sự lưu trữ hàng tồn kho. Xem [Kho hàng](https://docs.frappe.io/erpnext/user/manual/en/warehouse)."
+msgid "We created a few to start with. Rename them, or add the places you actually keep stock."
+msgstr "Chúng tôi đã tạo sẵn một vài kho để bắt đầu. Hãy đổi tên chúng hoặc thêm các địa điểm bạn thực sự lưu trữ hàng tồn kho."
 
 #: erpnext/templates/emails/appointment_confirmed.html:3
 msgid "We look forward to meeting you"
@@ -74053,8 +74036,8 @@ msgstr "Chúng tôi rất mong được gặp Quý khách."
 
 #. Description of the Onboarding Step 'Review your chart of accounts'
 #: erpnext/accounts/onboarding_step/chart_of_accounts/chart_of_accounts.json:5
-msgid "We set up a standard chart of accounts for your country. See how your accounts are grouped, and rename or add any to match how you report. See [Chart of Accounts](https://docs.frappe.io/erpnext/user/manual/en/chart-of-accounts)."
-msgstr "Chúng tôi đã thiết lập hệ thống tài khoản tiêu chuẩn cho quốc gia của bạn. Xem cách các tài khoản được nhóm lại, và đổi tên hoặc thêm tài khoản để phù hợp với cách bạn báo cáo. Xem [Hệ thống tài khoản](https://docs.frappe.io/erpnext/user/manual/en/chart-of-accounts)."
+msgid "We set up a standard chart of accounts for your country. See how your accounts are grouped, and rename or add any to match how you report."
+msgstr "Chúng tôi đã thiết lập hệ thống tài khoản tiêu chuẩn cho quốc gia của bạn. Xem cách các tài khoản được nhóm lại, và đổi tên hoặc thêm tài khoản để phù hợp với cách bạn báo cáo."
 
 #: banking/src/pages/BankStatementImporter.tsx:169
 msgid "We support uploading CSV, XLSX, XLS and PDF files. Please make sure the file contains the correct columns."
@@ -74231,8 +74214,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Add a product you make'
 #: erpnext/manufacturing/onboarding_step/create_finished_goods/create_finished_goods.json:5
-msgid "What comes out at the end of production, kept in the Products group. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item)."
-msgstr "Sản phẩm được tạo ra ở cuối quá trình sản xuất, được lưu trong nhóm Sản phẩm. Xem [Mặt hàng](https://docs.frappe.io/erpnext/user/manual/en/item)."
+msgid "What comes out at the end of production, kept in the Products group."
+msgstr "Sản phẩm được tạo ra ở cuối quá trình sản xuất, được lưu trong nhóm Sản phẩm."
 
 #: erpnext/templates/pages/help.html:12
 msgid "What do you need help with?"
@@ -74355,8 +74338,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Log a problem'
 #: erpnext/quality_management/onboarding_step/create_non_conformance/create_non_conformance.json:5
-msgid "When something falls short of the procedure, note what happened, the cause, and what you will do about it. See [Non Conformance](https://docs.frappe.io/erpnext/user/manual/en/non-conformance)."
-msgstr "Khi có điều gì đó không đáp ứng quy trình, vui lòng ghi lại điều đã xảy ra, nguyên nhân và biện pháp quý vị sẽ thực hiện. Xem [Không phù hợp](https://docs.frappe.io/erpnext/user/manual/en/non-conformance)."
+msgid "When something falls short of the procedure, note what happened, the cause, and what you will do about it."
+msgstr "Khi có điều gì đó không đáp ứng quy trình, vui lòng ghi lại điều đã xảy ra, nguyên nhân và biện pháp quý vị sẽ thực hiện."
 
 #: erpnext/projects/doctype/project/project.js:825
 msgid "When spending goes over"
@@ -74374,8 +74357,8 @@ msgstr "Khi bật tùy chọn này, BOM được định nghĩa là một nhóm 
 
 #. Description of the Onboarding Step 'Get paid'
 #: erpnext/selling/onboarding_step/create_payment_entry/create_payment_entry.json:5
-msgid "When your customer pays, record it here. It is matched against their invoice, so you can see what is still owed. See [Payment Entry](https://docs.frappe.io/erpnext/user/manual/en/payment-entry)."
-msgstr "Khi khách hàng của quý vị thanh toán, hãy ghi nhận tại đây. Khoản thanh toán sẽ được đối chiếu với hóa đơn để quý vị thấy số tiền còn phải thu. Xem [Bút toán thanh toán](https://docs.frappe.io/erpnext/user/manual/en/payment-entry)."
+msgid "When your customer pays, record it here. It is matched against their invoice, so you can see what is still owed."
+msgstr "Khi khách hàng của quý vị thanh toán, hãy ghi nhận tại đây. Khoản thanh toán sẽ được đối chiếu với hóa đơn để quý vị thấy số tiền còn phải thu."
 
 #. Description of a DocType
 #: erpnext/accounts/doctype/cheque_print_template/cheque_print_template.json:6
@@ -74418,19 +74401,14 @@ msgstr "Quý vị đang thiết lập cho ai?"
 
 #. Description of the Onboarding Step 'Break it into tasks'
 #: erpnext/projects/onboarding_step/create_tasks/create_tasks.json:5
-msgid "Who does what, by when. Tasks roll up into the project's progress. See [Task](https://docs.frappe.io/erpnext/user/manual/en/task)."
-msgstr "Ai làm gì, và hoàn thành trước khi nào. Các nhiệm vụ được tổng hợp vào tiến độ của dự án. Xem [Nhiệm vụ](https://docs.frappe.io/erpnext/user/manual/en/task)."
+msgid "Who does what, by when. Tasks roll up into the project's progress."
+msgstr "Ai làm gì, và hoàn thành trước khi nào. Các nhiệm vụ được tổng hợp vào tiến độ của dự án."
 
 #. Description of a report in the Onboarding Step 'Follow up on unpaid
 #. invoices'
 #: erpnext/selling/onboarding_step/view_accounts_receivable/view_accounts_receivable.json:17
 msgid "Who owes you, how much, and for how long."
 msgstr "Ai đang nợ quý vị, nợ bao nhiêu và trong bao lâu."
-
-#. Description of the Onboarding Step 'Follow up on unpaid invoices'
-#: erpnext/selling/onboarding_step/view_accounts_receivable/view_accounts_receivable.json:5
-msgid "Who owes you, how much, and for how long. See [Accounts Receivable](https://docs.frappe.io/erpnext/user/manual/en/accounts-receivable)."
-msgstr "Ai đang nợ quý vị, nợ bao nhiêu và trong bao lâu. Xem [Công nợ phải thu](https://docs.frappe.io/erpnext/user/manual/en/accounts-receivable)."
 
 #. Description of the Onboarding Step 'Check what you owe'
 #: erpnext/buying/onboarding_step/view_accounts_payable/view_accounts_payable.json:5
@@ -75594,8 +75572,8 @@ msgid "Zip File"
 msgstr "Tệp Zip"
 
 #: erpnext/stock/reorder_item.py:388
-msgid "[Important] [ERPNext] Auto Reorder Errors"
-msgstr "[Quan trọng] [ERPNext] Lỗi tự động sắp xếp lại"
+msgid "[Important] [ClickNBalance] Auto Reorder Errors"
+msgstr "[Quan trọng] [ClickNBalance] Lỗi tự động sắp xếp lại"
 
 #: erpnext/accounts/doctype/financial_report_template/financial_report_validation.py:483
 #: erpnext/accounts/doctype/financial_report_template/financial_report_validation.py:493

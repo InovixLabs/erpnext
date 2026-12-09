@@ -1,0 +1,22 @@
+{
+ "app": "erpnext",
+ "creation": "2026-01-09 12:48:25.524807",
+ "docstatus": 0,
+ "doctype": "Desktop Icon",
+ "hidden": 0,
+ "icon": "settings",
+ "icon_type": "Link",
+ "idx": 10,
+ "label": "ClickNBalance Settings",
+ "link_to": "ClickNBalance Settings",
+ "link_type": "Workspace Sidebar",
+ "logo_url": "",
+ "modified": "2026-12-09 22:02:35.000000",
+ "modified_by": "Administrator",
+ "name": "ClickNBalance Settings",
+ "owner": "Administrator",
+ "parent_icon": "",
+ "restrict_removal": 0,
+ "roles": [],
+ "standard": 1
+}

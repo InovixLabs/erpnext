@@ -7,7 +7,6 @@
  "description": "A grouping of issues, like billing or technical.",
  "doctype": "DocType",
  "document_type": "Setup",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/issue-type-and-priority",
  "editable_grid": 1,
  "engine": "InnoDB",
  "field_order": [
@@ -22,7 +21,7 @@
  ],
  "icon": "tag",
  "links": [],
- "modified": "2024-03-27 13:09:53.242486",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Support",
  "name": "Issue Type",

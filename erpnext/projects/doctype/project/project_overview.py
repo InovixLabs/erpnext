@@ -334,7 +334,7 @@ class ProjectOverview:
 	def blocked_tasks(self) -> set[str]:
 		"""Open tasks that depend on a task which is neither completed nor cancelled.
 
-		A group task's own subtasks are left out: ERPNext adds them to its Depends On by itself, so
+		A group task's own subtasks are left out: ClickNBalance adds them to its Depends On by itself, so
 		counting them would mark every group task with open work as blocked.
 		"""
 		if not self.open_tasks:

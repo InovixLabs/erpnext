@@ -13,12 +13,11 @@
    "doc_type": "Payment Ledger Entry"
   }
  ],
- "documentation_url": "https://docs.frappe.io/erpnext/accounts-receivables",
  "filters": [],
  "generate_csv": 0,
  "idx": 5,
  "is_standard": "Yes",
- "modified": "2026-07-01 13:37:44.167999",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Accounts",
  "name": "Accounts Receivable",

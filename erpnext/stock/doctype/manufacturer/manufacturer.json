@@ -7,7 +7,6 @@
  "description": "A company that makes the items you buy or sell.",
  "doctype": "DocType",
  "document_type": "Setup",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/manufacturer",
  "engine": "InnoDB",
  "field_order": [
   "short_name",
@@ -88,7 +87,7 @@
  ],
  "icon": "factory",
  "links": [],
- "modified": "2026-08-21 23:11:44.296381",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Stock",
  "name": "Manufacturer",

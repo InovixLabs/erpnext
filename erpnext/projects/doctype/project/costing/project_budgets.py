@@ -196,8 +196,8 @@ def year_containing(years: list[frappe._dict], date) -> frappe._dict:
 
 
 def set_distribution(budget, amounts: list) -> None:
-	"""Spread the budget over its periods by `amounts`, in order. ERPNext spreads a new Budget evenly,
-	so a custom split is set once the Budget exists; ERPNext then checks that it adds up."""
+	"""Spread the budget over its periods by `amounts`, in order. ClickNBalance spreads a new Budget evenly,
+	so a custom split is set once the Budget exists; ClickNBalance then checks that it adds up."""
 	if len(amounts) != len(budget.budget_distribution):
 		frappe.throw(_("Enter an amount for each of the {0} periods").format(len(budget.budget_distribution)))
 	budget.distribute_equally = 0

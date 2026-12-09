@@ -7,7 +7,6 @@
  "description": "A part of your business you track income and expenses for, like a branch or product line.",
  "doctype": "DocType",
  "document_type": "Setup",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/cost-center",
  "engine": "InnoDB",
  "field_order": [
   "sb0",
@@ -129,7 +128,7 @@
  "idx": 1,
  "is_tree": 1,
  "links": [],
- "modified": "2026-08-21 23:11:40.799391",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Accounts",
  "name": "Cost Center",

@@ -4,7 +4,6 @@
  "creation": "2023-11-24 15:07:44.652133",
  "description": "Changes how many shifts an asset works, which changes its depreciation.",
  "doctype": "DocType",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/asset-shift-allocation",
  "engine": "InnoDB",
  "field_order": [
   "section_break_esaa",
@@ -91,7 +90,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2026-10-15 12:00:00.000000",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Assets",
  "name": "Asset Shift Allocation",

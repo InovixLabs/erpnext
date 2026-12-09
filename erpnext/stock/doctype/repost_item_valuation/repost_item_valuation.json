@@ -6,7 +6,6 @@
  "creation": "2022-01-11 15:03:38.273179",
  "description": "Recalculates stock values after a backdated change.",
  "doctype": "DocType",
- "documentation": "https://docs.frappe.io/erpnext/repost-item-valuation",
  "editable_grid": 1,
  "engine": "InnoDB",
  "field_order": [
@@ -293,7 +292,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2026-11-21 02:46:19.969147",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Stock",
  "name": "Repost Item Valuation",

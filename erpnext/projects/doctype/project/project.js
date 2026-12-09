@@ -884,7 +884,7 @@ frappe.ui.form.on("Project", {
 		dialog.fields_dict.periods.$wrapper.addClass("budget-periods");
 
 		let periods = [];
-		// The periods come from ERPNext's own split of the chosen years
+		// The periods come from ClickNBalance's own split of the chosen years
 		function load_periods() {
 			const args = {
 				project: frm.doc.name,

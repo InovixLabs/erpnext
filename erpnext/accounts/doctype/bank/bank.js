@@ -56,7 +56,7 @@ erpnext.integrations.refreshPlaidLink = class refreshPlaidLink {
 
 	async get_link_token_for_update() {
 		const token = frappe.xcall(
-			"erpnext.erpnext_integrations.doctype.plaid_settings.plaid_settings.get_link_token_for_update",
+			"erpnext.clicknbalance_integrations.doctype.plaid_settings.plaid_settings.get_link_token_for_update",
 			{ bank: this.bank }
 		);
 		if (!token) {
@@ -119,7 +119,7 @@ erpnext.integrations.refreshPlaidLink = class refreshPlaidLink {
 	plaid_success(token, response) {
 		frappe
 			.xcall(
-				"erpnext.erpnext_integrations.doctype.plaid_settings.plaid_settings.update_bank_account_ids",
+				"erpnext.clicknbalance_integrations.doctype.plaid_settings.plaid_settings.update_bank_account_ids",
 				{
 					response: response,
 				}

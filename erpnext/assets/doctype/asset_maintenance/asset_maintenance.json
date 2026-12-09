@@ -4,7 +4,6 @@
  "creation": "2017-10-19 16:50:22.879545",
  "description": "The upkeep tasks an asset needs, and who does them.",
  "doctype": "DocType",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/asset-maintenance",
  "editable_grid": 1,
  "engine": "InnoDB",
  "field_order": [
@@ -108,7 +107,7 @@
  ],
  "icon": "wrench",
  "links": [],
- "modified": "2026-10-05 12:00:00.000000",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Assets",
  "name": "Asset Maintenance",

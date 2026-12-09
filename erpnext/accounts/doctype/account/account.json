@@ -7,7 +7,6 @@
  "description": "A ledger in your chart of accounts that entries are posted to.",
  "doctype": "DocType",
  "document_type": "Setup",
- "documentation": "https://docs.frappe.io/erpnext/chart-of-accounts",
  "engine": "InnoDB",
  "field_order": [
   "properties",
@@ -210,7 +209,7 @@
  "idx": 1,
  "is_tree": 1,
  "links": [],
- "modified": "2026-10-26 09:28:54.723939",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Accounts",
  "name": "Account",

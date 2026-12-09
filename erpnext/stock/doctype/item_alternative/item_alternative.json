@@ -3,7 +3,6 @@
  "creation": "2018-02-26 17:39:11.249778",
  "description": "An item you can use in place of another.",
  "doctype": "DocType",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/item-alternative",
  "editable_grid": 1,
  "engine": "InnoDB",
  "field_order": [
@@ -56,7 +55,7 @@
  ],
  "icon": "replace",
  "links": [],
- "modified": "2026-10-07 12:00:00.000000",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Stock",
  "name": "Item Alternative",

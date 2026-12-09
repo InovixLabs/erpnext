@@ -6,7 +6,6 @@
  "description": "A place where you keep stock.",
  "doctype": "DocType",
  "document_type": "Setup",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/warehouse",
  "engine": "InnoDB",
  "field_order": [
   "warehouse_detail",
@@ -291,7 +290,7 @@
  "idx": 1,
  "is_tree": 1,
  "links": [],
- "modified": "2026-10-12 18:30:00.000000",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Stock",
  "name": "Warehouse",

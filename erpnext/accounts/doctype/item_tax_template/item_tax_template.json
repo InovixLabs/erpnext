@@ -6,7 +6,6 @@
  "description": "Tax rates for items that are taxed differently from the rest.",
  "doctype": "DocType",
  "document_type": "Setup",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/item-tax-template",
  "editable_grid": 1,
  "engine": "InnoDB",
  "field_order": [
@@ -60,7 +59,7 @@
  ],
  "icon": "circle-percent",
  "links": [],
- "modified": "2026-08-21 23:11:43.571355",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Accounts",
  "name": "Item Tax Template",

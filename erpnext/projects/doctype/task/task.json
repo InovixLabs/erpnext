@@ -6,7 +6,6 @@
  "description": "A piece of work to be done, often part of a project.",
  "doctype": "DocType",
  "document_type": "Setup",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/tasks",
  "engine": "InnoDB",
  "field_order": [
   "subject",
@@ -436,7 +435,7 @@
  "link_display_mode": "Search",
  "links": [],
  "max_attachments": 5,
- "modified": "2026-11-02 16:48:25.316976",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Projects",
  "name": "Task",

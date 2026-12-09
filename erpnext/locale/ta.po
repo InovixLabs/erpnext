@@ -8388,8 +8388,8 @@ msgid "Buying must be checked, if Applicable For is selected as {0}"
 msgstr "'பொருந்தும் வகை' {0} எனத் தேர்ந்தெடுக்கப்பட்டால், 'கொள்முதல்' தேர்ந்தெடுக்கப்பட்டிருக்க வேண்டும்"
 
 #: erpnext/buying/doctype/buying_settings/buying_settings.js:13
-msgid "By default, the Supplier Name is set as per the Supplier Name entered. If you want Suppliers to be named by a <a href='https://docs.erpnext.com/docs/user/manual/en/setting-up/settings/naming-series' target='_blank'>Naming Series</a> choose the 'Naming Series' option."
-msgstr "இயல்பாக, உள்ளிடப்பட்ட சப்ளையர் பெயரின்படி சப்ளையர் பெயர் அமைக்கப்படும். சப்ளையர்களை <a href='https://docs.erpnext.com/docs/user/manual/en/setting-up/settings/naming-series' target='_blank'>பெயரிடல் தொடர்</a> மூலம் பெயரிட விரும்பினால், 'பெயரிடல் தொடர்' விருப்பத்தைத் தேர்ந்தெடுக்கவும்."
+msgid "By default, the Supplier Name is set as per the Supplier Name entered. If you want Suppliers to be named by a Naming Series choose the 'Naming Series' option."
+msgstr "இயல்பாக, உள்ளிடப்பட்ட சப்ளையர் பெயரின்படி சப்ளையர் பெயர் அமைக்கப்படும். சப்ளையர்களை பெயரிடல் தொடர் மூலம் பெயரிட விரும்பினால், 'பெயரிடல் தொடர்' விருப்பத்தைத் தேர்ந்தெடுக்கவும்."
 
 #. Label of the bypass_credit_limit_check (Check) field in DocType 'Customer
 #. Credit Limit'
@@ -16547,8 +16547,8 @@ msgstr "மின்னோட்டத்தின் EMU"
 
 #. Label of the user_id (Data) field in DocType 'Employee Group Table'
 #: erpnext/setup/doctype/employee_group_table/employee_group_table.json
-msgid "ERPNext User ID"
-msgstr "ERPNext பயனர் ID"
+msgid "User ID"
+msgstr "பயனர் ID"
 
 #. Option for the 'Update frequency of Project' (Select) field in DocType
 #. 'Buying Settings'
@@ -21192,15 +21192,13 @@ msgstr "இயக்கப்பட்டிருந்தால், தான�
 #. Description of the 'Consider Projected Qty in Calculation' (Check) field in
 #. DocType 'Production Plan'
 #: erpnext/manufacturing/doctype/production_plan/production_plan.json
-msgid "If enabled, formula for <b>Qty to Order</b>: <br>\n"
-"Required Qty (BOM) - <a href=\"https://docs.frappe.io/erpnext/user/manual/en/projected-quantity\">Projected Qty</a>. <br> This helps avoid over-ordering."
+msgid "If enabled, formula for <b>Qty to Order</b>: <br>\nRequired Qty (BOM) - Projected Qty. <br> This helps avoid over-ordering."
 msgstr ""
 
 #. Description of the 'Consider Projected Qty in Calculation (RM)' (Check)
 #. field in DocType 'Production Plan'
 #: erpnext/manufacturing/doctype/production_plan/production_plan.json
-msgid "If enabled, formula for <b>Required Qty</b>: <br>\n"
-"Required Qty (BOM) - <a href=\"https://docs.frappe.io/erpnext/user/manual/en/projected-quantity\">Projected Qty</a>. <br> This helps avoid over-ordering."
+msgid "If enabled, formula for <b>Required Qty</b>: <br>\nRequired Qty (BOM) - Projected Qty. <br> This helps avoid over-ordering."
 msgstr ""
 
 #. Description of the 'Create Ledger Entries for Change Amount' (Check) field
@@ -21406,12 +21404,12 @@ msgid "If this item has variants, then it cannot be selected in sales orders etc
 msgstr "இந்த பொருளில் வேரியன்ட்கள் இருந்தால், அது விற்பனை ஆணைகள் போன்றவற்றில் தேர்ந்தெடுக்கப்பட முடியாது."
 
 #: erpnext/buying/doctype/buying_settings/buying_settings.js:27
-msgid "If this option is configured 'Yes', ERPNext will prevent you from creating a Purchase Invoice or Receipt without creating a Purchase Order first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Order' checkbox in the Supplier master."
-msgstr "இந்த விருப்பம் 'ஆம்' என அமைக்கப்பட்டால், கொள்முதல் ஆணை உருவாக்காமல் கொள்முதல் விலைப்பட்டியல் அல்லது ரசீது உருவாக்குவதிலிருந்து ERPNext உங்களைத் தடுக்கும். சப்ளையர் முதன்மைத் தரவில் 'Allow Purchase Invoice Creation Without Purchase Order' தேர்வுப்பெட்டியை இயக்குவதன் மூலம் குறிப்பிட்ட சப்ளையருக்கு இந்த உள்ளமைவை மீறலாம்."
+msgid "If this option is configured 'Yes', ClickNBalance will prevent you from creating a Purchase Invoice or Receipt without creating a Purchase Order first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Order' checkbox in the Supplier master."
+msgstr "இந்த விருப்பம் 'ஆம்' என அமைக்கப்பட்டால், கொள்முதல் ஆணை உருவாக்காமல் கொள்முதல் விலைப்பட்டியல் அல்லது ரசீது உருவாக்குவதிலிருந்து ClickNBalance உங்களைத் தடுக்கும். சப்ளையர் முதன்மைத் தரவில் 'Allow Purchase Invoice Creation Without Purchase Order' தேர்வுப்பெட்டியை இயக்குவதன் மூலம் குறிப்பிட்ட சப்ளையருக்கு இந்த உள்ளமைவை மீறலாம்."
 
 #: erpnext/buying/doctype/buying_settings/buying_settings.js:34
-msgid "If this option is configured 'Yes', ERPNext will prevent you from creating a Purchase Invoice without creating a Purchase Receipt first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Receipt' checkbox in the Supplier master."
-msgstr "இந்த விருப்பம் 'ஆம்' என அமைக்கப்பட்டிருந்தால், முதலில் கொள்முதல் ரசீதை உருவாக்காமல் கொள்முதல் விலைப்பட்டியலை உருவாக்குவதை ERPNext தடுக்கும். சப்ளையர் முதன்மையில் 'கொள்முதல் ரசீது இல்லாமல் கொள்முதல் விலைப்பட்டியல் உருவாக்கத்தை அனுமதி' என்ற தேர்வுப்பெட்டியை இயக்குவதன் மூலம் குறிப்பிட்ட சப்ளையருக்கு இந்த அமைப்பை மேலெழுதலாம்."
+msgid "If this option is configured 'Yes', ClickNBalance will prevent you from creating a Purchase Invoice without creating a Purchase Receipt first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Receipt' checkbox in the Supplier master."
+msgstr "இந்த விருப்பம் 'ஆம்' என அமைக்கப்பட்டிருந்தால், முதலில் கொள்முதல் ரசீதை உருவாக்காமல் கொள்முதல் விலைப்பட்டியலை உருவாக்குவதை ClickNBalance தடுக்கும். சப்ளையர் முதன்மையில் 'கொள்முதல் ரசீது இல்லாமல் கொள்முதல் விலைப்பட்டியல் உருவாக்கத்தை அனுமதி' என்ற தேர்வுப்பெட்டியை இயக்குவதன் மூலம் குறிப்பிட்ட சப்ளையருக்கு இந்த அமைப்பை மேலெழுதலாம்."
 
 #: erpnext/manufacturing/doctype/manufacturing_settings/manufacturing_settings.js:10
 msgid "If ticked, multiple materials can be used for a single Work Order. This is useful if one or more time consuming products are being manufactured."
@@ -21436,8 +21434,8 @@ msgid "If yes, then this warehouse will be used to store rejected materials"
 msgstr "ஆம் எனில், நிராகரிக்கப்பட்ட பொருட்களைச் சேமிக்க இந்தக் கிடங்கு பயன்படுத்தப்படும்"
 
 #: erpnext/stock/doctype/item/item.js:1046
-msgid "If you are maintaining stock of this Item in your Inventory, ERPNext will make a stock ledger entry for each transaction of this item."
-msgstr "உங்கள் சரக்கு இருப்பில் இந்தப் பொருளின் இருப்பை நீங்கள் பராமரித்தால், இந்தப் பொருளின் ஒவ்வொரு பரிவர்த்தனைக்கும் ERPNext ஒரு இருப்பு பேரேட்டுப் பதிவை உருவாக்கும்."
+msgid "If you are maintaining stock of this Item in your Inventory, ClickNBalance will make a stock ledger entry for each transaction of this item."
+msgstr "உங்கள் சரக்கு இருப்பில் இந்தப் பொருளின் இருப்பை நீங்கள் பராமரித்தால், இந்தப் பொருளின் ஒவ்வொரு பரிவர்த்தனைக்கும் ClickNBalance ஒரு இருப்பு பேரேட்டுப் பதிவை உருவாக்கும்."
 
 #. Description of the 'Unreconciled Entries' (Section Break) field in DocType
 #. 'Payment Reconciliation'
@@ -26077,13 +26075,6 @@ msgstr ""
 #. Label of a shortcut in the Selling Workspace
 #: erpnext/selling/workspace/selling/selling.json
 msgid "Learn Sales Management"
-msgstr ""
-
-#. Description of the 'Enable Common Party Accounting' (Check) field in DocType
-#. 'Accounts Settings'
-#: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
-#, python-format
-msgid "Learn about <a href=\"https://docs.erpnext.com/docs/v13/user/manual/en/accounts/articles/common_party_accounting#:~:text=Common%20Party%20Accounting%20in%20ERPNext,Invoice%20against%20a%20primary%20Supplier.\">Common Party</a>"
 msgstr ""
 
 #. Label of the leave_encashed (Select) field in DocType 'Employee'
@@ -50454,10 +50445,6 @@ msgstr "பங்குகள் ஏற்கனவே உள்ளன"
 msgid "The shares don't exist with the {0}"
 msgstr "{0} உடன் பங்குகள் இல்லை"
 
-#: erpnext/stock/stock_ledger.py:810
-msgid "The stock for the item {0} in the {1} warehouse was negative on the {2}. You should create a positive entry {3} before the date {4} and time {5} to post the correct valuation rate. For more details, please read the <a href='https://docs.erpnext.com/docs/user/manual/en/stock-adjustment-cogs-with-negative-stock'>documentation<a>."
-msgstr ""
-
 #: erpnext/stock/doctype/stock_reconciliation/stock_reconciliation.py:713
 msgid "The stock has been reserved for the following Items and Warehouses, un-reserve the same to {0} the Stock Reconciliation: <br /><br /> {1}"
 msgstr "பின்வரும் பொருட்கள் மற்றும் கிடங்குகளுக்கு இருப்பு ஒதுக்கப்பட்டுள்ளது; இருப்பு சமரசத்தை {0} செய்ய, அவற்றின் ஒதுக்கீட்டை நீக்கவும்: <br /><br /> {1}"
@@ -50590,7 +50577,7 @@ msgid "There are no slots available on this date"
 msgstr "இந்தத் தேதியில் கிடைக்கக்கூடிய நேர இடைவெளிகள் எதுவும் இல்லை."
 
 #: erpnext/stock/doctype/item/item.js:1065
-msgid "There are two options to maintain valuation of stock. FIFO (first in - first out) and Moving Average. To understand this topic in detail please visit <a href='https://docs.erpnext.com/docs/v13/user/manual/en/stock/articles/item-valuation-fifo-and-moving-average' target='_blank'>Item Valuation, FIFO and Moving Average.</a>"
+msgid "There are two options to maintain valuation of stock. FIFO (first in - first out) and Moving Average."
 msgstr ""
 
 #: erpnext/stock/report/item_variant_details/item_variant_details.py:25
@@ -50681,8 +50668,8 @@ msgid "This action will stop future billing. Are you sure you want to cancel thi
 msgstr "இந்தச் செயல் எதிர்கால கட்டணங்களை நிறுத்திவிடும். இந்தச் சந்தாவை ரத்துசெய்ய விரும்புகிறீர்களா?"
 
 #: erpnext/accounts/doctype/bank_account/bank_account.js:35
-msgid "This action will unlink this account from any external service integrating ERPNext with your bank accounts. It cannot be undone. Are you certain ?"
-msgstr "இந்தச் செயல், ERPNext-ஐ உங்கள் வங்கிக் கணக்குகளுடன் ஒருங்கிணைக்கும் எந்தவொரு வெளிப்புற சேவையிலிருந்தும் இந்தக் கணக்கின் இணைப்பை நீக்கும். இதை மீளமைக்க முடியாது. நீங்கள் உறுதியாக உள்ளீர்களா?"
+msgid "This action will unlink this account from any external service integrating ClickNBalance with your bank accounts. It cannot be undone. Are you certain ?"
+msgstr "இந்தச் செயல், ClickNBalance-ஐ உங்கள் வங்கிக் கணக்குகளுடன் ஒருங்கிணைக்கும் எந்தவொரு வெளிப்புற சேவையிலிருந்தும் இந்தக் கணக்கின் இணைப்பை நீக்கும். இதை மீளமைக்க முடியாது. நீங்கள் உறுதியாக உள்ளீர்களா?"
 
 #: erpnext/assets/doctype/asset/asset.py:426
 msgid "This asset category is marked as non-depreciable. Please disable depreciation calculation or choose a different category."
@@ -54691,8 +54678,8 @@ msgid "Vouchers"
 msgstr "வவுச்சர்கள்"
 
 #: erpnext/patches/v15_0/remove_exotel_integration.py:32
-msgid "WARNING: Exotel app has been separated from ERPNext, please install the app to continue using Exotel integration."
-msgstr "எச்சரிக்கை: Exotel செயலி ERPNext இலிருந்து பிரிக்கப்பட்டுள்ளது, Exotel ஒருங்கிணைப்பைத் தொடர்ந்து பயன்படுத்த செயலியை நிறுவவும்."
+msgid "WARNING: Exotel app has been separated from ClickNBalance, please install the app to continue using Exotel integration."
+msgstr "எச்சரிக்கை: Exotel செயலி ClickNBalance இலிருந்து பிரிக்கப்பட்டுள்ளது, Exotel ஒருங்கிணைப்பைத் தொடர்ந்து பயன்படுத்த செயலியை நிறுவவும்."
 
 #. Label of the wip_composite_asset (Link) field in DocType 'Purchase Invoice
 #. Item'
@@ -55992,8 +55979,8 @@ msgid "Zip File"
 msgstr "ZIP கோப்பு"
 
 #: erpnext/stock/reorder_item.py:382
-msgid "[Important] [ERPNext] Auto Reorder Errors"
-msgstr "[முக்கியம்] [ERPNext] தானியங்கி மறுஆர்டர் பிழைகள்"
+msgid "[Important] [ClickNBalance] Auto Reorder Errors"
+msgstr "[முக்கியம்] [ClickNBalance] தானியங்கி மறுஆர்டர் பிழைகள்"
 
 #: erpnext/controllers/status_updater.py:287
 msgid "`Allow Negative rates for Items`"

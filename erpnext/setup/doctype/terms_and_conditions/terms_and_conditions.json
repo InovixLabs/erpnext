@@ -7,7 +7,6 @@
  "description": "Standard terms to add to quotes, orders and invoices.",
  "doctype": "DocType",
  "document_type": "Setup",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/terms-and-conditions",
  "engine": "InnoDB",
  "field_order": [
   "title",
@@ -90,7 +89,7 @@
  "icon": "file-text",
  "idx": 1,
  "links": [],
- "modified": "2026-08-21 23:11:51.312054",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Setup",
  "name": "Terms and Conditions",

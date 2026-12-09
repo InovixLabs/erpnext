@@ -7,7 +7,6 @@
  "description": "Groups assets that share accounts and depreciation rules.",
  "doctype": "DocType",
  "document_type": "Document",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/asset-category",
  "engine": "InnoDB",
  "field_order": [
   "asset_category_name",
@@ -76,7 +75,7 @@
  ],
  "icon": "folder",
  "links": [],
- "modified": "2026-08-21 23:11:38.710171",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Assets",
  "name": "Asset Category",

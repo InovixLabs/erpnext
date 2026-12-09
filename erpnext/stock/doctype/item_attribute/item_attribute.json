@@ -7,7 +7,6 @@
  "description": "A property item variants differ by, like size or colour.",
  "doctype": "DocType",
  "document_type": "Setup",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/item-attribute",
  "engine": "InnoDB",
  "field_order": [
   "attribute_name",
@@ -89,7 +88,7 @@
  "icon": "tags",
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2024-11-26 20:05:29.421714",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Stock",
  "name": "Item Attribute",

@@ -7,7 +7,6 @@
  "description": "An order to make a quantity of an item.",
  "doctype": "DocType",
  "document_type": "Setup",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/work-order",
  "engine": "InnoDB",
  "field_order": [
   "item",
@@ -763,7 +762,7 @@
  "image_field": "image",
  "is_submittable": 1,
  "links": [],
- "modified": "2026-11-21 06:30:00.000000",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Manufacturing",
  "name": "Work Order",

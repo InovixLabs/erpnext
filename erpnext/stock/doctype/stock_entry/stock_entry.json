@@ -6,7 +6,6 @@
  "description": "Moves, receives, issues or manufactures stock.",
  "doctype": "DocType",
  "document_type": "Document",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/stock-entry",
  "engine": "InnoDB",
  "field_order": [
   "stock_entry_details_tab",
@@ -791,7 +790,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2026-11-16 16:00:00.000000",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Stock",
  "name": "Stock Entry",

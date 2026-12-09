@@ -8,7 +8,6 @@
  "description": "A company or person you sell goods or services to.",
  "doctype": "DocType",
  "document_type": "Setup",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/customer",
  "engine": "InnoDB",
  "field_order": [
   "overview_tab",
@@ -812,7 +811,7 @@
    "link_fieldname": "party"
   }
  ],
- "modified": "2026-10-22 18:00:00.000000",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Selling",
  "name": "Customer",

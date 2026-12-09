@@ -7,7 +7,6 @@
  "description": "What an employee costs and bills per hour for an activity.",
  "doctype": "DocType",
  "document_type": "Setup",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/activity-cost",
  "engine": "InnoDB",
  "field_order": [
   "activity_type",
@@ -90,7 +89,7 @@
  ],
  "icon": "coins",
  "links": [],
- "modified": "2026-10-05 10:00:00.000000",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Projects",
  "name": "Activity Cost",

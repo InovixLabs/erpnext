@@ -6,7 +6,6 @@
  "description": "The price of an item in a price list.",
  "doctype": "DocType",
  "document_type": "Setup",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/item-price",
  "engine": "InnoDB",
  "field_order": [
   "item_code",
@@ -227,7 +226,7 @@
  "idx": 1,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-08-12 13:14:41.847412",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Stock",
  "name": "Item Price",

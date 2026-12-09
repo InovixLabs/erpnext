@@ -5,7 +5,6 @@
  "creation": "2016-09-03 03:33:27.680331",
  "doctype": "DocType",
  "document_type": "Document",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/vehicle",
  "editable_grid": 1,
  "engine": "InnoDB",
  "field_order": [
@@ -206,7 +205,7 @@
  ],
  "icon": "car",
  "links": [],
- "modified": "2026-08-21 23:11:51.754251",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Setup",
  "name": "Vehicle",

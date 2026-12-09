@@ -6,7 +6,6 @@
  "description": "A separate set of books, for example to depreciate assets under another rule.",
  "doctype": "DocType",
  "document_type": "Document",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/finance-book",
  "editable_grid": 1,
  "engine": "InnoDB",
  "field_order": [
@@ -22,7 +21,7 @@
  ],
  "icon": "book",
  "links": [],
- "modified": "2026-08-21 23:11:42.386104",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Accounts",
  "name": "Finance Book",

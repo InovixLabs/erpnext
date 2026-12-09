@@ -5,7 +5,7 @@ import frappe
 from frappe import _
 from frappe.utils import flt, getdate
 
-# Where a Budget checks spend, as ERPNext's budget controller (`BudgetValidation`) does: the field
+# Where a Budget checks spend, as ClickNBalance's budget controller (`BudgetValidation`) does: the field
 # that turns the check on, then the fields holding what happens once the annual budget, or the
 # monthly distribution accumulated to date, is exceeded there. Orders come first: they are what a
 # budget most often holds back.
@@ -94,7 +94,7 @@ def stage_actions(budget: dict) -> list[tuple[str, str, str]]:
 
 
 def account_status(budget: dict | None, spend: dict[str, float]) -> str:
-	"""How an account stands, as ERPNext's budget controller would judge a new order, request or
+	"""How an account stands, as ClickNBalance's budget controller would judge a new order, request or
 	expense on it today.
 
 	`spend` holds the fiscal year's actual, ordered and requested amounts, and what the Budget's whole

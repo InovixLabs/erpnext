@@ -5,11 +5,11 @@ repos = ["frappe/frappe"]
 
 [[rules]]
 id = "tests-only-when-warranted"
-rule = "Ask for a test only when the change needs one. Ask when the change adds or changes Python behaviour that a test can check: a bug fix with a reproducible scenario, new server-side logic, or a change to GL, stock or payment ledger values. Do not ask for tests for JS, Vue, HTML, CSS or DocType JSON changes, because ERPNext has no frontend tests. Do not ask for tests for label or translation changes, refactors that keep the same behaviour, or one-line guards where the test only repeats the code. When you ask for a test, name the scenario it must cover."
+rule = "Ask for a test only when the change needs one. Ask when the change adds or changes Python behaviour that a test can check: a bug fix with a reproducible scenario, new server-side logic, or a change to GL, stock or payment ledger values. Do not ask for tests for JS, Vue, HTML, CSS or DocType JSON changes, because ClickNBalance has no frontend tests. Do not ask for tests for label or translation changes, refactors that keep the same behaviour, or one-line guards where the test only repeats the code. When you ask for a test, name the scenario it must cover."
 
 [[rules]]
 id = "postgres-compatibility"
-rule = "ERPNext runs on MariaDB and PostgreSQL from one codebase. Check that every new or changed query works on PostgreSQL. The change must not alter the values, row count or row order that MariaDB returns. Replacing an arbitrary result with a deterministic one is allowed if the row count stays the same."
+rule = "ClickNBalance runs on MariaDB and PostgreSQL from one codebase. Check that every new or changed query works on PostgreSQL. The change must not alter the values, row count or row order that MariaDB returns. Replacing an arbitrary result with a deterministic one is allowed if the row count stays the same."
 scope = ["**/*.py", "**/*.sql", "**/report/**/*.json"]
 
 [[rules]]

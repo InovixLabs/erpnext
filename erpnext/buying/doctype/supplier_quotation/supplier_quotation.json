@@ -7,7 +7,6 @@
  "description": "Prices a supplier offered you.",
  "doctype": "DocType",
  "document_type": "Document",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/supplier-quotation",
  "enable_upload_first_workflow": 1,
  "engine": "InnoDB",
  "field_order": [
@@ -950,7 +949,7 @@
  "is_submittable": 1,
  "link_display_mode": "Search",
  "links": [],
- "modified": "2026-11-15 00:15:15.391344",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Buying",
  "name": "Supplier Quotation",

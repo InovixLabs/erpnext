@@ -12,7 +12,7 @@ Assets
 Portal
 Maintenance
 Regional
-ERPNext Integrations
+ClickNBalance Integrations
 Quality Management
 Communication
 Telephony

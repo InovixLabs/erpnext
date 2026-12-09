@@ -8,7 +8,6 @@
  "description": "Someone who might buy from you.",
  "doctype": "DocType",
  "document_type": "Document",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/lead",
  "email_append_to": 1,
  "engine": "InnoDB",
  "field_order": [
@@ -555,7 +554,7 @@
  "idx": 5,
  "image_field": "image",
  "links": [],
- "modified": "2026-10-05 12:00:00.000000",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "CRM",
  "name": "Lead",

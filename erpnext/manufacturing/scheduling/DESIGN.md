@@ -9,7 +9,7 @@ Production Plan Schedule entries created only when the user applies the proposal
 
 Production Plan today carries dates (`po_items.planned_start_date`,
 `sub_assembly_items.schedule_date`) but nothing computes them - users type them in.
-The only real scheduling in ERPNext happens at the very end of the chain: when a Work
+The only real scheduling in ClickNBalance happens at the very end of the chain: when a Work
 Order is submitted, Job Cards are placed one at a time (first-fit, forward-only) against
 workstation working hours and existing bookings. Consequences:
 
@@ -38,7 +38,7 @@ Not adopted (out of scope): sequence-optimization to minimize changeovers, multi
 transfer scheduling, capable-to-promise quoting. Epicor itself ships those only in the
 APS add-on.
 
-## 3. ERPNext today - inventory and gaps
+## 3. ClickNBalance today - inventory and gaps
 
 What exists and is reused as-is:
 

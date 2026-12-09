@@ -4,7 +4,6 @@
  "creation": "2018-12-26 21:08:15.448812",
  "description": "How fast issues must be answered and resolved.",
  "doctype": "DocType",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/service-level-agreement",
  "editable_grid": 1,
  "engine": "InnoDB",
  "field_order": [
@@ -195,7 +194,7 @@
  ],
  "icon": "signature",
  "links": [],
- "modified": "2024-03-27 13:10:39.518860",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Support",
  "name": "Service Level Agreement",

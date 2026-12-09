@@ -1,11 +1,11 @@
-# Translations template for ERPNext.
+# Translations template for ClickNBalance.
 # Copyright (C) 2024 Frappe Technologies Pvt. Ltd.
-# This file is distributed under the same license as the ERPNext project.
+# This file is distributed under the same license as the ClickNBalance project.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2024.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: ERPNext VERSION\n"
+"Project-Id-Version: ClickNBalance VERSION\n"
 "Report-Msgid-Bugs-To: info@erpnext.com\n"
 "POT-Creation-Date: 2024-01-12 13:34+0053\n"
 "PO-Revision-Date: 2024-01-10 16:34+0553\n"
@@ -79,62 +79,12 @@ msgstr "&quot;Klant voorsien artikel&quot; kan nie &#39;n waardasiekoers hê nie
 msgid "\"Is Fixed Asset\" cannot be unchecked, as Asset record exists against the item"
 msgstr "&quot;Is Vaste Bate&quot; kan nie afgeskakel word nie, aangesien Bate-rekord teen die item bestaan"
 
-#. Description of the Onboarding Step 'Accounts Settings'
-#: accounts/onboarding_step/accounts_settings/accounts_settings.json
-msgid ""
-"# Account Settings\n"
-"\n"
-"In ERPNext, Accounting features are configurable as per your business needs. Accounts Settings is the place to define some of your accounting preferences like:\n"
-"\n"
-" - Credit Limit and over billing settings\n"
-" - Taxation preferences\n"
-" - Deferred accounting preferences\n"
-msgstr ""
-
-#. Description of the Onboarding Step 'Configure Account Settings'
-#: accounts/onboarding_step/configure_account_settings/configure_account_settings.json
-msgid ""
-"# Account Settings\n"
-"\n"
-"This is a crucial piece of configuration. There are various account settings in ERPNext to restrict and configure actions in the Accounting module.\n"
-"\n"
-"The following settings are avaialble for you to configure\n"
-"\n"
-"1. Account Freezing \n"
-"2. Credit and Overbilling\n"
-"3. Invoicing and Tax Automations\n"
-"4. Balance Sheet configurations\n"
-"\n"
-"There's much more, you can check it all out in this step"
-msgstr ""
-
-#. Description of the Onboarding Step 'Add an Existing Asset'
-#: assets/onboarding_step/existing_asset/existing_asset.json
-msgid ""
-"# Add an Existing Asset\n"
-"\n"
-"If you are just starting with ERPNext, you will need to enter Assets you already possess. You can add them as existing fixed assets in ERPNext. Please note that you will have to make a Journal Entry separately updating the opening balance in the fixed asset account."
-msgstr ""
-
 #. Description of the Onboarding Step 'Create Your First Sales Invoice '
 #: setup/onboarding_step/create_your_first_sales_invoice/create_your_first_sales_invoice.json
 msgid ""
 "# All about sales invoice\n"
 "\n"
 "A Sales Invoice is a bill that you send to your Customers against which the Customer makes the payment. Sales Invoice is an accounting transaction. On submission of Sales Invoice, the system updates the receivable and books income against a Customer Account."
-msgstr ""
-
-#. Description of the Onboarding Step 'Create Your First Sales Invoice '
-#: accounts/onboarding_step/create_your_first_sales_invoice/create_your_first_sales_invoice.json
-msgid ""
-"# All about sales invoice\n"
-"\n"
-"A Sales Invoice is a bill that you send to your Customers against which the Customer makes the payment. Sales Invoice is an accounting transaction. On submission of Sales Invoice, the system updates the receivable and books income against a Customer Account.\n"
-"\n"
-"Here's the flow of how a sales invoice is generally created\n"
-"\n"
-"\n"
-"![Sales Flow](https://docs.erpnext.com/docs/assets/img/accounts/so-flow.png)"
 msgstr ""
 
 #. Description of the Onboarding Step 'Define Asset Category'
@@ -184,33 +134,6 @@ msgid ""
 "- Quotation"
 msgstr ""
 
-#. Description of the Onboarding Step 'Review Chart of Accounts'
-#: accounts/onboarding_step/chart_of_accounts/chart_of_accounts.json
-msgid ""
-"# Chart Of Accounts\n"
-"\n"
-"ERPNext sets up a simple chart of accounts for each Company you create, but you can modify it according to business and legal requirements."
-msgstr ""
-
-#. Description of the Onboarding Step 'Check Stock Ledger'
-#. Description of the Onboarding Step 'Check Stock Projected Qty'
-#: stock/onboarding_step/check_stock_ledger_report/check_stock_ledger_report.json
-#: stock/onboarding_step/view_stock_projected_qty/view_stock_projected_qty.json
-msgid ""
-"# Check Stock Reports\n"
-"Based on the various stock transactions, you can get a host of one-click Stock Reports in ERPNext like Stock Ledger, Stock Balance, Projected Quantity, and Ageing analysis."
-msgstr ""
-
-#. Description of the Onboarding Step 'Cost Centers for Budgeting and Analysis'
-#: accounts/onboarding_step/cost_centers_for_report_and_budgeting/cost_centers_for_report_and_budgeting.json
-msgid ""
-"# Cost Centers for Budgeting and Analysis\n"
-"\n"
-"While your Books of Accounts are framed to fulfill statutory requirements, you can set up Cost Center and Accounting Dimensions to address your companies reporting and budgeting requirements.\n"
-"\n"
-"Click here to learn more about how  <b>[Cost Center](https://docs.erpnext.com/docs/v13/user/manual/en/accounts/cost-center)</b> and <b> [Dimensions](https://docs.erpnext.com/docs/v13/user/manual/en/accounts/accounting-dimensions)</b> allow you to get advanced financial analytics reports from ERPNext."
-msgstr ""
-
 #. Description of the Onboarding Step 'Finished Items'
 #: manufacturing/onboarding_step/create_product/create_product.json
 msgid ""
@@ -258,14 +181,6 @@ msgid ""
 " - Credit Limit and Credit Period\n"
 msgstr ""
 
-#. Description of the Onboarding Step 'Setup Your Letterhead'
-#: setup/onboarding_step/letterhead/letterhead.json
-msgid ""
-"# Create a Letter Head\n"
-"\n"
-"A Letter Head contains your organization's name, logo, address, etc which appears at the header and footer portion in documents. You can learn more about Setting up Letter Head in ERPNext here.\n"
-msgstr ""
-
 #. Description of the Onboarding Step 'Create your first Quotation'
 #: setup/onboarding_step/create_a_quotation/create_a_quotation.json
 msgid ""
@@ -308,34 +223,6 @@ msgid ""
 "- Manufactured Quantity against Work Order\n"
 msgstr ""
 
-#. Description of the Onboarding Step 'Create an Item'
-#: setup/onboarding_step/create_an_item/create_an_item.json
-msgid ""
-"# Create an Item\n"
-"\n"
-"Item is a product or a service offered by your company, or something you buy as a part of your supplies or raw materials.\n"
-"\n"
-"Items are integral to everything you do in ERPNext - from billing, purchasing to managing inventory. Everything you buy or sell, whether it is a physical product or a service is an Item. Items can be stock, non-stock, variants, serialized, batched, assets, etc.\n"
-msgstr ""
-
-#. Description of the Onboarding Step 'Create an Item'
-#: stock/onboarding_step/create_an_item/create_an_item.json
-msgid ""
-"# Create an Item\n"
-"The Stock module deals with the movement of items.\n"
-"\n"
-"In this step we will create an  [**Item**](https://docs.erpnext.com/docs/user/manual/en/stock/item)."
-msgstr ""
-
-#. Description of the Onboarding Step 'Create first Purchase Order'
-#: buying/onboarding_step/create_your_first_purchase_order/create_your_first_purchase_order.json
-msgid ""
-"# Create first Purchase Order\n"
-"\n"
-"Purchase Order is at the heart of your buying transactions. In ERPNext, Purchase Order can can be created against a Purchase Material Request (indent) and Supplier Quotation as well.  Purchase Orders is also linked to Purchase Receipt and Purchase Invoices, allowing you to keep a birds-eye view on your purchase deals.\n"
-"\n"
-msgstr ""
-
 #. Description of the Onboarding Step 'Create Your First Purchase Invoice '
 #: accounts/onboarding_step/create_your_first_purchase_invoice/create_your_first_purchase_invoice.json
 msgid ""
@@ -344,16 +231,6 @@ msgid ""
 "A Purchase Invoice is a bill received from a Supplier for a product(s) or service(s) delivery to your company. You can track payables through Purchase Invoice and process Payment Entries against it.\n"
 "\n"
 "Purchase Invoices can also be created against a Purchase Order or Purchase Receipt."
-msgstr ""
-
-#. Description of the Onboarding Step 'Financial Statements'
-#: accounts/onboarding_step/financial_statements/financial_statements.json
-msgid ""
-"# Financial Statements\n"
-"\n"
-"In ERPNext, you can get crucial financial reports like [Balance Sheet] and [Profit and Loss] statements with a click of a button. You can run in the report for a different period and plot analytics charts premised on statement data. For more reports, check sections like Financial Statements, General Ledger, and Profitability reports.\n"
-"\n"
-"<b>[Check Accounting reports](https://docs.erpnext.com/docs/v13/user/manual/en/accounts/accounting-reports)</b>"
 msgstr ""
 
 #. Description of the Onboarding Step 'Review Fixed Asset Accounts'
@@ -376,41 +253,9 @@ msgid ""
 "Production Plan helps in production and material planning for the Items planned for manufacturing. These production items can be committed via Sales Order (to Customers) or Material Requests (internally).\n"
 msgstr ""
 
-#. Description of the Onboarding Step 'Import Data from Spreadsheet'
-#: setup/onboarding_step/data_import/data_import.json
-msgid ""
-"# Import Data from Spreadsheet\n"
-"\n"
-"In ERPNext, you can easily migrate your historical data using spreadsheets. You can use it for migrating not just masters (like Customer, Supplier, Items), but also for transactions like (outstanding invoices, opening stock and accounting entries, etc)."
-msgstr ""
-
 #: manufacturing/report/work_order_stock_report/work_order_stock_report.py:148
 msgid "# In Stock"
 msgstr "# In voorraad"
-
-#. Description of the Onboarding Step 'Introduction to Stock Entry'
-#: stock/onboarding_step/introduction_to_stock_entry/introduction_to_stock_entry.json
-msgid ""
-"# Introduction to Stock Entry\n"
-"This video will give a quick introduction to [**Stock Entry**](https://docs.erpnext.com/docs/user/manual/en/stock/stock-entry)."
-msgstr ""
-
-#. Description of the Onboarding Step 'Manage Stock Movements'
-#: stock/onboarding_step/create_a_stock_entry/create_a_stock_entry.json
-msgid ""
-"# Manage Stock Movements\n"
-"Stock entry allows you to register the movement of stock for various purposes like transfer, received, issues, repacked, etc. To address issues related to theft and pilferages,  you can always ensure that the movement of goods happens against a document reference Stock Entry in ERPNext.\n"
-"\n"
-"Let’s get a quick walk-through on the various scenarios covered in Stock Entry by watching [*this video*](https://www.youtube.com/watch?v=Njt107hlY3I)."
-msgstr ""
-
-#. Description of the Onboarding Step 'How to Navigate in ERPNext'
-#: setup/onboarding_step/navigation_help/navigation_help.json
-msgid ""
-"# Navigation in ERPNext\n"
-"\n"
-"Ease of navigating and browsing around the ERPNext is one of our core strengths. In the following video, you will learn how to reach a specific feature in ERPNext via module page or AwesomeBar."
-msgstr ""
 
 #. Description of the Onboarding Step 'Purchase an Asset'
 #: assets/onboarding_step/asset_purchase/asset_purchase.json
@@ -423,30 +268,6 @@ msgstr ""
 #: manufacturing/report/work_order_stock_report/work_order_stock_report.py:141
 msgid "# Req'd Items"
 msgstr "# Benodigde Items"
-
-#. Description of the Onboarding Step 'Manufacturing Settings'
-#: manufacturing/onboarding_step/explore_manufacturing_settings/explore_manufacturing_settings.json
-msgid ""
-"# Review Manufacturing Settings\n"
-"\n"
-"In ERPNext, the Manufacturing module’s features are configurable as per your business needs. Manufacturing Settings is the place where you can set your preferences for:\n"
-"\n"
-"- Capacity planning for allocating jobs to workstations\n"
-"- Raw-material consumption based on BOM or actual\n"
-"- Default values and over-production allowance\n"
-msgstr ""
-
-#. Description of the Onboarding Step 'Review Stock Settings'
-#: stock/onboarding_step/stock_settings/stock_settings.json
-msgid ""
-"# Review Stock Settings\n"
-"\n"
-"In ERPNext, the Stock module’s features are configurable as per your business needs. Stock Settings is the place where you can set your preferences for:\n"
-"- Default values for Item and Pricing\n"
-"- Default valuation method for inventory valuation\n"
-"- Set preference for serialization and batching of item\n"
-"- Set tolerance for over-receipt and delivery of items"
-msgstr ""
 
 #. Description of the Onboarding Step 'Sales Order'
 #: selling/onboarding_step/sales_order/sales_order.json
@@ -468,39 +289,12 @@ msgid ""
 " - Billing and shipping preference in sales transactions\n"
 msgstr ""
 
-#. Description of the Onboarding Step 'Set Up a Company'
-#: setup/onboarding_step/company_set_up/company_set_up.json
-msgid ""
-"# Set Up a Company\n"
-"\n"
-"A company is a legal entity for which you will set up your books of account and create accounting transactions. In ERPNext, you can create multiple companies, and establish relationships (group/subsidiary) among them.\n"
-"\n"
-"Within the company master, you can capture various default accounts for that Company and set crucial settings related to the accounting methodology followed for a company.\n"
-msgstr ""
-
-#. Description of the Onboarding Step 'Setting up Taxes'
-#: accounts/onboarding_step/setup_taxes/setup_taxes.json
-msgid ""
-"# Setting up Taxes\n"
-"\n"
-"ERPNext lets you configure your taxes so that they are automatically applied in your buying and selling transactions. You can configure them globally or even on Items. ERPNext taxes are pre-configured for most regions."
-msgstr ""
-
 #. Description of the Onboarding Step 'Routing'
 #: manufacturing/onboarding_step/routing/routing.json
 msgid ""
 "# Setup Routing\n"
 "\n"
 "A Routing stores all Operations along with the description, hourly rate, operation time, batch size, etc. Click below to learn how the Routing template can be created, for quick selection in the BOM."
-msgstr ""
-
-#. Description of the Onboarding Step 'Setup a Warehouse'
-#: stock/onboarding_step/create_a_warehouse/create_a_warehouse.json
-msgid ""
-"# Setup a Warehouse\n"
-"The warehouse can be your location/godown/store where you maintain the item's inventory, and receive/deliver them to various parties.\n"
-"\n"
-"In ERPNext, you can maintain a Warehouse in the tree structure, so that location and sub-location of an item can be tracked. Also, you can link a Warehouse to a specific Accounting ledger, where the real-time stock value of that warehouse’s item will be reflected."
 msgstr ""
 
 #. Description of the Onboarding Step 'Track Material Request'
@@ -513,47 +307,6 @@ msgid ""
 "\n"
 msgstr ""
 
-#. Description of the Onboarding Step 'Update Stock Opening Balance'
-#: stock/onboarding_step/stock_opening_balance/stock_opening_balance.json
-msgid ""
-"# Update Stock Opening Balance\n"
-"It’s an entry to update the stock balance of an item, in a warehouse, on a date and time you are going live on ERPNext.\n"
-"\n"
-"Once opening stocks are updated, you can create transactions like manufacturing and stock deliveries, where this opening stock will be consumed."
-msgstr ""
-
-#. Description of the Onboarding Step 'Updating Opening Balances'
-#: accounts/onboarding_step/updating_opening_balances/updating_opening_balances.json
-msgid ""
-"# Updating Opening Balances\n"
-"\n"
-"Once you close the financial statement in previous accounting software, you can update the same as opening in your ERPNext's Balance Sheet accounts. This will allow you to get complete financial statements from ERPNext in the coming years, and discontinue the parallel accounting system right away."
-msgstr ""
-
-#. Description of the Onboarding Step 'View Warehouses'
-#: stock/onboarding_step/view_warehouses/view_warehouses.json
-msgid ""
-"# View Warehouse\n"
-"In ERPNext the term 'warehouse' can be thought of as a storage location.\n"
-"\n"
-"Warehouses are arranged in ERPNext in a tree like structure, where multiple sub-warehouses can be grouped under a single warehouse.\n"
-"\n"
-"In this step we will view the [**Warehouse Tree**](https://docs.erpnext.com/docs/user/manual/en/stock/warehouse#21-tree-view) to view the [**Warehouses**](https://docs.erpnext.com/docs/user/manual/en/stock/warehouse) that are set by default."
-msgstr ""
-
-#. Description of the Onboarding Step 'Create a Sales Item'
-#: accounts/onboarding_step/create_a_product/create_a_product.json
-msgid ""
-"## Products and Services\n"
-"\n"
-"Depending on the nature of your business, you might be selling products or services to your clients or even both. \n"
-"ERPNext is optimized for itemized management of your sales and purchase.\n"
-"\n"
-"The **Item Master**  is where you can add all your sales items. If you are in services, you can create an Item for each service that you offer. If you run a manufacturing business, the same master is used for keeping a record of raw materials, sub-assemblies etc.\n"
-"\n"
-"Completing the Item Master is very essential for the successful implementation of ERPNext. We have a brief video introducing the item master for you, you can watch it in the next step."
-msgstr ""
-
 #. Description of the Onboarding Step 'Create a Customer'
 #: accounts/onboarding_step/create_a_customer/create_a_customer.json
 msgid ""
@@ -564,16 +317,6 @@ msgid ""
 "Every customer needs to be assigned a unique id. Customer name itself can be the id or you can set a naming series for ids to be generated in Selling Settings.\n"
 "\n"
 "Just like the supplier, let's quickly create a customer."
-msgstr ""
-
-#. Description of the Onboarding Step 'Create a Supplier'
-#: accounts/onboarding_step/create_a_supplier/create_a_supplier.json
-msgid ""
-"## Who is a Supplier?\n"
-"\n"
-"Suppliers are companies or individuals who provide you with products or services. ERPNext has comprehensive features for purchase cycles. \n"
-"\n"
-"Let's quickly create a supplier with the minimal details required. You need the name of the supplier, assign the supplier to a group, and select the type of the supplier, viz. Company or Individual."
 msgstr ""
 
 #. Label of a Percent field in DocType 'Sales Order'
@@ -11870,8 +11613,8 @@ msgid "Buying must be checked, if Applicable For is selected as {0}"
 msgstr "Koop moet gekontroleer word, indien toepaslik vir is gekies as {0}"
 
 #: buying/doctype/buying_settings/buying_settings.js:14
-msgid "By default, the Supplier Name is set as per the Supplier Name entered. If you want Suppliers to be named by a <a href='https://docs.erpnext.com/docs/user/manual/en/setting-up/settings/naming-series' target='_blank'>Naming Series</a> choose the 'Naming Series' option."
-msgstr "Standaard word die Verskaffernaam ingestel volgens die Verskaffernaam wat ingevoer is. As u wil hê Verskaffers moet deur 'n <a href='https://docs.erpnext.com/docs/user/manual/en/setting-up/settings/naming-series' target='_blank'>Naamgewingreeks</a> benoem word, kies die 'Naamgewingreeks'-opsie."
+msgid "By default, the Supplier Name is set as per the Supplier Name entered. If you want Suppliers to be named by a Naming Series choose the 'Naming Series' option."
+msgstr "Standaard word die Verskaffernaam ingestel volgens die Verskaffernaam wat ingevoer is. As u wil hê Verskaffers moet deur 'n Naamgewingreeks benoem word, kies die 'Naamgewingreeks'-opsie."
 
 #: templates/pages/home.html:59
 msgid "By {0}"
@@ -25295,15 +25038,9 @@ msgstr ""
 #. Label of a Data field in DocType 'Tally Migration'
 #: erpnext_integrations/doctype/tally_migration/tally_migration.json
 msgctxt "Tally Migration"
-msgid "ERPNext Company"
-msgstr "ERPNext Company"
-
 #. Label of a Data field in DocType 'Employee Group Table'
 #: setup/doctype/employee_group_table/employee_group_table.json
 msgctxt "Employee Group Table"
-msgid "ERPNext User ID"
-msgstr "ERPVolgende gebruikers-ID"
-
 #. Option for the 'Update frequency of Project' (Select) field in DocType
 #. 'Buying Settings'
 #: buying/doctype/buying_settings/buying_settings.json
@@ -31184,11 +30921,6 @@ msgctxt "Buying Settings"
 msgid "How often should Project be updated of Total Purchase Cost ?"
 msgstr ""
 
-#. Title of an Onboarding Step
-#: setup/onboarding_step/navigation_help/navigation_help.json
-msgid "How to Navigate in ERPNext"
-msgstr ""
-
 #. Label of a Float field in DocType 'Timesheet Detail'
 #: projects/doctype/timesheet_detail/timesheet_detail.json
 msgctxt "Timesheet Detail"
@@ -31555,12 +31287,12 @@ msgid "If this item has variants, then it cannot be selected in sales orders etc
 msgstr "As hierdie item variante het, kan dit nie in verkoopsorders ens gekies word nie."
 
 #: buying/doctype/buying_settings/buying_settings.js:24
-msgid "If this option is configured 'Yes', ERPNext will prevent you from creating a Purchase Invoice or Receipt without creating a Purchase Order first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Order' checkbox in the Supplier master."
-msgstr "As hierdie opsie &#39;Ja&#39; is ingestel, sal ERPNext u verhinder om &#39;n aankoopfaktuur of ontvangsbewys te maak sonder om eers &#39;n bestelling te skep. Hierdie konfigurasie kan vir &#39;n spesifieke verskaffer oorskry word deur die &#39;Laat die aankoop van faktuur sonder die bestelling&#39; in die verskaffermaster in te skakel."
+msgid "If this option is configured 'Yes', ClickNBalance will prevent you from creating a Purchase Invoice or Receipt without creating a Purchase Order first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Order' checkbox in the Supplier master."
+msgstr "As hierdie opsie &#39;Ja&#39; is ingestel, sal ClickNBalance u verhinder om &#39;n aankoopfaktuur of ontvangsbewys te maak sonder om eers &#39;n bestelling te skep. Hierdie konfigurasie kan vir &#39;n spesifieke verskaffer oorskry word deur die &#39;Laat die aankoop van faktuur sonder die bestelling&#39; in die verskaffermaster in te skakel."
 
 #: buying/doctype/buying_settings/buying_settings.js:29
-msgid "If this option is configured 'Yes', ERPNext will prevent you from creating a Purchase Invoice without creating a Purchase Receipt first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Receipt' checkbox in the Supplier master."
-msgstr "As hierdie opsie &#39;Ja&#39; is ingestel, sal ERPNext u verhinder om &#39;n aankoopfaktuur te maak sonder om eers &#39;n aankoopbewys te skep. Hierdie konfigurasie kan vir &#39;n bepaalde verskaffer oorskry word deur die &#39;Laat die aankoop van fakture sonder die ontvangsbewys&#39; in die verskaffersmeester in te skakel."
+msgid "If this option is configured 'Yes', ClickNBalance will prevent you from creating a Purchase Invoice without creating a Purchase Receipt first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Receipt' checkbox in the Supplier master."
+msgstr "As hierdie opsie &#39;Ja&#39; is ingestel, sal ClickNBalance u verhinder om &#39;n aankoopfaktuur te maak sonder om eers &#39;n aankoopbewys te skep. Hierdie konfigurasie kan vir &#39;n bepaalde verskaffer oorskry word deur die &#39;Laat die aankoop van fakture sonder die ontvangsbewys&#39; in die verskaffersmeester in te skakel."
 
 #: manufacturing/doctype/manufacturing_settings/manufacturing_settings.js:11
 msgid "If ticked, multiple materials can be used for a single Work Order. This is useful if one or more time consuming products are being manufactured."
@@ -31571,8 +31303,8 @@ msgid "If ticked, the BOM cost will be automatically updated based on Valuation 
 msgstr "As dit aangevinkt is, sal die BOM-koste outomaties opgedateer word op grond van die waardasietarief / pryslyskoers / laaste aankoopprys van grondstowwe."
 
 #: stock/doctype/item/item.js:828
-msgid "If you are maintaining stock of this Item in your Inventory, ERPNext will make a stock ledger entry for each transaction of this item."
-msgstr "As u voorraad van hierdie Item in u Voorraad hou, sal ERPNext 'n voorraadgrootboekinskrywing maak vir elke transaksie van hierdie Item."
+msgid "If you are maintaining stock of this Item in your Inventory, ClickNBalance will make a stock ledger entry for each transaction of this item."
+msgstr "As u voorraad van hierdie Item in u Voorraad hou, sal ClickNBalance 'n voorraadgrootboekinskrywing maak vir elke transaksie van hierdie Item."
 
 #. Description of the 'Unreconciled Entries' (Section Break) field in DocType
 #. 'Payment Reconciliation'
@@ -38075,17 +37807,9 @@ msgstr ""
 msgid "Learn Sales Management"
 msgstr ""
 
-#. Label of an action in the Onboarding Step 'How to Navigate in ERPNext'
+#. Label of an action in the Onboarding Step 'How to Navigate in ClickNBalance'
 #: setup/onboarding_step/navigation_help/navigation_help.json
 msgid "Learn about  Navigation options"
-msgstr ""
-
-#. Description of the 'Enable Common Party Accounting' (Check) field in DocType
-#. 'Accounts Settings'
-#: accounts/doctype/accounts_settings/accounts_settings.json
-#, python-format
-msgctxt "Accounts Settings"
-msgid "Learn about <a href=\"https://docs.erpnext.com/docs/v13/user/manual/en/accounts/articles/common_party_accounting#:~:text=Common%20Party%20Accounting%20in%20ERPNext,Invoice%20against%20a%20primary%20Supplier.\">Common Party</a>"
 msgstr ""
 
 #. Label of an action in the Onboarding Step 'Updating Opening Balances'
@@ -38248,11 +37972,6 @@ msgstr ""
 #. Title of the Module Onboarding 'Stock'
 #: stock/module_onboarding/stock/stock.json
 msgid "Let's Set Up the Stock Module."
-msgstr ""
-
-#. Title of the Module Onboarding 'Home'
-#: setup/module_onboarding/home/home.json
-msgid "Let's begin your journey with ERPNext"
 msgstr ""
 
 #. Label of an action in the Onboarding Step 'Purchase an Asset'
@@ -72277,7 +71996,7 @@ msgid "There are only {0} asset created or linked to {1}. Please create or link 
 msgstr ""
 
 #: stock/doctype/item/item.js:843
-msgid "There are two options to maintain valuation of stock. FIFO (first in - first out) and Moving Average. To understand this topic in detail please visit <a href='https://docs.erpnext.com/docs/v13/user/manual/en/stock/articles/item-valuation-fifo-and-moving-average' target='_blank'>Item Valuation, FIFO and Moving Average.</a>"
+msgid "There are two options to maintain valuation of stock. FIFO (first in - first out) and Moving Average."
 msgstr ""
 
 #: stock/report/item_variant_details/item_variant_details.py:25
@@ -72377,8 +72096,8 @@ msgid "This action will stop future billing. Are you sure you want to cancel thi
 msgstr "Hierdie aksie sal toekomstige fakturering stop. Is jy seker jy wil hierdie intekening kanselleer?"
 
 #: accounts/doctype/bank_account/bank_account.js:35
-msgid "This action will unlink this account from any external service integrating ERPNext with your bank accounts. It cannot be undone. Are you certain ?"
-msgstr "Hierdie aksie sal hierdie rekening ontkoppel van enige eksterne diens wat ERPNext met u bankrekeninge integreer. Dit kan nie ongedaan gemaak word nie. Is u seker?"
+msgid "This action will unlink this account from any external service integrating ClickNBalance with your bank accounts. It cannot be undone. Are you certain ?"
+msgstr "Hierdie aksie sal hierdie rekening ontkoppel van enige eksterne diens wat ClickNBalance met u bankrekeninge integreer. Dit kan nie ongedaan gemaak word nie. Is u seker?"
 
 #: buying/doctype/supplier_scorecard/supplier_scorecard_dashboard.py:7
 msgid "This covers all scorecards tied to this Setup"
@@ -72455,10 +72174,6 @@ msgstr "Dit is &#39;n wortelverskaffergroep en kan nie geredigeer word nie."
 #: setup/doctype/territory/territory.js:22
 msgid "This is a root territory and cannot be edited."
 msgstr "Hierdie is &#39;n wortelgebied en kan nie geredigeer word nie."
-
-#: portal/doctype/homepage/homepage.py:31
-msgid "This is an example website auto-generated from ERPNext"
-msgstr "Dit is &#39;n voorbeeld webwerf wat outomaties deur ERPNext gegenereer word"
 
 #: stock/doctype/item/item_dashboard.py:7
 msgid "This is based on stock movement. See {0} for details"
@@ -78073,8 +77788,8 @@ msgid "Vouchers"
 msgstr "geskenkbewyse"
 
 #: patches/v15_0/remove_exotel_integration.py:32
-msgid "WARNING: Exotel app has been separated from ERPNext, please install the app to continue using Exotel integration."
-msgstr "WAARSKUWING: Exotel-app is van ERPNext geskei; installeer asseblief die app om die Exotel-integrasie verder te gebruik."
+msgid "WARNING: Exotel app has been separated from ClickNBalance, please install the app to continue using Exotel integration."
+msgstr "WAARSKUWING: Exotel-app is van ClickNBalance geskei; installeer asseblief die app om die Exotel-integrasie verder te gebruik."
 
 #. Label of a Link field in DocType 'Material Request Item'
 #: stock/doctype/material_request_item/material_request_item.json
@@ -80243,11 +79958,6 @@ msgstr "U moet &#39;n klant kies voordat u &#39;n item byvoeg."
 msgid "You need to cancel POS Closing Entry {} to be able to cancel this document."
 msgstr ""
 
-#. Success message of the Module Onboarding 'Home'
-#: setup/module_onboarding/home/home.json
-msgid "You're ready to start your journey with ERPNext"
-msgstr ""
-
 #. Option for the 'Provider' (Select) field in DocType 'Video'
 #: utilities/doctype/video/video.json
 msgctxt "Video"
@@ -80259,13 +79969,10 @@ msgstr "YouTube"
 msgid "YouTube Interactions"
 msgstr "YouTube-interaksies"
 
-#. Description of the 'ERPNext Company' (Data) field in DocType 'Tally
+#. Description of the 'ClickNBalance Company' (Data) field in DocType 'Tally
 #. Migration'
 #: erpnext_integrations/doctype/tally_migration/tally_migration.json
 msgctxt "Tally Migration"
-msgid "Your Company set in ERPNext"
-msgstr "U maatskappy is in ERPNext"
-
 #: www/book_appointment/index.html:49
 msgid "Your Name (required)"
 msgstr "Jou naam (verpligtend)"
@@ -80325,8 +80032,8 @@ msgid "Zip File"
 msgstr "Ritslêer"
 
 #: stock/reorder_item.py:244
-msgid "[Important] [ERPNext] Auto Reorder Errors"
-msgstr "[Belangrik] [ERPNext] Herbestellingsfoute outomaties"
+msgid "[Important] [ClickNBalance] Auto Reorder Errors"
+msgstr "[Belangrik] [ClickNBalance] Herbestellingsfoute outomaties"
 
 #: controllers/status_updater.py:238
 msgid "`Allow Negative rates for Items`"

@@ -831,8 +831,8 @@ msgstr "<div id=\\\"item-prices-container\\\"></div>"
 
 #. Content of the 'uom_help_html' (HTML) field in DocType 'Item'
 #: erpnext/stock/doctype/item/item.json:1085
-msgid "<div style=\"margin-bottom:10px; color: var(--gray-500) !important;\">Define alternate units for this item. Eg: 1 Box = 12 Nos, set conversion factor as 12. (Will also apply for variants) <a href=\"https://docs.frappe.io/erpnext/uom\" target=\"_blank\">Learn more &#8594;</a></div>"
-msgstr "<div style=\"margin-bottom:10px; color: var(--gray-500) !important;\">Adjon meg alternatív mértékegységeket ehhez a tételhez. Pl.: 1 doboz = 12 darab, az átváltási tényezőt állítsa 12-re. (Változatokra is vonatkozik) <a href=\"https://docs.frappe.io/erpnext/uom\" target=\"_blank\">További információ &#8594;</a></div>"
+msgid "<div style=\"margin-bottom:10px; color: var(--gray-500) !important;\">Define alternate units for this item. Eg: 1 Box = 12 Nos, set conversion factor as 12. (Will also apply for variants)</div>"
+msgstr "<div style=\"margin-bottom:10px; color: var(--gray-500) !important;\">Adjon meg alternatív mértékegységeket ehhez a tételhez. Pl.: 1 doboz = 12 darab, az átváltási tényezőt állítsa 12-re. (Változatokra is vonatkozik)</div>"
 
 #. Content of the 'settings' (HTML) field in DocType 'Cheque Print Template'
 #: erpnext/accounts/doctype/cheque_print_template/cheque_print_template.json:56
@@ -1168,8 +1168,8 @@ msgstr "Csomagjegyzék csak vázlat állapotú Szállítólevélhez hozható lé
 
 #: erpnext/accounts/services/gl_validator.py:127
 #, python-brace-format
-msgid "A Period Closing Voucher is already submitted and an Opening Entry can no longer be created. {0} to learn more."
-msgstr "Már van submitted Period Closing Voucher, ezért Opening Entry már nem hozható létre. További információ: {0}."
+msgid "A Period Closing Voucher is already submitted and an Opening Entry can no longer be created."
+msgstr "Már van submitted Period Closing Voucher, ezért Opening Entry már nem hozható létre."
 
 #: erpnext/accounts/doctype/process_period_closing_voucher/process_period_closing_voucher.py:51
 #, python-brace-format
@@ -1232,13 +1232,13 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Add a supplier'
 #: erpnext/buying/onboarding_step/create_supplier/create_supplier.json:5
-msgid "A business or person you buy from. See [Supplier](https://docs.frappe.io/erpnext/user/manual/en/supplier)."
-msgstr "Olyan vállalkozás vagy személy, akitől vásárol. Lásd: [Beszállító](https://docs.frappe.io/erpnext/user/manual/en/supplier)."
+msgid "A business or person you buy from."
+msgstr "Olyan vállalkozás vagy személy, akitől vásárol."
 
 #. Description of the Onboarding Step 'Add a customer'
 #: erpnext/selling/onboarding_step/create_customer/create_customer.json:5
-msgid "A business or person you sell to. See [Customer](https://docs.frappe.io/erpnext/user/manual/en/customer)."
-msgstr "Olyan vállalkozás vagy személy, akinek értékesít. Lásd: [Vevő](https://docs.frappe.io/erpnext/user/manual/en/customer)."
+msgid "A business or person you sell to."
+msgstr "Olyan vállalkozás vagy személy, akinek értékesít."
 
 #: erpnext/public/js/sales_order_proforma.js:312
 msgid "A cancelled Proforma Invoice cannot be emailed."
@@ -1584,8 +1584,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Add an item you sell'
 #: erpnext/selling/onboarding_step/create_selling_item/create_selling_item.json:5
-msgid "A product or a service you sell. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item)."
-msgstr "Olyan termék vagy szolgáltatás, amelyet értékesít. Lásd: [Tétel](https://docs.frappe.io/erpnext/user/manual/en/item)."
+msgid "A product or a service you sell."
+msgstr "Olyan termék vagy szolgáltatás, amelyet értékesít."
 
 #. Description of a DocType
 #: erpnext/stock/doctype/item/item.json:7
@@ -3214,7 +3214,7 @@ msgstr "Végrehajtott  műveletek"
 msgid "Activate Serial / Batch No for Item"
 msgstr "Sorozatszám/kötegszám aktiválása a tételhez"
 
-#. Label of a number card in the ERPNext Settings Workspace
+#. Label of a number card in the ClickNBalance Settings Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:27
 msgid "Active Customers"
 msgstr "Aktív vevők"
@@ -3228,7 +3228,7 @@ msgstr "Aktív érdeklődők"
 msgid "Active Status"
 msgstr "Aktív állapot"
 
-#. Label of a number card in the ERPNext Settings Workspace
+#. Label of a number card in the ClickNBalance Settings Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:31
 msgid "Active Suppliers"
 msgstr "Aktív beszállítók"
@@ -6440,13 +6440,13 @@ msgstr "A következő szűrők bármelyike szükséges: raktár, tételkód, té
 
 #. Description of the Onboarding Step 'Start a project'
 #: erpnext/projects/onboarding_step/create_project/create_project.json:5
-msgid "Anything with a start and an end: a client job, an installation, an internal initiative. See [Project](https://docs.frappe.io/erpnext/user/manual/en/project)."
-msgstr "Minden, aminek van kezdete és vége: ügyféllel kapcsolatos feladat, telepítés, belső kezdeményezés. Lásd: [Projekt](https://docs.frappe.io/erpnext/user/manual/en/project)."
+msgid "Anything with a start and an end: a client job, an installation, an internal initiative."
+msgstr "Minden, aminek van kezdete és vége: ügyféllel kapcsolatos feladat, telepítés, belső kezdeményezés."
 
 #. Description of the Onboarding Step 'Add an item you stock'
 #: erpnext/stock/onboarding_step/create_item/create_item.json:5
-msgid "Anything you keep on shelves and count. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item)."
-msgstr "Minden, amit polcokon tárol és megszámol. Lásd: [Tétel](https://docs.frappe.io/erpnext/user/manual/en/item)."
+msgid "Anything you keep on shelves and count."
+msgstr "Minden, amit polcokon tárol és megszámol."
 
 #: erpnext/setup/setup_wizard/data/industry_type.txt:6
 msgid "Apparel & Accessories"
@@ -7741,8 +7741,8 @@ msgstr "A {item_code} számára létrehozott tárgyi eszközök {assets_link}"
 
 #. Description of the Onboarding Step 'Know what you own and owe'
 #: erpnext/accounts/onboarding_step/view_balance_sheet/view_balance_sheet.json:5
-msgid "Assets, liabilities and equity on any date, straight from your ledger. See [Balance Sheet](https://docs.frappe.io/erpnext/user/manual/en/balance-sheet)."
-msgstr "Eszközök, kötelezettségek és saját tőke bármely dátumra, közvetlenül a főkönyvből. Lásd: [Mérleg](https://docs.frappe.io/erpnext/user/manual/en/balance-sheet)."
+msgid "Assets, liabilities and equity on any date, straight from your ledger."
+msgstr "Eszközök, kötelezettségek és saját tőke bármely dátumra, közvetlenül a főkönyvből."
 
 #. Description of a report in the Onboarding Step 'Know what you own and owe'
 #: erpnext/accounts/onboarding_step/view_balance_sheet/view_balance_sheet.json:18
@@ -10123,8 +10123,8 @@ msgstr "Anyagjegyzék"
 
 #. Description of the Onboarding Step 'Send your first invoice'
 #: erpnext/selling/onboarding_step/create_sales_invoice/create_sales_invoice.json:5
-msgid "Bill your customer for the item. Submit it, then use **Print** to see it on paper or send it as a PDF. See [Sales Invoice](https://docs.frappe.io/erpnext/user/manual/en/sales-invoice)."
-msgstr "Állítson ki számlát vevőjének a tételről. Ezután a **Beküldés** gombbal véglegesítse, majd a **Nyomtatás** funkcióval nézze meg papíron, vagy küldje el PDF-ként. Lásd: [Értékesítési számla](https://docs.frappe.io/erpnext/user/manual/en/sales-invoice)."
+msgid "Bill your customer for the item. Submit it, then use **Print** to see it on paper or send it as a PDF."
+msgstr "Állítson ki számlát vevőjének a tételről. Ezután a **Beküldés** gombbal véglegesítse, majd a **Nyomtatás** funkcióval nézze meg papíron, vagy küldje el PDF-ként."
 
 #: erpnext/public/js/project_overview.js:302
 msgid "Billable time not invoiced"
@@ -11216,8 +11216,8 @@ msgid "By Workstation"
 msgstr "Munkaállomás szerint"
 
 #: erpnext/buying/doctype/buying_settings/buying_settings.js:62
-msgid "By default, the Supplier Name is set as per the Supplier Name entered. If you want Suppliers to be named by a <a href='https://docs.erpnext.com/docs/user/manual/en/setting-up/settings/naming-series' target='_blank'>Naming Series</a> choose the 'Naming Series' option."
-msgstr "Alapértelmezés szerint a Szállító neve a megadott Szállító neve szerint van beállítva. Ha azt szeretné, hogy a Szállítók <a href='https://docs.erpnext.com/docs/user/manual/en/setting-up/settings/naming-series' target='_blank'>névsorozattal</a> legyenek elnevezve, válassza a „Névsorozat” lehetőséget."
+msgid "By default, the Supplier Name is set as per the Supplier Name entered. If you want Suppliers to be named by a Naming Series choose the 'Naming Series' option."
+msgstr "Alapértelmezés szerint a Szállító neve a megadott Szállító neve szerint van beállítva. Ha azt szeretné, hogy a Szállítók névsorozattal legyenek elnevezve, válassza a „Névsorozat” lehetőséget."
 
 #: islands/src/project_costing/components/CostBreakdown.vue:20
 #: islands/src/project_costing/components/CostTrend.vue:22
@@ -14554,8 +14554,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Review how a goal is going'
 #: erpnext/quality_management/onboarding_step/create_quality_review/create_quality_review.json:5
-msgid "Compare the results against the goal, and decide what to change. See [Quality Management](https://docs.frappe.io/erpnext/user/manual/en/quality-management)."
-msgstr "Hasonlítsa össze az eredményeket a céllal, és döntse el, mit kell módosítani. Lásd: [Minőségirányítás](https://docs.frappe.io/erpnext/user/manual/en/quality-management)."
+msgid "Compare the results against the goal, and decide what to change."
+msgstr "Hasonlítsa össze az eredményeket a céllal, és döntse el, mit kell módosítani."
 
 #: erpnext/manufacturing/doctype/bom_creator/bom_creator.js:100
 msgid "Compare with Previous Revision"
@@ -14814,8 +14814,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Set up an asset category'
 #: erpnext/assets/onboarding_step/create_asset_category/create_asset_category.json:5
-msgid "Computers, vehicles, furniture: how each kind depreciates, and which accounts it posts to. See [Asset Category](https://docs.frappe.io/erpnext/user/manual/en/asset-category)."
-msgstr "Számítógépek, járművek, bútorok: hogyan értékcsökken az egyes fajták, és mely számlákra könyvelődnek. Lásd: [Eszközkategória](https://docs.frappe.io/erpnext/user/manual/en/asset-category)."
+msgid "Computers, vehicles, furniture: how each kind depreciates, and which accounts it posts to."
+msgstr "Számítógépek, járművek, bútorok: hogyan értékcsökken az egyes fajták, és mely számlákra könyvelődnek."
 
 #. Label of the condition (Code) field in DocType 'Inventory Dimension'
 #: erpnext/stock/doctype/inventory_dimension/inventory_dimension.json:89
@@ -14893,8 +14893,8 @@ msgstr "Megerősítés a könyvelési dátum visszaállítása előtt"
 
 #. Description of the Onboarding Step 'Confirm a sales order'
 #: erpnext/selling/onboarding_step/create_sales_order/create_sales_order.json:5
-msgid "Confirm what the customer ordered and when it is due. Deliver and invoice from the order itself. See [Sales Order](https://docs.frappe.io/erpnext/user/manual/en/sales-order)."
-msgstr "Erősítse meg, mit rendelt a vevő és mikorra esedékes. A szállítást és a számlázást magából a rendelésből indítsa. Lásd: [Vevői rendelés](https://docs.frappe.io/erpnext/user/manual/en/sales-order)."
+msgid "Confirm what the customer ordered and when it is due. Deliver and invoice from the order itself."
+msgstr "Erősítse meg, mit rendelt a vevő és mikorra esedékes. A szállítást és a számlázást magából a rendelésből indítsa."
 
 #. Label of the final_confirmation_date (Date) field in DocType 'Employee'
 #: erpnext/setup/doctype/employee/employee.json:326
@@ -18805,8 +18805,8 @@ msgstr "Követelések"
 
 #. Description of the Onboarding Step 'Plan a work order'
 #: erpnext/manufacturing/onboarding_step/create_work_order/create_work_order.json:5
-msgid "Decide how many to make. The raw materials you need are worked out from the BOM. See [Work Order](https://docs.frappe.io/erpnext/user/manual/en/work-order)."
-msgstr "Döntse el, hány darabot gyártson. A szükséges nyersanyagok a anyagjegyzék (BOM) alapján kerülnek kiszámításra. Lásd: [Munkarendelés](https://docs.frappe.io/erpnext/user/manual/en/work-order)."
+msgid "Decide how many to make. The raw materials you need are worked out from the BOM."
+msgstr "Döntse el, hány darabot gyártson. A szükséges nyersanyagok a anyagjegyzék (BOM) alapján kerülnek kiszámításra."
 
 #. Title of an Onboarding Step
 #: erpnext/quality_management/onboarding_step/create_quality_inspection_template/create_quality_inspection_template.json:19
@@ -20288,8 +20288,8 @@ msgstr "Értékcsökkenés visszaírással kiküszöbölve"
 
 #. Description of the Onboarding Step 'Check its depreciation'
 #: erpnext/assets/onboarding_step/view_asset_depreciation/view_asset_depreciation.json:5
-msgid "Depreciation is posted on schedule, asset by asset, without a journal entry from you. See [Depreciation](https://docs.frappe.io/erpnext/user/manual/en/asset-depreciation)."
-msgstr "Az értékcsökkenés az ütemezés szerint, eszközönként könyvelődik, az Ön általi könyvelési tétel nélkül. Lásd: [Értékcsökkenés](https://docs.frappe.io/erpnext/user/manual/en/asset-depreciation)."
+msgid "Depreciation is posted on schedule, asset by asset, without a journal entry from you."
+msgstr "Az értékcsökkenés az ütemezés szerint, eszközönként könyvelődik, az Ön általi könyvelési tétel nélkül."
 
 #. Label of the description_rules (Table) field in DocType 'Bank Transaction
 #. Rule'
@@ -21951,8 +21951,8 @@ msgstr "EMU of current"
 #. Label of a Desktop Icon
 #: erpnext/desktop_icon/erpnext.json:9
 #: erpnext/public/js/shop_floor/shop_floor.js:105
-msgid "ERPNext"
-msgstr "ERPNext"
+msgid "ClickNBalance"
+msgstr "ClickNBalance"
 
 #. Label of a Desktop Icon
 #. Name of a Workspace
@@ -21960,18 +21960,18 @@ msgstr "ERPNext"
 #: erpnext/desktop_icon/erpnext_settings.json:10
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:19
 #: erpnext/workspace_sidebar/erpnext_settings.json:243
-msgid "ERPNext Settings"
-msgstr "ERPNext beállítások"
+msgid "ClickNBalance Settings"
+msgstr "ClickNBalance beállítások"
 
 #. Label of the user_id (Data) field in DocType 'Employee Group Table'
 #: erpnext/setup/doctype/employee_group_table/employee_group_table.json:32
-msgid "ERPNext User ID"
-msgstr "ERPNext felhasználói azonosító"
+msgid "User ID"
+msgstr "felhasználói azonosító"
 
 #. Description of the 'Maintain Stock' (Check) field in DocType 'Item'
 #: erpnext/stock/doctype/item/item.json:244
-msgid "ERPNext will make a stock ledger entry for each transaction of this item. Keep unchecked for non-stock or service items."
-msgstr "Az ERPNext minden egyes tranzakcióhoz készletnyilvántartási tételt készít. Hagyja üresen a nem raktáron lévő vagy szolgáltatási tételeket."
+msgid "ClickNBalance will make a stock ledger entry for each transaction of this item. Keep unchecked for non-stock or service items."
+msgstr "Az ClickNBalance minden egyes tranzakcióhoz készletnyilvántartási tételt készít. Hagyja üresen a nem raktáron lévő vagy szolgáltatási tételeket."
 
 #. Option for the 'How often should project be updated of Total Purchase Cost
 #. ?' (Select) field in DocType 'Buying Settings'
@@ -23313,8 +23313,8 @@ msgstr "Minden könyvelt értékcsökkenés, eszközönként."
 
 #. Description of the Onboarding Step 'Follow every movement'
 #: erpnext/stock/onboarding_step/view_stock_ledger/view_stock_ledger.json:5
-msgid "Every movement of every item, in and out, with the balance after each. See [Stock Ledger](https://docs.frappe.io/erpnext/user/manual/en/stock-ledger)."
-msgstr "Minden tétel minden mozgása, be- és kimenő, mindegyik után az egyenleggel. Lásd: [Készletnyilvántartás](https://docs.frappe.io/erpnext/user/manual/en/stock-ledger)."
+msgid "Every movement of every item, in and out, with the balance after each."
+msgstr "Minden tétel minden mozgása, be- és kimenő, mindegyik után az egyenleggel."
 
 #. Description of a report in the Onboarding Step 'Follow every movement'
 #: erpnext/stock/onboarding_step/view_stock_ledger/view_stock_ledger.json:17
@@ -23323,8 +23323,8 @@ msgstr "Minden tétel minden mozgása, be- és kimenő."
 
 #. Description of the Onboarding Step 'Trace every posting'
 #: erpnext/accounts/onboarding_step/view_general_ledger/view_general_ledger.json:5
-msgid "Every posting from your invoices and payments, with its debit and credit. See [General Ledger](https://docs.frappe.io/erpnext/user/manual/en/general-ledger)."
-msgstr "Minden könyvelés a számláiból és fizetéseiből, a tartozik és követel tételeivel. Lásd: [Főkönyv](https://docs.frappe.io/erpnext/user/manual/en/general-ledger)."
+msgid "Every posting from your invoices and payments, with its debit and credit."
+msgstr "Minden könyvelés a számláiból és fizetéseiből, a tartozik és követel tételeivel."
 
 #. Description of a report in the Onboarding Step 'Trace every posting'
 #: erpnext/accounts/onboarding_step/view_general_ledger/view_general_ledger.json:18
@@ -23356,8 +23356,8 @@ msgstr "Minden munkarendelés, annak előrehaladása és a késések."
 
 #. Description of the Onboarding Step 'See how production is going'
 #: erpnext/manufacturing/onboarding_step/view_work_order_summary_report/view_work_order_summary_report.json:5
-msgid "Every work order, how far along it is, and what is running late. See [Work Order Summary](https://docs.frappe.io/erpnext/user/manual/en/work-order-summary)."
-msgstr "Minden munkarendelés, annak előrehaladása és a késések. Lásd: [Munkarendelés összefoglalás](https://docs.frappe.io/erpnext/user/manual/en/work-order-summary)."
+msgid "Every work order, how far along it is, and what is running late."
+msgstr "Minden munkarendelés, annak előrehaladása és a késések."
 
 #: erpnext/manufacturing/page/production_plan_visualizer/production_plan_visualizer.js:331
 msgid "Everything requested or in stock"
@@ -25407,8 +25407,8 @@ msgstr "A(z) {0} tételnél a mennyiségnek pozitív számnak kell lennie"
 
 #. Description of the Onboarding Step 'Post a journal entry'
 #: erpnext/accounts/onboarding_step/create_journal_entry/create_journal_entry.json:5
-msgid "For anything that isn't an invoice or a payment: accruals, depreciation, or fixing a mistake. See [Journal Entry](https://docs.frappe.io/erpnext/user/manual/en/journal-entry)."
-msgstr "Minden olyanhoz, ami nem számla vagy fizetés: elhatárolások, értékcsökkenés vagy hiba javítása. Lásd: [Könyvelési tétel](https://docs.frappe.io/erpnext/user/manual/en/journal-entry)."
+msgid "For anything that isn't an invoice or a payment: accruals, depreciation, or fixing a mistake."
+msgstr "Minden olyanhoz, ami nem számla vagy fizetés: elhatárolások, értékcsökkenés vagy hiba javítása."
 
 #. Description of the 'Income Account' (Link) field in DocType 'Dunning'
 #: erpnext/accounts/doctype/dunning/dunning.json:257
@@ -25667,8 +25667,8 @@ msgid "Frappe CRM Allowed User"
 msgstr "Frappe CRM engedélyezett felhasználó"
 
 #: erpnext/crm/frappe_crm_api.py:196
-msgid "Frappe CRM data synchronization is not enabled on ERPNext. Contact System Manager of ERPNext."
-msgstr "A Frappe CRM adatszinkronizálás nincs engedélyezve az ERPNextben. Forduljon az ERPNext rendszergazdájához."
+msgid "Frappe CRM data synchronization is not enabled on ClickNBalance. Contact your System Manager."
+msgstr "A Frappe CRM adatszinkronizálás nincs engedélyezve az ClickNBalanceben. Forduljon az ClickNBalance rendszergazdájához."
 
 #: erpnext/setup/install.py:317
 msgid "Frappe School"
@@ -26058,8 +26058,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Move stock between warehouses'
 #: erpnext/stock/onboarding_step/move_stock/move_stock.json:5
-msgid "From the store to the shop floor, or between branches. See [Stock Entry](https://docs.frappe.io/erpnext/user/manual/en/stock-entry)."
-msgstr "A raktárból az üzembe, vagy telephelyek között. Lásd: [Készletmozgás](https://docs.frappe.io/erpnext/user/manual/en/stock-entry)."
+msgid "From the store to the shop floor, or between branches."
+msgstr "A raktárból az üzembe, vagy telephelyek között."
 
 #. Label of the from_time (Time) field in DocType 'Project'
 #: erpnext/projects/doctype/project/project.json:428
@@ -26760,8 +26760,8 @@ msgstr "Megállók lekérése innen"
 
 #. Title of the Module Onboarding 'Organization Onboarding'
 #: erpnext/setup/module_onboarding/organization_onboarding/organization_onboarding.json:55
-msgid "Get to know ERPNext"
-msgstr "Ismerkedjen meg az ERPNext-tel"
+msgid "Get to know ClickNBalance"
+msgstr "Ismerkedjen meg az ClickNBalance-tel"
 
 #. Title of the Module Onboarding 'Accounting Onboarding'
 #. Title of an Onboarding Step
@@ -26839,8 +26839,8 @@ msgstr "Az áruk már érkeznek a kifizetés ellenében {0}"
 
 #. Description of the Onboarding Step 'Add an item you buy'
 #: erpnext/buying/onboarding_step/create_buying_item/create_buying_item.json:5
-msgid "Goods or services you buy from suppliers. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item)."
-msgstr "Az áruk vagy szolgáltatások, amelyeket beszállítóktól vásárol. Lásd: [Tétel](https://docs.frappe.io/erpnext/user/manual/en/item)."
+msgid "Goods or services you buy from suppliers."
+msgstr "Az áruk vagy szolgáltatások, amelyeket beszállítóktól vásárol."
 
 #: erpnext/setup/setup_wizard/operations/install_fixtures.py:199
 msgid "Government"
@@ -27834,8 +27834,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Enter the stock you have today'
 #: erpnext/stock/onboarding_step/create_opening_stock/create_opening_stock.json:5
-msgid "How much of each item is on your shelves, and what it is worth. From here, every receipt and delivery keeps it up to date. See [Stock Reconciliation](https://docs.frappe.io/erpnext/user/manual/en/stock-reconciliation)."
-msgstr "Hogy az egyes tételekből mennyi van a polcain, és mennyit érnek. Innentől minden bevételezés és szállítás naprakészen tartja ezt. Lásd: [Készletegyeztetés](https://docs.frappe.io/erpnext/user/manual/en/stock-reconciliation)."
+msgid "How much of each item is on your shelves, and what it is worth. From here, every receipt and delivery keeps it up to date."
+msgstr "Hogy az egyes tételekből mennyi van a polcain, és mennyit érnek. Innentől minden bevételezés és szállítás naprakészen tartja ezt."
 
 #. Description of a DocType
 #: erpnext/manufacturing/doctype/master_production_schedule/master_production_schedule.json:6
@@ -28161,18 +28161,14 @@ msgstr "Ha engedélyezve van, auto Serial \n"
 #. Description of the 'Consider Projected Qty in Calculation' (Check) field in
 #. DocType 'Production Plan'
 #: erpnext/manufacturing/doctype/production_plan/production_plan.json:425
-msgid "If enabled, formula for <b>Qty to Order</b>: <br>\n"
-"Required Qty (BOM) - <a href=\"https://docs.frappe.io/erpnext/user/manual/en/projected-quantity\" rel=\"noopener noreferrer\">Projected Qty</a>. <br> This helps avoid over-ordering."
-msgstr "Ha engedélyezve van, a <b>Qty to Order</b> képlete: <br>\n"
-"Required Qty (BOM) - <a href=\"https://docs.frappe.io/erpnext/user/manual/en/projected-quantity\" rel=\"noopener noreferrer\">Projected Qty</a>. <br> Ez segít elkerülni az over-orderinget."
+msgid "If enabled, formula for <b>Qty to Order</b>: <br>\nRequired Qty (BOM) - Projected Qty. <br> This helps avoid over-ordering."
+msgstr "Ha engedélyezve van, a <b>Qty to Order</b> képlete: <br>\nRequired Qty (BOM) - Projected Qty. <br> Ez segít elkerülni az over-orderinget."
 
 #. Description of the 'Consider Projected Qty in Calculation (RM)' (Check)
 #. field in DocType 'Production Plan'
 #: erpnext/manufacturing/doctype/production_plan/production_plan.json:243
-msgid "If enabled, formula for <b>Required Qty</b>: <br>\n"
-"Required Qty (BOM) - <a href=\"https://docs.frappe.io/erpnext/user/manual/en/projected-quantity\" rel=\"noopener noreferrer\">Projected Qty</a>. <br> This helps avoid over-ordering."
-msgstr "Ha engedélyezve van, a <b>Required Qty</b> képlete: <br>\n"
-"Required Qty (BOM) - <a href=\"https://docs.frappe.io/erpnext/user/manual/en/projected-quantity\" rel=\"noopener noreferrer\">Projected Qty</a>. <br> Ez segít elkerülni az over-orderinget."
+msgid "If enabled, formula for <b>Required Qty</b>: <br>\nRequired Qty (BOM) - Projected Qty. <br> This helps avoid over-ordering."
+msgstr "Ha engedélyezve van, a <b>Required Qty</b> képlete: <br>\nRequired Qty (BOM) - Projected Qty. <br> Ez segít elkerülni az over-orderinget."
 
 #. Description of the 'Create Ledger Entries for Change Amount' (Check) field
 #. in DocType 'POS Settings'
@@ -28448,12 +28444,12 @@ msgid "If this item has variants, then it cannot be selected in sales orders etc
 msgstr "Ha ennek a tételnek vannak változatai, akkor nem lehet kiválasztani a vevői rendeléseken stb."
 
 #: erpnext/buying/doctype/buying_settings/buying_settings.js:76
-msgid "If this option is configured 'Yes', ERPNext will prevent you from creating a Purchase Invoice or Receipt without creating a Purchase Order first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Order' checkbox in the Supplier master."
-msgstr "Ha ez az opció „Igen” -re van konfigurálva, az ERPNext megakadályozza, hogy vásárlási számlát vagy nyugtát hozzon létre anélkül, hogy először megrendelést hozna létre. Ez a konfiguráció felülírható egy adott szállító számára, ha engedélyezi a Beszállítói mester „Beszerzési számla létrehozásának engedélyezése vásárlási megrendelés nélkül” jelölőnégyzetét."
+msgid "If this option is configured 'Yes', ClickNBalance will prevent you from creating a Purchase Invoice or Receipt without creating a Purchase Order first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Order' checkbox in the Supplier master."
+msgstr "Ha ez az opció „Igen” -re van konfigurálva, az ClickNBalance megakadályozza, hogy vásárlási számlát vagy nyugtát hozzon létre anélkül, hogy először megrendelést hozna létre. Ez a konfiguráció felülírható egy adott szállító számára, ha engedélyezi a Beszállítói mester „Beszerzési számla létrehozásának engedélyezése vásárlási megrendelés nélkül” jelölőnégyzetét."
 
 #: erpnext/buying/doctype/buying_settings/buying_settings.js:83
-msgid "If this option is configured 'Yes', ERPNext will prevent you from creating a Purchase Invoice without creating a Purchase Receipt first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Receipt' checkbox in the Supplier master."
-msgstr "Ha ez az opció „Igen” -re van konfigurálva, az ERPNext megakadályozza a vásárlási számla létrehozását anélkül, hogy előbb létrehozná a vásárlási bizonylatot. Ez a konfiguráció felülírható egy adott szállító számára, ha engedélyezi a Beszállítói mester „Vásárlási számla létrehozásának engedélyezése vásárlási nyugta nélkül” jelölőnégyzetét."
+msgid "If this option is configured 'Yes', ClickNBalance will prevent you from creating a Purchase Invoice without creating a Purchase Receipt first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Receipt' checkbox in the Supplier master."
+msgstr "Ha ez az opció „Igen” -re van konfigurálva, az ClickNBalance megakadályozza a vásárlási számla létrehozását anélkül, hogy előbb létrehozná a vásárlási bizonylatot. Ez a konfiguráció felülírható egy adott szállító számára, ha engedélyezi a Beszállítói mester „Vásárlási számla létrehozásának engedélyezése vásárlási nyugta nélkül” jelölőnégyzetét."
 
 #: erpnext/manufacturing/doctype/manufacturing_settings/manufacturing_settings.js:10
 msgid "If ticked, multiple materials can be used for a single Work Order. This is useful if one or more time consuming products are being manufactured."
@@ -28478,8 +28474,8 @@ msgid "If yes, then this warehouse will be used to store rejected materials"
 msgstr "Ha igen, akkor ezt a raktárat selejtes anyagok tárolására fogják használni"
 
 #: erpnext/stock/doctype/item/item.js:1644
-msgid "If you are maintaining stock of this Item in your Inventory, ERPNext will make a stock ledger entry for each transaction of this item."
-msgstr "Ha raktáron tartja ezt a tételt a készletében, az ERPNext minden egyes tranzakcióról készletnyilvántartási tételt készít."
+msgid "If you are maintaining stock of this Item in your Inventory, ClickNBalance will make a stock ledger entry for each transaction of this item."
+msgstr "Ha raktáron tartja ezt a tételt a készletében, az ClickNBalance minden egyes tranzakcióról készletnyilvántartási tételt készít."
 
 #. Description of the 'Unreconciled Entries' (Section Break) field in DocType
 #. 'Payment Reconciliation'
@@ -28731,8 +28727,8 @@ msgstr "Importálás CSV fájl használatával"
 
 #. Description of the Onboarding Step 'Match your bank statement'
 #: erpnext/accounts/onboarding_step/open_banking/open_banking.json:5
-msgid "Import a statement from your bank and pair each line with a payment, so your books agree with it. See [Bank Reconciliation](https://docs.frappe.io/erpnext/user/manual/en/bank-reconciliation)."
-msgstr "Importáljon kivonatot a bankjából, és párosítsa minden sorát egy fizetéssel, hogy könyvei egyezzenek vele. Lásd: [Banki egyeztetés](https://docs.frappe.io/erpnext/user/manual/en/bank-reconciliation)."
+msgid "Import a statement from your bank and pair each line with a payment, so your books agree with it."
+msgstr "Importáljon kivonatot a bankjából, és párosítsa minden sorát egy fizetéssel, hogy könyvei egyezzenek vele."
 
 #: erpnext/edi/doctype/code_list/code_list_import.js:131
 #, python-brace-format
@@ -31590,8 +31586,8 @@ msgstr "A tételek összevonása után akár néhány órát is igénybe vehet, 
 
 #. Description of the Onboarding Step 'Pay your supplier'
 #: erpnext/buying/onboarding_step/pay_supplier/pay_supplier.json:5
-msgid "It clears their bill and takes the money out of your bank or cash account. See [Payment Entry](https://docs.frappe.io/erpnext/user/manual/en/payment-entry)."
-msgstr "Kifizeti a beszállító számláját, és az összeget levonja az Ön bank- vagy pénztárszámlájáról. Lásd: [Fizetési tétel](https://docs.frappe.io/erpnext/user/manual/en/payment-entry)."
+msgid "It clears their bill and takes the money out of your bank or cash account."
+msgstr "Kifizeti a beszállító számláját, és az összeget levonja az Ön bank- vagy pénztárszámlájáról."
 
 #: erpnext/stock/report/stock_valuation_comparison/stock_valuation_comparison.py:536
 #: erpnext/stock/valuation_adjustment.py:396
@@ -31600,8 +31596,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Enter a supplier's bill'
 #: erpnext/accounts/onboarding_step/create_accounting_purchase_invoice/create_accounting_purchase_invoice.json:5
-msgid "It posts the expense, and what you owe the supplier, to your ledger. See [Purchase Invoice](https://docs.frappe.io/erpnext/user/manual/en/purchase-invoice)."
-msgstr "Rögzíti a költséget és a beszállító felé fennálló tartozást a főkönyvben. Lásd: [Beszállítói számla](https://docs.frappe.io/erpnext/user/manual/en/purchase-invoice)."
+msgid "It posts the expense, and what you owe the supplier, to your ledger."
+msgstr "Rögzíti a költséget és a beszállító felé fennálló tartozást a főkönyvben."
 
 #: banking/src/components/features/BankReconciliation/BankBalance.tsx:138
 msgid "It takes into account all the transactions that have been posted and subtracts the transactions that have not cleared yet."
@@ -34312,12 +34308,6 @@ msgstr "Érdeklődők"
 #: erpnext/utilities/activation.py:80
 msgid "Leads help you get business, add all your contacts and more as your leads"
 msgstr "Érdeklődések segítenek az üzletben, hozá adja a kapcsolatokat, és több érdeklődőhöz vezet"
-
-#. Description of the 'Enable Common Party Accounting' (Check) field in DocType
-#. 'Accounts Settings'
-#: erpnext/accounts/doctype/accounts_settings/accounts_settings.json:322
-msgid "Learn about <a href=\"https://docs.frappe.io/erpnext/user/manual/en/common_party_accounting\" rel=\"noopener noreferrer\">Common Party</a>"
-msgstr "További információ: <a href=\"https://docs.frappe.io/erpnext/user/manual/en/common_party_accounting\" rel=\"noopener noreferrer\">Common Party</a>"
 
 #. Label of the leave_encashed (Select) field in DocType 'Employee'
 #: erpnext/setup/doctype/employee/employee.json:651
@@ -39368,8 +39358,8 @@ msgstr "Nincs elkezdve"
 
 #. Description of the Onboarding Step 'Record a supplier's quote'
 #: erpnext/buying/onboarding_step/create_supplier_quotation/create_supplier_quotation.json:5
-msgid "Note down a price a supplier offered, so you can compare suppliers before you order. See [Supplier Quotation](https://docs.frappe.io/erpnext/user/manual/en/supplier-quotation)."
-msgstr "Jegyezze fel a beszállító által kínált árat, hogy rendelés előtt összehasonlíthassa a beszállítókat. Lásd: [Beszállítói ajánlat](https://docs.frappe.io/erpnext/user/manual/en/supplier-quotation)."
+msgid "Note down a price a supplier offered, so you can compare suppliers before you order."
+msgstr "Jegyezze fel a beszállító által kínált árat, hogy rendelés előtt összehasonlíthassa a beszállítókat."
 
 #: erpnext/manufacturing/doctype/bom_update_log/bom_update_log_list.js:21
 msgid "Note: Automatic log deletion only applies to logs of type <i>Update Cost</i>"
@@ -39893,8 +39883,8 @@ msgstr "A munkarendelés lezárását követően az már nem folytatható."
 
 #. Description of the Onboarding Step 'Quote a price'
 #: erpnext/selling/onboarding_step/create_quotation/create_quotation.json:5
-msgid "Once the customer agrees, turn it into a sales order or an invoice from the quotation itself. See [Quotation](https://docs.frappe.io/erpnext/user/manual/en/quotation)."
-msgstr "Amint a vevő egyetértett, az árajánlatból közvetlenül készíthet vevői rendelést vagy számlát. Lásd: [Árajánlat](https://docs.frappe.io/erpnext/user/manual/en/quotation)."
+msgid "Once the customer agrees, turn it into a sales order or an invoice from the quotation itself."
+msgstr "Amint a vevő egyetértett, az árajánlatból közvetlenül készíthet vevői rendelést vagy számlát."
 
 #: erpnext/stock/doctype/item_standard_cost/item_standard_cost.py:76
 #, python-brace-format
@@ -41194,8 +41184,8 @@ msgstr "Megrendelési érték"
 
 #. Description of the Onboarding Step 'Place a purchase order'
 #: erpnext/buying/onboarding_step/create_purchase_order/create_purchase_order.json:5
-msgid "Order from the supplier. When the goods arrive, receive them and record the bill from the order itself. See [Purchase Order](https://docs.frappe.io/erpnext/user/manual/en/purchase-order)."
-msgstr "Rendelje meg a beszállítótól. Amikor az áruk megérkeznek, vegye át azokat, és rögzítse a számlát közvetlenül magából a rendelésből. Lásd: [Beszerzési megrendelés](https://docs.frappe.io/erpnext/user/manual/en/purchase-order)."
+msgid "Order from the supplier. When the goods arrive, receive them and record the bill from the order itself."
+msgstr "Rendelje meg a beszállítótól. Amikor az áruk megérkeznek, vegye át azokat, és rögzítse a számlát közvetlenül magából a rendelésből."
 
 #. Title of the Module Onboarding 'Buying Onboarding'
 #. Title of an Onboarding Step
@@ -51631,8 +51621,8 @@ msgstr "A(z) {0} nyersanyag a(z) {1} tételhez van rendelve, amely nem ennek a b
 
 #. Description of the Onboarding Step 'Finish making it'
 #: erpnext/manufacturing/onboarding_step/finish_work_order/finish_work_order.json:5
-msgid "Raw materials come out of stock and the finished products go in. From the work order, **Finish** fills this in for you. See [Stock Entry](https://docs.frappe.io/erpnext/user/manual/en/stock-entry)."
-msgstr "A nyersanyagok kikerülnek a készletből, a késztermékek pedig bekerülnek. A munkarendelésből a **Befejezés** gomb automatikusan kitölti ezt. Lásd: [Készletmozgás](https://docs.frappe.io/erpnext/user/manual/en/stock-entry)."
+msgid "Raw materials come out of stock and the finished products go in. From the work order, **Finish** fills this in for you."
+msgstr "A nyersanyagok kikerülnek a készletből, a késztermékek pedig bekerülnek. A munkarendelésből a **Befejezés** gomb automatikusan kitölti ezt."
 
 #. Description of the 'Validate consumed quantity (as per BOM)' (Check) field
 #. in DocType 'Buying Settings'
@@ -52310,18 +52300,18 @@ msgstr "Belső átvezetés rögzítése másik bank-, hitelkártya- vagy pénzt�
 
 #. Description of the Onboarding Step 'Log time against it'
 #: erpnext/projects/onboarding_step/create_timesheet/create_timesheet.json:5
-msgid "Record the hours spent on tasks. Bill them to the customer or use them to cost the project. See [Timesheet](https://docs.frappe.io/erpnext/user/manual/en/timesheets)."
-msgstr "Rögzítse a feladatokra fordított órákat. Számlázza ki őket a vevőnek, vagy használja fel a projekt költségének kiszámításához. Lásd: [Munkaidő-kimutatás](https://docs.frappe.io/erpnext/user/manual/en/timesheets)."
+msgid "Record the hours spent on tasks. Bill them to the customer or use them to cost the project."
+msgstr "Rögzítse a feladatokra fordított órákat. Számlázza ki őket a vevőnek, vagy használja fel a projekt költségének kiszámításához."
 
 #. Description of the Onboarding Step 'Inspect goods coming in or going out'
 #: erpnext/quality_management/onboarding_step/create_quality_inspection/create_quality_inspection.json:5
-msgid "Record the results against a receipt or a delivery, and accept or reject the goods. See [Quality Inspection](https://docs.frappe.io/erpnext/user/manual/en/quality-inspection)."
-msgstr "Rögzítse az eredményeket egy bevételezéshez vagy szállításhoz, és fogadja el vagy utasítsa vissza az árut. Lásd: [Minőségellenőrzés](https://docs.frappe.io/erpnext/user/manual/en/quality-inspection)."
+msgid "Record the results against a receipt or a delivery, and accept or reject the goods."
+msgstr "Rögzítse az eredményeket egy bevételezéshez vagy szállításhoz, és fogadja el vagy utasítsa vissza az árut."
 
 #. Description of the Onboarding Step 'Hand it to a person or place'
 #: erpnext/assets/onboarding_step/create_asset_movement/create_asset_movement.json:5
-msgid "Record who has it and where it is, so you always know. See [Asset Movement](https://docs.frappe.io/erpnext/user/manual/en/asset-movement)."
-msgstr "Rögzítse, kinél van, és hol található, hogy mindig tudja. Lásd: [Eszközmozgás](https://docs.frappe.io/erpnext/user/manual/en/asset-movement)."
+msgid "Record who has it and where it is, so you always know."
+msgstr "Rögzítse, kinél van, és hol található, hogy mindig tudja."
 
 #. Label of the recording_html (HTML) field in DocType 'Call Log'
 #: erpnext/telephony/doctype/call_log/call_log.json:91
@@ -52659,8 +52649,8 @@ msgstr "Szabályos"
 
 #. Description of the Onboarding Step 'Plan maintenance visits'
 #: erpnext/quality_management/onboarding_step/create_maintenance_schedule/create_maintenance_schedule.json:5
-msgid "Regular service visits for equipment you sold, planned ahead for the whole contract. See [Maintenance Schedule](https://docs.frappe.io/erpnext/user/manual/en/maintenance-schedule)."
-msgstr "Rendszeres szervizlátogatások az Ön által eladott berendezésekhez, a teljes szerződésre előre tervezve. Lásd: [Karbantartási ütemterv](https://docs.frappe.io/erpnext/user/manual/en/maintenance-schedule)."
+msgid "Regular service visits for equipment you sold, planned ahead for the whole contract."
+msgstr "Rendszeres szervizlátogatások az Ön által eladott berendezésekhez, a teljes szerződésre előre tervezve."
 
 #: erpnext/stock/doctype/inventory_dimension/inventory_dimension.py:230
 msgid "Rejected "
@@ -57441,7 +57431,7 @@ msgstr ""
 
 #. Description of the '3D Model' (Attach) field in DocType 'BOM Creator Item'
 #: erpnext/manufacturing/doctype/bom_creator_item/bom_creator_item.json:331
-msgid "STEP, STL or GLB file of a material added in ERPNext, used to place it in the 3D model."
+msgid "STEP, STL or GLB file of a material added in ClickNBalance, used to place it in the 3D model."
 msgstr ""
 
 #. Label of the swift_number (Read Only) field in DocType 'Payment Request'
@@ -58399,11 +58389,6 @@ msgstr "Értékesítés és visszatérítés"
 #: erpnext/selling/onboarding_step/view_sales_analytics/view_sales_analytics.json:17
 msgid "Sales by customer, item or territory, over any period."
 msgstr "Értékesítés vevő, tétel vagy terület szerint, bármely időszakra."
-
-#. Description of the Onboarding Step 'Spot your best sellers'
-#: erpnext/selling/onboarding_step/view_sales_analytics/view_sales_analytics.json:5
-msgid "Sales by customer, item or territory, over any period. See [Sales Analytics](https://docs.frappe.io/erpnext/user/manual/en/sales-analytics)."
-msgstr "Értékesítés vevő, tétel vagy terület szerint, bármely időszakra. Lásd: [Értékesítési analitika](https://docs.frappe.io/erpnext/user/manual/en/sales-analytics)."
 
 #: islands/src/project_costing/components/BillingCard.vue:183
 msgid "Sales invoice"
@@ -60625,8 +60610,8 @@ msgstr "Szervíz szolgáltatások"
 
 #. Description of the Onboarding Step 'Schedule its upkeep'
 #: erpnext/assets/onboarding_step/create_asset_maintenance/create_asset_maintenance.json:5
-msgid "Servicing, inspections and calibration, with reminders to the team doing it. See [Asset Maintenance](https://docs.frappe.io/erpnext/user/manual/en/asset-maintenance)."
-msgstr "Karbantartás, ellenőrzések és kalibrálás, a végző csapatnak küldött emlékeztetőkkel. Lásd: [Eszközkarbantartás](https://docs.frappe.io/erpnext/user/manual/en/asset-maintenance)."
+msgid "Servicing, inspections and calibration, with reminders to the team doing it."
+msgstr "Karbantartás, ellenőrzések és kalibrálás, a végző csapatnak küldött emlékeztetőkkel."
 
 #. Label of the set_warehouse (Link) field in DocType 'Purchase Invoice'
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.json:590
@@ -62115,8 +62100,8 @@ msgstr "Valami hiba történt, kérjük próbálja újra"
 
 #. Description of the Onboarding Step 'Record an asset you already own'
 #: erpnext/assets/onboarding_step/create_existing_asset/create_existing_asset.json:5
-msgid "Something you bought before using ERPNext, with what you paid, where it is, and how much has already depreciated. See [Asset](https://docs.frappe.io/erpnext/user/manual/en/asset)."
-msgstr "Olyan dolog, amelyet az ERPNext használata előtt vásárolt, a kifizetett összeggel, a tárolási hellyel és azzal, hogy mekkora értékcsökkenés van már rajta. Lásd: [Eszköz](https://docs.frappe.io/erpnext/user/manual/en/asset)."
+msgid "Something you bought before using ClickNBalance, with what you paid, where it is, and how much has already depreciated."
+msgstr "Olyan dolog, amelyet az ClickNBalance használata előtt vásárolt, a kifizetett összeggel, a tárolási hellyel és azzal, hogy mekkora értékcsökkenés van már rajta."
 
 #. Description of a DocType
 #: erpnext/quality_management/doctype/quality_goal/quality_goal.json:5
@@ -62125,13 +62110,13 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Add a raw material'
 #: erpnext/manufacturing/onboarding_step/create_raw_materials/create_raw_materials.json:5
-msgid "Something you use to make your products, kept in the Raw Material group. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item)."
-msgstr "Olyan dolog, amelyet termékei előállításához használ, és a Nyersanyag csoportban tárol. Lásd: [Tétel](https://docs.frappe.io/erpnext/user/manual/en/item)."
+msgid "Something you use to make your products, kept in the Raw Material group."
+msgstr "Olyan dolog, amelyet termékei előállításához használ, és a Nyersanyag csoportban tárol."
 
 #. Description of the Onboarding Step 'Set a quality goal'
 #: erpnext/quality_management/onboarding_step/create_quality_goal/create_quality_goal.json:5
-msgid "Something you want to measure and improve, like on-time delivery or returns, reviewed on a schedule you choose. See [Quality Management](https://docs.frappe.io/erpnext/user/manual/en/quality-management)."
-msgstr "Olyan dolog, amelyet mérni és javítani szeretne, például a határidőre történő szállítás vagy a visszáruk, és amelyet az Ön által választott ütemezés szerint vizsgálnak felül. Lásd: [Minőségirányítás](https://docs.frappe.io/erpnext/user/manual/en/quality-management)."
+msgid "Something you want to measure and improve, like on-time delivery or returns, reviewed on a schedule you choose."
+msgstr "Olyan dolog, amelyet mérni és javítani szeretne, például a határidőre történő szállítás vagy a visszáruk, és amelyet az Ön által választott ütemezés szerint vizsgálnak felül."
 
 #. Description of a DocType
 #: erpnext/assets/doctype/asset/asset.json:7
@@ -63850,13 +63835,13 @@ msgstr "Stock frozen up to"
 
 #. Description of the Onboarding Step 'Ship to a customer'
 #: erpnext/stock/onboarding_step/create_delivery_note/create_delivery_note.json:5
-msgid "Stock goes down as the goods leave, and the invoice can be made from the delivery. See [Delivery Note](https://docs.frappe.io/erpnext/user/manual/en/delivery-note)."
-msgstr "Az áruk kiszállításakor a készlet csökken, a számla pedig a szállításból hozható létre. Lásd: [Szállítólevél](https://docs.frappe.io/erpnext/user/manual/en/delivery-note)."
+msgid "Stock goes down as the goods leave, and the invoice can be made from the delivery."
+msgstr "Az áruk kiszállításakor a készlet csökken, a számla pedig a szállításból hozható létre."
 
 #. Description of the Onboarding Step 'Receive goods from a supplier'
 #: erpnext/stock/onboarding_step/create_purchase_receipt/create_purchase_receipt.json:5
-msgid "Stock goes up in the warehouse you receive into, and the bill can be made from the receipt. See [Purchase Receipt](https://docs.frappe.io/erpnext/user/manual/en/purchase-receipt)."
-msgstr "A készlet a raktárban nő, ahová az árukat beérkezteti, a számla pedig a bevételezésből hozható létre. Lásd: [Beszerzési bevételezés](https://docs.frappe.io/erpnext/user/manual/en/purchase-receipt)."
+msgid "Stock goes up in the warehouse you receive into, and the bill can be made from the receipt."
+msgstr "A készlet a raktárban nő, ahová az árukat beérkezteti, a számla pedig a bevételezésből hozható létre."
 
 #: erpnext/stock/doctype/stock_reservation_entry/stock_reservation_entry.py:1339
 #, python-brace-format
@@ -66853,7 +66838,7 @@ msgid "The 3D file could not be loaded."
 msgstr ""
 
 #: erpnext/public/js/bom_creator/model_loaders.js:98
-msgid "The 3D viewer files are missing. Run yarn install for ERPNext."
+msgid "The 3D viewer files are missing. Run yarn install for ClickNBalance."
 msgstr ""
 
 #. Description of the 'Routing' (Link) field in DocType 'BOM Creator'
@@ -67081,8 +67066,8 @@ msgstr "A(z) {0} számlatípusa nem módosítható a(z) {1} típusról, mert hoz
 
 #. Description of the Onboarding Step 'Add the bank account you use'
 #: erpnext/accounts/onboarding_step/add_bank_account/add_bank_account.json:5
-msgid "The account your customers pay into and you pay from, linked to its account in your chart of accounts. See [Bank Account](https://docs.frappe.io/erpnext/user/manual/en/bank-account)."
-msgstr "Az a számla, amelyre vevői fizetnek és amelyről Ön fizet, a számlatükörben lévő megfelelő számlához kapcsolva. Lásd: [Bankszámla](https://docs.frappe.io/erpnext/user/manual/en/bank-account)."
+msgid "The account your customers pay into and you pay from, linked to its account in your chart of accounts."
+msgstr "Az a számla, amelyre vevői fizetnek és amelyről Ön fizet, a számlatükörben lévő megfelelő számlához kapcsolva."
 
 #: erpnext/accounts/doctype/cheque_print_template/cheque_print_template.py:264
 #, python-brace-format
@@ -67133,8 +67118,8 @@ msgstr "A(z) {0} készletmozgásban felhasznált kötegek mindössze {1} darab t
 
 #. Description of the Onboarding Step 'Enter their bill'
 #: erpnext/buying/onboarding_step/create_purchase_invoice/create_purchase_invoice.json:5
-msgid "The bill your supplier sent, so you know what you owe and when it is due. See [Purchase Invoice](https://docs.frappe.io/erpnext/user/manual/en/purchase-invoice)."
-msgstr "A szállítója által küldött számla, hogy tudja, mennyivel tartozik és mikorra esedékes. Lásd: [Beszállítói számla](https://docs.frappe.io/erpnext/user/manual/en/purchase-invoice)."
+msgid "The bill your supplier sent, so you know what you owe and when it is due."
+msgstr "A szállítója által küldött számla, hogy tudja, mennyivel tartozik és mikorra esedékes."
 
 #: erpnext/controllers/taxes_and_totals.py:307
 msgid "The cash or non-trade discount cannot be combined with discounts carried from other documents."
@@ -67445,8 +67430,8 @@ msgstr "A job card {0} {1} állapotban van, ezért nem indítható újra."
 
 #. Description of the Onboarding Step 'Add an asset item'
 #: erpnext/assets/onboarding_step/create_asset_item/create_asset_item.json:5
-msgid "The kind of thing you own, marked as a fixed asset. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item)."
-msgstr "Az a típusú dolog, amely az Ön tulajdonában van, tárgyi eszközként megjelölve. Lásd: [Tétel](https://docs.frappe.io/erpnext/user/manual/en/item)."
+msgid "The kind of thing you own, marked as a fixed asset."
+msgstr "Az a típusú dolog, amely az Ön tulajdonában van, tárgyi eszközként megjelölve."
 
 #: erpnext/accounts/doctype/bank_transaction_rule/bank_transaction_rule.py:129
 msgid "The last account row must not have any debit or credit amounts set."
@@ -67542,8 +67527,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Decide what to check'
 #: erpnext/quality_management/onboarding_step/create_quality_inspection_template/create_quality_inspection_template.json:5
-msgid "The parameters to inspect and what counts as a pass, reused on every inspection. See [Quality Inspection Template](https://docs.frappe.io/erpnext/user/manual/en/quality-inspection-template)."
-msgstr "Az ellenőrizendő paraméterek és az, hogy mi számít sikeresnek, minden ellenőrzésnél újra felhasználásra kerülnek. Lásd: [Minőségellenőrzési sablon](https://docs.frappe.io/erpnext/user/manual/en/quality-inspection-template)."
+msgid "The parameters to inspect and what counts as a pass, reused on every inspection."
+msgstr "Az ellenőrizendő paraméterek és az, hogy mi számít sikeresnek, minden ellenőrzésnél újra felhasználásra kerülnek."
 
 #: erpnext/accounts/doctype/chart_of_accounts_importer/chart_of_accounts_importer.py:237
 #, python-brace-format
@@ -67660,10 +67645,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Write its bill of materials'
 #: erpnext/manufacturing/onboarding_step/create_bill_of_materials/create_bill_of_materials.json:5
-msgid "The raw materials, and how much of each, that go into one unit of your product. Submit it to use it in production. See [BOM](https://docs.frappe.io/erpnext/user/manual/en/bill-of-materials).\n\n"
-"Sending some of the work to a supplier? See [Subcontracting](https://docs.frappe.io/erpnext/user/manual/en/subcontracting)."
-msgstr "Azok az alapanyagok és azok mennyisége, amelyek a termék egy egységébe kerülnek. Küldje be, hogy a gyártásban használhassa. Lásd: [Anyagjegyzék](https://docs.frappe.io/erpnext/user/manual/en/bill-of-materials).\n\n"
-"Bízza-e a munka egy részét szállítóra? Lásd: [Alvállalkozás](https://docs.frappe.io/erpnext/user/manual/en/subcontracting)."
+msgid "The raw materials, and how much of each, that go into one unit of your product. Submit it to use it in production."
+msgstr "Azok az alapanyagok és azok mennyisége, amelyek a termék egy egységébe kerülnek. Küldje be, hogy a gyártásban használhassa."
 
 #: banking/src/pages/BankStatementImporter.tsx:205
 msgid "The reference number of the transaction"
@@ -67801,13 +67784,13 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Write down how the work is done'
 #: erpnext/quality_management/onboarding_step/create_quality_procedure/create_quality_procedure.json:5
-msgid "The steps your team follows, so it is done the same way every time. See [Quality Management](https://docs.frappe.io/erpnext/user/manual/en/quality-management)."
-msgstr "Azok a lépések, amelyeket csapata követ, hogy a munkát minden alkalommal ugyanúgy végezzék el. Lásd: [Minőségirányítás](https://docs.frappe.io/erpnext/user/manual/en/quality-management)."
+msgid "The steps your team follows, so it is done the same way every time."
+msgstr "Azok a lépések, amelyeket csapata követ, hogy a munkát minden alkalommal ugyanúgy végezzék el."
 
 #: erpnext/stock/stock_ledger.py:1276
 #, python-brace-format
-msgid "The stock for the item {0} in the {1} warehouse was negative on the {2}. You should create a positive entry {3} before the date {4} and time {5} to post the correct valuation rate. For more details, please read the <a href='https://docs.erpnext.com/docs/user/manual/en/stock-adjustment-cogs-with-negative-stock'>documentation</a>."
-msgstr "A(z) {0} item stock értéke a(z) {1} warehouse alatt negatív volt ekkor: {2}. A helyes valuation rate könyveléséhez hozzon létre pozitív entry {3} értéket a(z) {4} dátum és {5} időpont előtt. További részletekért olvassa el a <a href='https://docs.erpnext.com/docs/user/manual/en/stock-adjustment-cogs-with-negative-stock'>documentation</a> oldalt."
+msgid "The stock for the item {0} in the {1} warehouse was negative on the {2}. You should create a positive entry {3} before the date {4} and time {5} to post the correct valuation rate."
+msgstr "A(z) {0} item stock értéke a(z) {1} warehouse alatt negatív volt ekkor: {2}. A helyes valuation rate könyveléséhez hozzon létre pozitív entry {3} értéket a(z) {4} dátum és {5} időpont előtt."
 
 #: erpnext/stock/doctype/stock_reconciliation/stock_reconciliation.py:981
 #, python-brace-format
@@ -67867,8 +67850,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Review your taxes'
 #: erpnext/accounts/onboarding_step/review_taxes/review_taxes.json:5
-msgid "The taxes that fill in on every invoice. We added your country's where we had them; check the rates match what you charge. Purchase taxes live in [Purchase Taxes and Charges Template](/desk/purchase-taxes-and-charges-template). See [Setting Up Taxes](https://docs.frappe.io/erpnext/user/manual/en/setting-up-taxes)."
-msgstr "Az adók, amelyek minden számlán kitöltődnek. Az Ön országának adóit ott adtuk hozzá, ahol rendelkezésünkre álltak; ellenőrizze, hogy a kulcsok megegyeznek-e az Ön által felszámítottakkal. A beszerzési adók itt érhetők el: [Beszerzési megrendelés adók és illetékek sablon](/desk/purchase-taxes-and-charges-template). Lásd: [Adók beállítása](https://docs.frappe.io/erpnext/user/manual/en/setting-up-taxes)."
+msgid "The taxes that fill in on every invoice. We added your country's where we had them; check the rates match what you charge. Purchase taxes live in [Purchase Taxes and Charges Template](/desk/purchase-taxes-and-charges-template)."
+msgstr "Az adók, amelyek minden számlán kitöltődnek. Az Ön országának adóit ott adtuk hozzá, ahol rendelkezésünkre álltak; ellenőrizze, hogy a kulcsok megegyeznek-e az Ön által felszámítottakkal. A beszerzési adók itt érhetők el: [Beszerzési megrendelés adók és illetékek sablon](/desk/purchase-taxes-and-charges-template). Lásd: Adók beállítása."
 
 #: erpnext/stock/doctype/material_request/material_request.py:500
 #, python-brace-format
@@ -68063,8 +68046,8 @@ msgid "There are no transactions in the system for the selected bank account and
 msgstr "A kiválasztott bankszámlához és dátumokhoz nincs a szűrőknek megfelelő tranzakció a rendszerben."
 
 #: erpnext/stock/doctype/item/item.js:1663
-msgid "There are two options to maintain valuation of stock. FIFO (first in - first out) and Moving Average. To understand this topic in detail please visit <a href='https://docs.frappe.io/erpnext/user/manual/en/calculation-of-valuation-rate-in-fifo-and-moving-average' target='_blank'>Item Valuation, FIFO and Moving Average.</a>"
-msgstr "Két lehetőség van a stock valuation kezelésére: FIFO (first in - first out) és Moving Average. A téma részletes megértéséhez látogassa meg ezt az oldalt: <a href='https://docs.frappe.io/erpnext/user/manual/en/calculation-of-valuation-rate-in-fifo-and-moving-average' target='_blank'>Item Valuation, FIFO and Moving Average.</a>"
+msgid "There are two options to maintain valuation of stock. FIFO (first in - first out) and Moving Average."
+msgstr "Két lehetőség van a stock valuation kezelésére: FIFO (first in - first out) és Moving Average."
 
 #: banking/src/components/features/BankReconciliation/MatchAndReconcile.tsx:982
 #, python-brace-format
@@ -68233,8 +68216,8 @@ msgid "This action will stop future billing. Are you sure you want to cancel thi
 msgstr "Ez a művelet leállítja a jövőbeni számlázást. Biztosan törölni szeretné ezt az előfizetést?"
 
 #: erpnext/accounts/doctype/bank_account/bank_account.js:35
-msgid "This action will unlink this account from any external service integrating ERPNext with your bank accounts. It cannot be undone. Are you certain ?"
-msgstr "Ez a művelet leválasztja ezt a bankszámlát az ERPNextet a bankszámláival összekapcsoló külső szolgáltatásokról. A művelet nem vonható vissza. Biztosan folytatja?"
+msgid "This action will unlink this account from any external service integrating ClickNBalance with your bank accounts. It cannot be undone. Are you certain ?"
+msgstr "Ez a művelet leválasztja ezt a bankszámlát az ClickNBalanceet a bankszámláival összekapcsoló külső szolgáltatásokról. A művelet nem vonható vissza. Biztosan folytatja?"
 
 #. Description of the 'Allow Sales Order creation for expired Quotation'
 #. (Check) field in DocType 'Selling Settings'
@@ -69322,7 +69305,7 @@ msgstr "Tonna-erő(Metrikus)"
 msgid "Too many columns. Export the report and print it using a spreadsheet application."
 msgstr "Túl sok oszlop. Exportálja a jelentést, és nyomtassa ki táblázatkezelő program segítségével."
 
-#. Label of a chart in the ERPNext Settings Workspace
+#. Label of a chart in the ClickNBalance Settings Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:6
 msgid "Top Customers"
 msgstr "Legjobb vevők"
@@ -70215,7 +70198,7 @@ msgstr "Beszállítói számlák teljes költsége (vállalati pénznem)"
 msgid "Total Views"
 msgstr "Összes megtekintés"
 
-#. Label of a number card in the ERPNext Settings Workspace
+#. Label of a number card in the ClickNBalance Settings Workspace
 #. Label of a number card in the Stock Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:35
 #: erpnext/stock/workspace/stock/stock.json:789
@@ -72380,8 +72363,8 @@ msgid "User has not applied rule on the invoice {0}"
 msgstr "A felhasználó nem alkalmazta a szabályt a(z) {0} számlán."
 
 #: erpnext/crm/frappe_crm_api.py:208
-msgid "User not allowed to synchronize data from Frappe CRM on ERPNext. Contact System Manager of ERPNext."
-msgstr "A felhasználó nem szinkronizálhat adatokat a Frappe CRM-ből az ERPNext-be. Forduljon az ERPNext rendszergazdájához."
+msgid "User not allowed to synchronize data from Frappe CRM on ClickNBalance. Contact your System Manager."
+msgstr "A felhasználó nem szinkronizálhat adatokat a Frappe CRM-ből az ClickNBalance-be. Forduljon az ClickNBalance rendszergazdájához."
 
 #: erpnext/setup/doctype/employee/employee.py:361
 #, python-brace-format
@@ -73527,8 +73510,8 @@ msgid "Vouchers"
 msgstr "Az utalványok"
 
 #: erpnext/patches/v15_0/remove_exotel_integration.py:33
-msgid "WARNING: Exotel app has been separated from ERPNext, please install the app to continue using Exotel integration."
-msgstr "FIGYELMEZTETÉS: az Exotel app különvált az ERPNext rendszertől; kérjük, telepítse az appot az Exotel integration további használatához."
+msgid "WARNING: Exotel app has been separated from ClickNBalance, please install the app to continue using Exotel integration."
+msgstr "FIGYELMEZTETÉS: az Exotel app különvált az ClickNBalance rendszertől; kérjük, telepítse az appot az Exotel integration további használatához."
 
 #. Label of the wip_composite_asset (Link) field in DocType 'Purchase Invoice
 #. Item'
@@ -74049,8 +74032,8 @@ msgstr "Az alapok beállítása nem sikerült"
 
 #. Description of the Onboarding Step 'Review your warehouses'
 #: erpnext/stock/onboarding_step/setup_warehouse/setup_warehouse.json:5
-msgid "We created a few to start with. Rename them, or add the places you actually keep stock. See [Warehouse](https://docs.frappe.io/erpnext/user/manual/en/warehouse)."
-msgstr "Néhányat már létrehoztunk kezdésként. Nevezze át őket, vagy adja hozzá azokat a helyeket, ahol ténylegesen tárolja a készletet. Lásd: [Raktár](https://docs.frappe.io/erpnext/user/manual/en/warehouse)."
+msgid "We created a few to start with. Rename them, or add the places you actually keep stock."
+msgstr "Néhányat már létrehoztunk kezdésként. Nevezze át őket, vagy adja hozzá azokat a helyeket, ahol ténylegesen tárolja a készletet."
 
 #: erpnext/templates/emails/appointment_confirmed.html:3
 msgid "We look forward to meeting you"
@@ -74058,8 +74041,8 @@ msgstr "Szeretettel várjuk"
 
 #. Description of the Onboarding Step 'Review your chart of accounts'
 #: erpnext/accounts/onboarding_step/chart_of_accounts/chart_of_accounts.json:5
-msgid "We set up a standard chart of accounts for your country. See how your accounts are grouped, and rename or add any to match how you report. See [Chart of Accounts](https://docs.frappe.io/erpnext/user/manual/en/chart-of-accounts)."
-msgstr "Az országának megfelelő alapértelmezett számlatükröt állítottuk be. Tekintse meg, hogyan vannak csoportosítva a számlái, és nevezze át vagy adjon hozzá újakat, hogy megfeleljenek a jelentéskészítés módjának. Lásd: [Számlatükör](https://docs.frappe.io/erpnext/user/manual/en/chart-of-accounts)."
+msgid "We set up a standard chart of accounts for your country. See how your accounts are grouped, and rename or add any to match how you report."
+msgstr "Az országának megfelelő alapértelmezett számlatükröt állítottuk be. Tekintse meg, hogyan vannak csoportosítva a számlái, és nevezze át vagy adjon hozzá újakat, hogy megfeleljenek a jelentéskészítés módjának."
 
 #: banking/src/pages/BankStatementImporter.tsx:169
 msgid "We support uploading CSV, XLSX, XLS and PDF files. Please make sure the file contains the correct columns."
@@ -74236,8 +74219,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Add a product you make'
 #: erpnext/manufacturing/onboarding_step/create_finished_goods/create_finished_goods.json:5
-msgid "What comes out at the end of production, kept in the Products group. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item)."
-msgstr "A gyártás végén készülő termék, amely a Termékek csoportban marad. Lásd: [Tétel](https://docs.frappe.io/erpnext/user/manual/en/item)."
+msgid "What comes out at the end of production, kept in the Products group."
+msgstr "A gyártás végén készülő termék, amely a Termékek csoportban marad."
 
 #: erpnext/templates/pages/help.html:12
 msgid "What do you need help with?"
@@ -74360,8 +74343,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Log a problem'
 #: erpnext/quality_management/onboarding_step/create_non_conformance/create_non_conformance.json:5
-msgid "When something falls short of the procedure, note what happened, the cause, and what you will do about it. See [Non Conformance](https://docs.frappe.io/erpnext/user/manual/en/non-conformance)."
-msgstr "Ha valami nem felel meg az eljárásnak, jegyezze fel, mi történt, mi az oka, és mit fog tenni ennek érdekében. Lásd: [Nem megfelelőség](https://docs.frappe.io/erpnext/user/manual/en/non-conformance)."
+msgid "When something falls short of the procedure, note what happened, the cause, and what you will do about it."
+msgstr "Ha valami nem felel meg az eljárásnak, jegyezze fel, mi történt, mi az oka, és mit fog tenni ennek érdekében."
 
 #: erpnext/projects/doctype/project/project.js:825
 msgid "When spending goes over"
@@ -74379,8 +74362,8 @@ msgstr "Ha ez be van kapcsolva, az anyagjegyzéket tételgyártás nélkül, nye
 
 #. Description of the Onboarding Step 'Get paid'
 #: erpnext/selling/onboarding_step/create_payment_entry/create_payment_entry.json:5
-msgid "When your customer pays, record it here. It is matched against their invoice, so you can see what is still owed. See [Payment Entry](https://docs.frappe.io/erpnext/user/manual/en/payment-entry)."
-msgstr "Amikor ügyfele fizet, rögzítse itt. A fizetést a számlához egyezteti a rendszer, így láthatja, mi van még hátra. Lásd: [Fizetési tétel](https://docs.frappe.io/erpnext/user/manual/en/payment-entry)."
+msgid "When your customer pays, record it here. It is matched against their invoice, so you can see what is still owed."
+msgstr "Amikor ügyfele fizet, rögzítse itt. A fizetést a számlához egyezteti a rendszer, így láthatja, mi van még hátra."
 
 #. Description of a DocType
 #: erpnext/accounts/doctype/cheque_print_template/cheque_print_template.json:6
@@ -74423,19 +74406,14 @@ msgstr "Kinek állítják be ezt?"
 
 #. Description of the Onboarding Step 'Break it into tasks'
 #: erpnext/projects/onboarding_step/create_tasks/create_tasks.json:5
-msgid "Who does what, by when. Tasks roll up into the project's progress. See [Task](https://docs.frappe.io/erpnext/user/manual/en/task)."
-msgstr "Ki mit csinál, és mikorra. A feladatok összesítve adják a projekt előrehaladását. Lásd: [Feladat](https://docs.frappe.io/erpnext/user/manual/en/task)."
+msgid "Who does what, by when. Tasks roll up into the project's progress."
+msgstr "Ki mit csinál, és mikorra. A feladatok összesítve adják a projekt előrehaladását."
 
 #. Description of a report in the Onboarding Step 'Follow up on unpaid
 #. invoices'
 #: erpnext/selling/onboarding_step/view_accounts_receivable/view_accounts_receivable.json:17
 msgid "Who owes you, how much, and for how long."
 msgstr "Ki tartozik Önnek, mennyivel, és mióta."
-
-#. Description of the Onboarding Step 'Follow up on unpaid invoices'
-#: erpnext/selling/onboarding_step/view_accounts_receivable/view_accounts_receivable.json:5
-msgid "Who owes you, how much, and for how long. See [Accounts Receivable](https://docs.frappe.io/erpnext/user/manual/en/accounts-receivable)."
-msgstr "Ki tartozik Önnek, mennyivel, és mióta. Lásd: [Vevőkövetelések](https://docs.frappe.io/erpnext/user/manual/en/accounts-receivable)."
 
 #. Description of the Onboarding Step 'Check what you owe'
 #: erpnext/buying/onboarding_step/view_accounts_payable/view_accounts_payable.json:5
@@ -75599,8 +75577,8 @@ msgid "Zip File"
 msgstr "ZIP fájl"
 
 #: erpnext/stock/reorder_item.py:388
-msgid "[Important] [ERPNext] Auto Reorder Errors"
-msgstr "[Fontos] [ERPNext] hibák automatikus átrendezése"
+msgid "[Important] [ClickNBalance] Auto Reorder Errors"
+msgstr "[Fontos] [ClickNBalance] hibák automatikus átrendezése"
 
 #: erpnext/accounts/doctype/financial_report_template/financial_report_validation.py:483
 #: erpnext/accounts/doctype/financial_report_template/financial_report_validation.py:493

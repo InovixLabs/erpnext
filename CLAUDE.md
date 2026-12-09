@@ -2,7 +2,7 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-ERPNext is a Frappe Framework app (Python ≥3.14 backend, Frappe desk JS frontend), targeting `frappe>=17.0.0-dev,<18`. It does not run standalone: it lives at `apps/erpnext` inside a Frappe **bench** and every command below runs from the bench root against a site.
+This is ClickNBalance, a rebrand of ERPNext: user-facing text says ClickNBalance, while the app, package and module paths stay `erpnext`. It is a Frappe Framework app (Python ≥3.14 backend, Frappe desk JS frontend), targeting `frappe>=17.0.0-dev,<18`. It does not run standalone: it lives at `apps/erpnext` inside a Frappe **bench** and every command below runs from the bench root against a site.
 
 ## Commands
 

@@ -6,7 +6,6 @@
  "description": "Time spent on tasks and activities, to bill or cost.",
  "doctype": "DocType",
  "document_type": "Document",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/timesheets",
  "editable_grid": 1,
  "engine": "InnoDB",
  "field_order": [
@@ -318,7 +317,7 @@
  "is_submittable": 1,
  "link_display_mode": "Search",
  "links": [],
- "modified": "2026-11-24 19:00:00.000000",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Projects",
  "name": "Timesheet",

@@ -4,7 +4,6 @@
  "description": "How leads, opportunities and appointments work.",
  "doctype": "DocType",
  "document_type": "Other",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/crm_settings",
  "engine": "InnoDB",
  "field_order": [
   "section_break_5",
@@ -141,7 +140,7 @@
  "index_web_pages_for_search": 1,
  "issingle": 1,
  "links": [],
- "modified": "2026-07-01 01:09:16.461470",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "CRM",
  "name": "CRM Settings",

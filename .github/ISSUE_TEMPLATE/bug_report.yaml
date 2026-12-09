@@ -1,16 +1,14 @@
 name: Bug Report
-description: Report a bug encountered while using ERPNext
+description: Report a bug encountered while using ClickNBalance
 labels: ["bug"]
 
 body:
   - type: markdown
     attributes:
       value: |
-        Welcome to ERPNext issue tracker! Before creating an issue, please heed the following:
+        Welcome to ClickNBalance issue tracker! Before creating an issue, please heed the following:
 
-        1. This tracker should only be used to report bugs and request features / enhancements to ERPNext
-            - For questions and general support, checkout the [user manual](https://docs.erpnext.com/) or use [forum](https://discuss.frappe.io/c/erpnext/6)
-            - For documentation issues, propose edit on [documentation site](https://docs.erpnext.com/) directly.
+        1. This tracker should only be used to report bugs and request features / enhancements to ClickNBalance
         2. When making a bug report, make sure you provide all required information. The easier it is for
            maintainers to reproduce, the faster it'll be fixed.
         3. If you think you know what the reason for the bug is, share it with us. Maybe put in a PR 😉
@@ -28,7 +26,7 @@ body:
     id: module
     attributes:
       label: Module
-      description: Select affected module of ERPNext.
+      description: Select affected module of ClickNBalance.
       multiple: true
       options:
         - accounts
@@ -57,10 +55,10 @@ body:
     id: exact-version
     attributes:
       label: Version
-      description: Share exact version number of Frappe and ERPNext you are using.
+      description: Share exact version number of Frappe and ClickNBalance you are using.
       placeholder: |
         Frappe version -
-        ERPNext version -
+        ClickNBalance version -
     validations:
       required: true
 
@@ -72,7 +70,6 @@ body:
         - docker
         - easy-install
         - manual install
-        - FrappeCloud
     validations:
       required: false
 

@@ -6,7 +6,6 @@
  "description": "A code customers enter to get a discount from a pricing rule.",
  "doctype": "DocType",
  "document_type": "Other",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/coupon-code",
  "editable_grid": 1,
  "engine": "InnoDB",
  "field_order": [
@@ -128,7 +127,7 @@
  ],
  "icon": "ticket-percent",
  "links": [],
- "modified": "2026-08-21 23:11:41.010871",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Accounts",
  "name": "Coupon Code",

@@ -1,0 +1,19 @@
+{
+ "app": "erpnext",
+ "creation": "2025-11-17 13:19:04.178534",
+ "docstatus": 0,
+ "doctype": "Desktop Icon",
+ "hidden": 1,
+ "icon_type": "App",
+ "idx": 100,
+ "label": "ClickNBalance",
+ "link": "/app/home",
+ "link_type": "External",
+ "logo_url": "/assets/erpnext/images/clicknbalance-icon.svg",
+ "modified": "2026-12-09 22:24:33.000000",
+ "modified_by": "Administrator",
+ "name": "ClickNBalance",
+ "owner": "Administrator",
+ "roles": [],
+ "standard": 1
+}

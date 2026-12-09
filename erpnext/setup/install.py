@@ -23,7 +23,7 @@ from erpnext.setup.doctype.incoterm.incoterm import create_incoterms
 from .default_success_action import get_default_success_action
 
 default_mail_footer = """<div style="padding: 7px; text-align: right; color: #888"><small>Sent via
-	<a style="color: #888" href="http://frappe.io/erpnext">ERPNext</a></div>"""
+	ClickNBalance</small></div>"""
 
 
 def after_install():
@@ -275,7 +275,7 @@ def create_custom_company_links():
 	"""Add link fields to Company in Email Account and Communication.
 
 	These DocTypes are provided by the Frappe Framework but need to be associated
-	with a company in ERPNext to allow for multitenancy. I.e. one company should
+	with a company in ClickNBalance to allow for multitenancy. I.e. one company should
 	not be able to access emails and communications from another company.
 	"""
 	create_custom_fields(
@@ -311,60 +311,20 @@ def add_company_to_session_defaults():
 
 
 def add_standard_navbar_items():
+	"""Hide Help menu links to external documentation and community sites, so the menu shows only ClickNBalance's own items.
+
+	Frappe re-adds its standard items on migrate by label, so they are hidden rather than removed."""
 	navbar_settings = frappe.get_single("Navbar Settings")
-	erpnext_navbar_items = [
-		{
-			"item_label": _("Documentation"),
-			"item_type": "Route",
-			"route": "https://docs.erpnext.com/",
-			"is_standard": 1,
-		},
-		{
-			"item_label": _("User Forum"),
-			"item_type": "Route",
-			"route": "https://discuss.frappe.io",
-			"is_standard": 1,
-		},
-		{
-			"item_label": _("Frappe School"),
-			"item_type": "Route",
-			"route": "https://frappe.io/school?utm_source=in_app",
-			"is_standard": 1,
-		},
-		{
-			"item_label": _("Report an Issue"),
-			"item_type": "Route",
-			"route": "https://github.com/frappe/erpnext/issues",
-			"is_standard": 1,
-		},
-	]
-
-	current_navbar_items = navbar_settings.help_dropdown
-	navbar_settings.set("help_dropdown", [])
-
-	for item in erpnext_navbar_items:
-		current_labels = [item.get("item_label") for item in current_navbar_items]
-		if item.get("item_label") not in current_labels:
-			navbar_settings.append("help_dropdown", item)
-
-	for item in current_navbar_items:
-		navbar_settings.append(
-			"help_dropdown",
-			{
-				"item_label": item.item_label,
-				"item_type": item.item_type,
-				"route": item.route,
-				"action": item.action,
-				"is_standard": item.is_standard,
-				"hidden": item.hidden,
-			},
-		)
-
+	for item in navbar_settings.help_dropdown:
+		if any(site in (item.route or "") for site in ("frappe.io", "erpnext.com", "github.com/frappe")):
+			item.hidden = 1
 	navbar_settings.save()
 
 
 def add_app_name():
 	frappe.db.set_single_value("System Settings", "app_name", "ClickNBalance")
+	# The login page and browser title read the website's app name first; Frappe defaults it to "Frappe"
+	frappe.db.set_single_value("Website Settings", "app_name", "ClickNBalance")
 
 
 def update_roles():
@@ -528,3 +488,13 @@ def after_app_uninstall(app_name=None):
 		disable_frappe_crm_data_synchronization_on_crm_uninstall()
 
 		frappe.db.commit()  # nosemgrep
+
+
+def remove_external_docs_links():
+	"""Clear help links to external documentation, including on Frappe's own DocTypes and Reports.
+
+	Runs after every migrate, because syncing Frappe's JSON brings its links back."""
+	for site in ("%docs.frappe.io%", "%erpnext.com%", "%frappeframework.com%"):
+		frappe.db.set_value("DocType", {"documentation": ("like", site)}, "documentation", None, update_modified=False)
+		frappe.db.set_value("Report", {"documentation_url": ("like", site)}, "documentation_url", None, update_modified=False)
+	frappe.clear_cache()

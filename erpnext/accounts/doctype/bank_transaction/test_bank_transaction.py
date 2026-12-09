@@ -30,7 +30,7 @@ class TestBankTransaction(ERPNextTestSuite):
 			gl_account=self.gl_account, bank_account_name="Checking Account " + uniq_identifier
 		)
 
-	# This test checks if ERPNext is able to provide a linked payment for a bank transaction based on the amount of the bank transaction.
+	# This test checks if ClickNBalance is able to provide a linked payment for a bank transaction based on the amount of the bank transaction.
 	def test_linked_payments(self):
 		bank_transaction = add_transaction(
 			self.bank_account,
@@ -149,7 +149,7 @@ class TestBankTransaction(ERPNextTestSuite):
 		duplicate.insert()
 		self.assertEqual(duplicate.status, "Pending")
 
-	# Check if ERPNext can correctly filter a linked payments based on the debit/credit amount
+	# Check if ClickNBalance can correctly filter a linked payments based on the debit/credit amount
 	def test_debit_credit_output(self):
 		bank_transaction = add_transaction(
 			self.bank_account,

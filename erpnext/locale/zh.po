@@ -831,8 +831,8 @@ msgstr "<div id=\\\"item-prices-container\\\"></div>"
 
 #. Content of the 'uom_help_html' (HTML) field in DocType 'Item'
 #: erpnext/stock/doctype/item/item.json:1085
-msgid "<div style=\"margin-bottom:10px; color: var(--gray-500) !important;\">Define alternate units for this item. Eg: 1 Box = 12 Nos, set conversion factor as 12. (Will also apply for variants) <a href=\"https://docs.frappe.io/erpnext/uom\" target=\"_blank\">Learn more &#8594;</a></div>"
-msgstr "<div style=\"margin-bottom:10px; color: var(--gray-500) !important;\">为此物料定义备用单位。例如：1 箱 = 12 个，将换算系数设置为 12。（同样适用于多规格物料）<a href=\"https://docs.frappe.io/erpnext/uom\" target=\"_blank\">了解更多 &#8594;</a></div>"
+msgid "<div style=\"margin-bottom:10px; color: var(--gray-500) !important;\">Define alternate units for this item. Eg: 1 Box = 12 Nos, set conversion factor as 12. (Will also apply for variants)</div>"
+msgstr "<div style=\"margin-bottom:10px; color: var(--gray-500) !important;\">为此物料定义备用单位。例如：1 箱 = 12 个，将换算系数设置为 12。（同样适用于多规格物料）</div>"
 
 #. Content of the 'settings' (HTML) field in DocType 'Cheque Print Template'
 #: erpnext/accounts/doctype/cheque_print_template/cheque_print_template.json:56
@@ -1164,8 +1164,8 @@ msgstr "只能为草稿状态的销售出库单创建装箱单。"
 
 #: erpnext/accounts/services/gl_validator.py:127
 #, python-brace-format
-msgid "A Period Closing Voucher is already submitted and an Opening Entry can no longer be created. {0} to learn more."
-msgstr "期末结账凭证已提交，无法再创建开账凭证。{0}以了解更多信息。"
+msgid "A Period Closing Voucher is already submitted and an Opening Entry can no longer be created."
+msgstr "期末结账凭证已提交，无法再创建开账凭证。"
 
 #: erpnext/accounts/doctype/process_period_closing_voucher/process_period_closing_voucher.py:51
 #, python-brace-format
@@ -1228,13 +1228,13 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Add a supplier'
 #: erpnext/buying/onboarding_step/create_supplier/create_supplier.json:5
-msgid "A business or person you buy from. See [Supplier](https://docs.frappe.io/erpnext/user/manual/en/supplier)."
-msgstr "您向其购买商品的企业或个人。请参阅[供应商](https://docs.frappe.io/erpnext/user/manual/en/supplier)。"
+msgid "A business or person you buy from."
+msgstr "您向其购买商品的企业或个人。"
 
 #. Description of the Onboarding Step 'Add a customer'
 #: erpnext/selling/onboarding_step/create_customer/create_customer.json:5
-msgid "A business or person you sell to. See [Customer](https://docs.frappe.io/erpnext/user/manual/en/customer)."
-msgstr "您向其销售商品的企业或个人。请参阅[客户](https://docs.frappe.io/erpnext/user/manual/en/customer)。"
+msgid "A business or person you sell to."
+msgstr "您向其销售商品的企业或个人。"
 
 #: erpnext/public/js/sales_order_proforma.js:312
 msgid "A cancelled Proforma Invoice cannot be emailed."
@@ -1580,8 +1580,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Add an item you sell'
 #: erpnext/selling/onboarding_step/create_selling_item/create_selling_item.json:5
-msgid "A product or a service you sell. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item)."
-msgstr "您销售的产品或服务。请参阅[物料](https://docs.frappe.io/erpnext/user/manual/en/item)。"
+msgid "A product or a service you sell."
+msgstr "您销售的产品或服务。"
 
 #. Description of a DocType
 #: erpnext/stock/doctype/item/item.json:7
@@ -3210,7 +3210,7 @@ msgstr "已执行的操作"
 msgid "Activate Serial / Batch No for Item"
 msgstr "为物料激活序列号/批号"
 
-#. Label of a number card in the ERPNext Settings Workspace
+#. Label of a number card in the ClickNBalance Settings Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:27
 msgid "Active Customers"
 msgstr "活跃客户"
@@ -3224,7 +3224,7 @@ msgstr "有效销售线索"
 msgid "Active Status"
 msgstr "在产状态"
 
-#. Label of a number card in the ERPNext Settings Workspace
+#. Label of a number card in the ClickNBalance Settings Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:31
 msgid "Active Suppliers"
 msgstr "活跃供应商"
@@ -6436,13 +6436,13 @@ msgstr "需要至少一个过滤条件：仓库，物料号，或物料组"
 
 #. Description of the Onboarding Step 'Start a project'
 #: erpnext/projects/onboarding_step/create_project/create_project.json:5
-msgid "Anything with a start and an end: a client job, an installation, an internal initiative. See [Project](https://docs.frappe.io/erpnext/user/manual/en/project)."
-msgstr "任何有起止时间的事项：客户任务、安装、内部计划。请参阅[项目](https://docs.frappe.io/erpnext/user/manual/en/project)。"
+msgid "Anything with a start and an end: a client job, an installation, an internal initiative."
+msgstr "任何有起止时间的事项：客户任务、安装、内部计划。"
 
 #. Description of the Onboarding Step 'Add an item you stock'
 #: erpnext/stock/onboarding_step/create_item/create_item.json:5
-msgid "Anything you keep on shelves and count. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item)."
-msgstr "任何需要存放在货架上并盘点的物品。请参阅[物料](https://docs.frappe.io/erpnext/user/manual/en/item)。"
+msgid "Anything you keep on shelves and count."
+msgstr "任何需要存放在货架上并盘点的物品。"
 
 #: erpnext/setup/setup_wizard/data/industry_type.txt:6
 msgid "Apparel & Accessories"
@@ -7737,8 +7737,8 @@ msgstr "已为{item_code}创建资产{assets_link}"
 
 #. Description of the Onboarding Step 'Know what you own and owe'
 #: erpnext/accounts/onboarding_step/view_balance_sheet/view_balance_sheet.json:5
-msgid "Assets, liabilities and equity on any date, straight from your ledger. See [Balance Sheet](https://docs.frappe.io/erpnext/user/manual/en/balance-sheet)."
-msgstr "随时查看任意日期的资产、负债和权益，数据直接来自您的总账。请参阅[资产负债表](https://docs.frappe.io/erpnext/user/manual/en/balance-sheet)。"
+msgid "Assets, liabilities and equity on any date, straight from your ledger."
+msgstr "随时查看任意日期的资产、负债和权益，数据直接来自您的总账。"
 
 #. Description of a report in the Onboarding Step 'Know what you own and owe'
 #: erpnext/accounts/onboarding_step/view_balance_sheet/view_balance_sheet.json:18
@@ -10119,8 +10119,8 @@ msgstr "物料清单"
 
 #. Description of the Onboarding Step 'Send your first invoice'
 #: erpnext/selling/onboarding_step/create_sales_invoice/create_sales_invoice.json:5
-msgid "Bill your customer for the item. Submit it, then use **Print** to see it on paper or send it as a PDF. See [Sales Invoice](https://docs.frappe.io/erpnext/user/manual/en/sales-invoice)."
-msgstr "为您的客户开具该物料的账单。提交后，可使用 **打印** 将其打印到纸张上，或将其作为 PDF 发送。参见 [销售发票](https://docs.frappe.io/erpnext/user/manual/en/sales-invoice)。"
+msgid "Bill your customer for the item. Submit it, then use **Print** to see it on paper or send it as a PDF."
+msgstr "为您的客户开具该物料的账单。提交后，可使用 **打印** 将其打印到纸张上，或将其作为 PDF 发送。"
 
 #: erpnext/public/js/project_overview.js:302
 msgid "Billable time not invoiced"
@@ -11212,8 +11212,8 @@ msgid "By Workstation"
 msgstr "按工站"
 
 #: erpnext/buying/doctype/buying_settings/buying_settings.js:62
-msgid "By default, the Supplier Name is set as per the Supplier Name entered. If you want Suppliers to be named by a <a href='https://docs.erpnext.com/docs/user/manual/en/setting-up/settings/naming-series' target='_blank'>Naming Series</a> choose the 'Naming Series' option."
-msgstr "默认供应商名称按输入显示。若要通过<a href='https://docs.erpnext.com/docs/user/manual/en/setting-up/settings/naming-series' target='_blank'>编号规则</a>命名供应商，请选择'编号规则'选项"
+msgid "By default, the Supplier Name is set as per the Supplier Name entered. If you want Suppliers to be named by a Naming Series choose the 'Naming Series' option."
+msgstr "默认供应商名称按输入显示。若要通过编号规则命名供应商，请选择'编号规则'选项"
 
 #: islands/src/project_costing/components/CostBreakdown.vue:20
 #: islands/src/project_costing/components/CostTrend.vue:22
@@ -14550,8 +14550,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Review how a goal is going'
 #: erpnext/quality_management/onboarding_step/create_quality_review/create_quality_review.json:5
-msgid "Compare the results against the goal, and decide what to change. See [Quality Management](https://docs.frappe.io/erpnext/user/manual/en/quality-management)."
-msgstr "将结果与目标进行比较，并决定需要更改的内容。请参阅[质量管理](https://docs.frappe.io/erpnext/user/manual/en/quality-management)。"
+msgid "Compare the results against the goal, and decide what to change."
+msgstr "将结果与目标进行比较，并决定需要更改的内容。"
 
 #: erpnext/manufacturing/doctype/bom_creator/bom_creator.js:100
 msgid "Compare with Previous Revision"
@@ -14810,8 +14810,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Set up an asset category'
 #: erpnext/assets/onboarding_step/create_asset_category/create_asset_category.json:5
-msgid "Computers, vehicles, furniture: how each kind depreciates, and which accounts it posts to. See [Asset Category](https://docs.frappe.io/erpnext/user/manual/en/asset-category)."
-msgstr "计算机、车辆、家具：每种类型的折旧方式以及对应入账的科目。请参阅[资产类别](https://docs.frappe.io/erpnext/user/manual/en/asset-category)。"
+msgid "Computers, vehicles, furniture: how each kind depreciates, and which accounts it posts to."
+msgstr "计算机、车辆、家具：每种类型的折旧方式以及对应入账的科目。"
 
 #. Label of the condition (Code) field in DocType 'Inventory Dimension'
 #: erpnext/stock/doctype/inventory_dimension/inventory_dimension.json:89
@@ -14889,8 +14889,8 @@ msgstr "重置过账日期前请确认"
 
 #. Description of the Onboarding Step 'Confirm a sales order'
 #: erpnext/selling/onboarding_step/create_sales_order/create_sales_order.json:5
-msgid "Confirm what the customer ordered and when it is due. Deliver and invoice from the order itself. See [Sales Order](https://docs.frappe.io/erpnext/user/manual/en/sales-order)."
-msgstr "确认客户所下的订单内容及交付日期。直接从订单本身进行发货和开票。请参阅[销售订单](https://docs.frappe.io/erpnext/user/manual/en/sales-order)。"
+msgid "Confirm what the customer ordered and when it is due. Deliver and invoice from the order itself."
+msgstr "确认客户所下的订单内容及交付日期。直接从订单本身进行发货和开票。"
 
 #. Label of the final_confirmation_date (Date) field in DocType 'Employee'
 #: erpnext/setup/doctype/employee/employee.json:326
@@ -18801,8 +18801,8 @@ msgstr "应收账款"
 
 #. Description of the Onboarding Step 'Plan a work order'
 #: erpnext/manufacturing/onboarding_step/create_work_order/create_work_order.json:5
-msgid "Decide how many to make. The raw materials you need are worked out from the BOM. See [Work Order](https://docs.frappe.io/erpnext/user/manual/en/work-order)."
-msgstr "确定要生产的数量。所需原材料根据物料清单（BOM）计算得出。请参阅[生产工单](https://docs.frappe.io/erpnext/user/manual/en/work-order)。"
+msgid "Decide how many to make. The raw materials you need are worked out from the BOM."
+msgstr "确定要生产的数量。所需原材料根据物料清单（BOM）计算得出。"
 
 #. Title of an Onboarding Step
 #: erpnext/quality_management/onboarding_step/create_quality_inspection_template/create_quality_inspection_template.json:19
@@ -20284,8 +20284,8 @@ msgstr "通过冲销消除折旧"
 
 #. Description of the Onboarding Step 'Check its depreciation'
 #: erpnext/assets/onboarding_step/view_asset_depreciation/view_asset_depreciation.json:5
-msgid "Depreciation is posted on schedule, asset by asset, without a journal entry from you. See [Depreciation](https://docs.frappe.io/erpnext/user/manual/en/asset-depreciation)."
-msgstr "折旧将按计划逐项过账，无需您手动创建日记账凭证。请参阅[折旧](https://docs.frappe.io/erpnext/user/manual/en/asset-depreciation)。"
+msgid "Depreciation is posted on schedule, asset by asset, without a journal entry from you."
+msgstr "折旧将按计划逐项过账，无需您手动创建日记账凭证。"
 
 #. Label of the description_rules (Table) field in DocType 'Bank Transaction
 #. Rule'
@@ -21947,8 +21947,8 @@ msgstr "电流电磁单位"
 #. Label of a Desktop Icon
 #: erpnext/desktop_icon/erpnext.json:9
 #: erpnext/public/js/shop_floor/shop_floor.js:105
-msgid "ERPNext"
-msgstr "ERPNext"
+msgid "ClickNBalance"
+msgstr "ClickNBalance"
 
 #. Label of a Desktop Icon
 #. Name of a Workspace
@@ -21956,18 +21956,18 @@ msgstr "ERPNext"
 #: erpnext/desktop_icon/erpnext_settings.json:10
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:19
 #: erpnext/workspace_sidebar/erpnext_settings.json:243
-msgid "ERPNext Settings"
-msgstr "ERPNext设置"
+msgid "ClickNBalance Settings"
+msgstr "ClickNBalance设置"
 
 #. Label of the user_id (Data) field in DocType 'Employee Group Table'
 #: erpnext/setup/doctype/employee_group_table/employee_group_table.json:32
-msgid "ERPNext User ID"
-msgstr "ERPNext用户ID"
+msgid "User ID"
+msgstr "用户ID"
 
 #. Description of the 'Maintain Stock' (Check) field in DocType 'Item'
 #: erpnext/stock/doctype/item/item.json:244
-msgid "ERPNext will make a stock ledger entry for each transaction of this item. Keep unchecked for non-stock or service items."
-msgstr "ERPNext 将为该物料的每笔交易生成一条物料凭证。对于非库存物料或服务物料，请保持不勾选。"
+msgid "ClickNBalance will make a stock ledger entry for each transaction of this item. Keep unchecked for non-stock or service items."
+msgstr "ClickNBalance 将为该物料的每笔交易生成一条物料凭证。对于非库存物料或服务物料，请保持不勾选。"
 
 #. Option for the 'How often should project be updated of Total Purchase Cost
 #. ?' (Select) field in DocType 'Buying Settings'
@@ -23309,8 +23309,8 @@ msgstr "已过账的每一笔折旧，逐项资产列示。"
 
 #. Description of the Onboarding Step 'Follow every movement'
 #: erpnext/stock/onboarding_step/view_stock_ledger/view_stock_ledger.json:5
-msgid "Every movement of every item, in and out, with the balance after each. See [Stock Ledger](https://docs.frappe.io/erpnext/user/manual/en/stock-ledger)."
-msgstr "每件物料的每一次移动，入库和出库，并列出每次移动后的余额。参见[库存分类账](https://docs.frappe.io/erpnext/user/manual/en/stock-ledger)。"
+msgid "Every movement of every item, in and out, with the balance after each."
+msgstr "每件物料的每一次移动，入库和出库，并列出每次移动后的余额。"
 
 #. Description of a report in the Onboarding Step 'Follow every movement'
 #: erpnext/stock/onboarding_step/view_stock_ledger/view_stock_ledger.json:17
@@ -23319,8 +23319,8 @@ msgstr "每件物料的每一次移动，入库和出库。"
 
 #. Description of the Onboarding Step 'Trace every posting'
 #: erpnext/accounts/onboarding_step/view_general_ledger/view_general_ledger.json:5
-msgid "Every posting from your invoices and payments, with its debit and credit. See [General Ledger](https://docs.frappe.io/erpnext/user/manual/en/general-ledger)."
-msgstr "来自您的发票和付款的每一笔过账，及其借方和贷方。参见[总账](https://docs.frappe.io/erpnext/user/manual/en/general-ledger)。"
+msgid "Every posting from your invoices and payments, with its debit and credit."
+msgstr "来自您的发票和付款的每一笔过账，及其借方和贷方。"
 
 #. Description of a report in the Onboarding Step 'Trace every posting'
 #: erpnext/accounts/onboarding_step/view_general_ledger/view_general_ledger.json:18
@@ -23352,8 +23352,8 @@ msgstr "所有生产工单、其进度以及延迟的工单。"
 
 #. Description of the Onboarding Step 'See how production is going'
 #: erpnext/manufacturing/onboarding_step/view_work_order_summary_report/view_work_order_summary_report.json:5
-msgid "Every work order, how far along it is, and what is running late. See [Work Order Summary](https://docs.frappe.io/erpnext/user/manual/en/work-order-summary)."
-msgstr "所有生产工单、其进度以及正在延迟的工单。请参阅[生产工单汇总](https://docs.frappe.io/erpnext/user/manual/en/work-order-summary)。"
+msgid "Every work order, how far along it is, and what is running late."
+msgstr "所有生产工单、其进度以及正在延迟的工单。"
 
 #: erpnext/manufacturing/page/production_plan_visualizer/production_plan_visualizer.js:331
 msgid "Everything requested or in stock"
@@ -25402,8 +25402,8 @@ msgstr "对于物料 {0}，数量必须为正数"
 
 #. Description of the Onboarding Step 'Post a journal entry'
 #: erpnext/accounts/onboarding_step/create_journal_entry/create_journal_entry.json:5
-msgid "For anything that isn't an invoice or a payment: accruals, depreciation, or fixing a mistake. See [Journal Entry](https://docs.frappe.io/erpnext/user/manual/en/journal-entry)."
-msgstr "适用于既非发票也非付款的情况：预提、折旧或更正错误。请参阅[日记账凭证](https://docs.frappe.io/erpnext/user/manual/en/journal-entry)。"
+msgid "For anything that isn't an invoice or a payment: accruals, depreciation, or fixing a mistake."
+msgstr "适用于既非发票也非付款的情况：预提、折旧或更正错误。"
 
 #. Description of the 'Income Account' (Link) field in DocType 'Dunning'
 #: erpnext/accounts/doctype/dunning/dunning.json:257
@@ -25662,8 +25662,8 @@ msgid "Frappe CRM Allowed User"
 msgstr "Frappe CRM 允许的用户"
 
 #: erpnext/crm/frappe_crm_api.py:196
-msgid "Frappe CRM data synchronization is not enabled on ERPNext. Contact System Manager of ERPNext."
-msgstr "ERPNext 未启用 Frappe CRM 数据同步。请联系 ERPNext 的系统管理员。"
+msgid "Frappe CRM data synchronization is not enabled on ClickNBalance. Contact your System Manager."
+msgstr "ClickNBalance 未启用 Frappe CRM 数据同步。请联系 ClickNBalance 的系统管理员。"
 
 #: erpnext/setup/install.py:317
 msgid "Frappe School"
@@ -26053,8 +26053,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Move stock between warehouses'
 #: erpnext/stock/onboarding_step/move_stock/move_stock.json:5
-msgid "From the store to the shop floor, or between branches. See [Stock Entry](https://docs.frappe.io/erpnext/user/manual/en/stock-entry)."
-msgstr "从仓库到生产车间，或在分支机构之间。请参阅[物料移动](https://docs.frappe.io/erpnext/user/manual/en/stock-entry)。"
+msgid "From the store to the shop floor, or between branches."
+msgstr "从仓库到生产车间，或在分支机构之间。"
 
 #. Label of the from_time (Time) field in DocType 'Project'
 #: erpnext/projects/doctype/project/project.json:428
@@ -26755,8 +26755,8 @@ msgstr "获取站点来源"
 
 #. Title of the Module Onboarding 'Organization Onboarding'
 #: erpnext/setup/module_onboarding/organization_onboarding/organization_onboarding.json:55
-msgid "Get to know ERPNext"
-msgstr "了解 ERPNext"
+msgid "Get to know ClickNBalance"
+msgstr "了解 ClickNBalance"
 
 #. Title of the Module Onboarding 'Accounting Onboarding'
 #. Title of an Onboarding Step
@@ -26834,8 +26834,8 @@ msgstr "出库移动物料{0}已收货"
 
 #. Description of the Onboarding Step 'Add an item you buy'
 #: erpnext/buying/onboarding_step/create_buying_item/create_buying_item.json:5
-msgid "Goods or services you buy from suppliers. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item)."
-msgstr "您向供应商采购的货物或服务。请参阅[物料](https://docs.frappe.io/erpnext/user/manual/en/item)。"
+msgid "Goods or services you buy from suppliers."
+msgstr "您向供应商采购的货物或服务。"
 
 #: erpnext/setup/setup_wizard/operations/install_fixtures.py:199
 msgid "Government"
@@ -27829,8 +27829,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Enter the stock you have today'
 #: erpnext/stock/onboarding_step/create_opening_stock/create_opening_stock.json:5
-msgid "How much of each item is on your shelves, and what it is worth. From here, every receipt and delivery keeps it up to date. See [Stock Reconciliation](https://docs.frappe.io/erpnext/user/manual/en/stock-reconciliation)."
-msgstr "每种物料在货架上的数量及其价值。从此处开始，每次入库和出货都会自动更新。请参阅[库存调账](https://docs.frappe.io/erpnext/user/manual/en/stock-reconciliation)。"
+msgid "How much of each item is on your shelves, and what it is worth. From here, every receipt and delivery keeps it up to date."
+msgstr "每种物料在货架上的数量及其价值。从此处开始，每次入库和出货都会自动更新。"
 
 #. Description of a DocType
 #: erpnext/manufacturing/doctype/master_production_schedule/master_production_schedule.json:6
@@ -28156,18 +28156,14 @@ msgstr "如果启用，则在创建自动序列 \n"
 #. Description of the 'Consider Projected Qty in Calculation' (Check) field in
 #. DocType 'Production Plan'
 #: erpnext/manufacturing/doctype/production_plan/production_plan.json:425
-msgid "If enabled, formula for <b>Qty to Order</b>: <br>\n"
-"Required Qty (BOM) - <a href=\"https://docs.frappe.io/erpnext/user/manual/en/projected-quantity\" rel=\"noopener noreferrer\">Projected Qty</a>. <br> This helps avoid over-ordering."
-msgstr "若启用，<b>订购数量</b>计算公式： <br>\n"
-"需求数量（物料清单） -<a href=\"https://docs.frappe.io/erpnext/user/manual/en/projected-quantity\" rel=\"noopener noreferrer\">预计数量</a>。 <br> 以避免过量订购。"
+msgid "If enabled, formula for <b>Qty to Order</b>: <br>\nRequired Qty (BOM) - Projected Qty. <br> This helps avoid over-ordering."
+msgstr "若启用，<b>订购数量</b>计算公式： <br>\n需求数量（物料清单） -预计数量。 <br> 以避免过量订购。"
 
 #. Description of the 'Consider Projected Qty in Calculation (RM)' (Check)
 #. field in DocType 'Production Plan'
 #: erpnext/manufacturing/doctype/production_plan/production_plan.json:243
-msgid "If enabled, formula for <b>Required Qty</b>: <br>\n"
-"Required Qty (BOM) - <a href=\"https://docs.frappe.io/erpnext/user/manual/en/projected-quantity\" rel=\"noopener noreferrer\">Projected Qty</a>. <br> This helps avoid over-ordering."
-msgstr "若启用，<b>需求数量</b>计算公式： <br>\n"
-"需求数量（物料清单） -<a href=\"https://docs.frappe.io/erpnext/user/manual/en/projected-quantity\" rel=\"noopener noreferrer\">预计数量</a>。 <br> 以避免过量订购。"
+msgid "If enabled, formula for <b>Required Qty</b>: <br>\nRequired Qty (BOM) - Projected Qty. <br> This helps avoid over-ordering."
+msgstr "若启用，<b>需求数量</b>计算公式： <br>\n需求数量（物料清单） -预计数量。 <br> 以避免过量订购。"
 
 #. Description of the 'Create Ledger Entries for Change Amount' (Check) field
 #. in DocType 'POS Settings'
@@ -28443,12 +28439,12 @@ msgid "If this item has variants, then it cannot be selected in sales orders etc
 msgstr "勾选表示该物料不能用于实际业务，是仅用于生成多规格物料的模板"
 
 #: erpnext/buying/doctype/buying_settings/buying_settings.js:76
-msgid "If this option is configured 'Yes', ERPNext will prevent you from creating a Purchase Invoice or Receipt without creating a Purchase Order first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Order' checkbox in the Supplier master."
-msgstr "若配置为'是'，ERPNext将阻止您先于采购订单创建采购发票或收货单。可在供应商主数据中勾选'允许无采购订单创建采购发票'覆盖此设置"
+msgid "If this option is configured 'Yes', ClickNBalance will prevent you from creating a Purchase Invoice or Receipt without creating a Purchase Order first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Order' checkbox in the Supplier master."
+msgstr "若配置为'是'，ClickNBalance将阻止您先于采购订单创建采购发票或收货单。可在供应商主数据中勾选'允许无采购订单创建采购发票'覆盖此设置"
 
 #: erpnext/buying/doctype/buying_settings/buying_settings.js:83
-msgid "If this option is configured 'Yes', ERPNext will prevent you from creating a Purchase Invoice without creating a Purchase Receipt first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Receipt' checkbox in the Supplier master."
-msgstr "若配置为'是'，ERPNext将阻止您先于采购收货单创建采购发票。可在供应商主数据中勾选'允许无采购收货单创建采购发票'覆盖此设置"
+msgid "If this option is configured 'Yes', ClickNBalance will prevent you from creating a Purchase Invoice without creating a Purchase Receipt first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Receipt' checkbox in the Supplier master."
+msgstr "若配置为'是'，ClickNBalance将阻止您先于采购收货单创建采购发票。可在供应商主数据中勾选'允许无采购收货单创建采购发票'覆盖此设置"
 
 #: erpnext/manufacturing/doctype/manufacturing_settings/manufacturing_settings.js:10
 msgid "If ticked, multiple materials can be used for a single Work Order. This is useful if one or more time consuming products are being manufactured."
@@ -28473,8 +28469,8 @@ msgid "If yes, then this warehouse will be used to store rejected materials"
 msgstr "如勾选则该仓库是检验不合格待退货的拒收仓"
 
 #: erpnext/stock/doctype/item/item.js:1644
-msgid "If you are maintaining stock of this Item in your Inventory, ERPNext will make a stock ledger entry for each transaction of this item."
-msgstr "若在库存中维护此物料，ERPNext将为每笔交易创建库存分类账分录"
+msgid "If you are maintaining stock of this Item in your Inventory, ClickNBalance will make a stock ledger entry for each transaction of this item."
+msgstr "若在库存中维护此物料，ClickNBalance将为每笔交易创建库存分类账分录"
 
 #. Description of the 'Unreconciled Entries' (Section Break) field in DocType
 #. 'Payment Reconciliation'
@@ -28726,8 +28722,8 @@ msgstr "使用CSV文件导入"
 
 #. Description of the Onboarding Step 'Match your bank statement'
 #: erpnext/accounts/onboarding_step/open_banking/open_banking.json:5
-msgid "Import a statement from your bank and pair each line with a payment, so your books agree with it. See [Bank Reconciliation](https://docs.frappe.io/erpnext/user/manual/en/bank-reconciliation)."
-msgstr "从银行导入对账单，并将每一行与一笔付款对应，使您的账簿与其保持一致。请参阅[银行对账](https://docs.frappe.io/erpnext/user/manual/en/bank-reconciliation)。"
+msgid "Import a statement from your bank and pair each line with a payment, so your books agree with it."
+msgstr "从银行导入对账单，并将每一行与一笔付款对应，使您的账簿与其保持一致。"
 
 #: erpnext/edi/doctype/code_list/code_list_import.js:131
 #, python-brace-format
@@ -31585,8 +31581,8 @@ msgstr "合并后的物料库存数量更新可能需几个小时"
 
 #. Description of the Onboarding Step 'Pay your supplier'
 #: erpnext/buying/onboarding_step/pay_supplier/pay_supplier.json:5
-msgid "It clears their bill and takes the money out of your bank or cash account. See [Payment Entry](https://docs.frappe.io/erpnext/user/manual/en/payment-entry)."
-msgstr "它会结清供应商的账单，并从您的银行或现金账户中扣除相应金额。请参阅[收付款凭证](https://docs.frappe.io/erpnext/user/manual/en/payment-entry)。"
+msgid "It clears their bill and takes the money out of your bank or cash account."
+msgstr "它会结清供应商的账单，并从您的银行或现金账户中扣除相应金额。"
 
 #: erpnext/stock/report/stock_valuation_comparison/stock_valuation_comparison.py:536
 #: erpnext/stock/valuation_adjustment.py:396
@@ -31595,8 +31591,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Enter a supplier's bill'
 #: erpnext/accounts/onboarding_step/create_accounting_purchase_invoice/create_accounting_purchase_invoice.json:5
-msgid "It posts the expense, and what you owe the supplier, to your ledger. See [Purchase Invoice](https://docs.frappe.io/erpnext/user/manual/en/purchase-invoice)."
-msgstr "它会将费用以及应付供应商的款项记入您的账簿。请参阅[采购发票](https://docs.frappe.io/erpnext/user/manual/en/purchase-invoice)。"
+msgid "It posts the expense, and what you owe the supplier, to your ledger."
+msgstr "它会将费用以及应付供应商的款项记入您的账簿。"
 
 #: banking/src/components/features/BankReconciliation/BankBalance.tsx:138
 msgid "It takes into account all the transactions that have been posted and subtracts the transactions that have not cleared yet."
@@ -34307,12 +34303,6 @@ msgstr "线索"
 #: erpnext/utilities/activation.py:80
 msgid "Leads help you get business, add all your contacts and more as your leads"
 msgstr "信息帮助你的业务，你所有的联系人和更添加为您的线索"
-
-#. Description of the 'Enable Common Party Accounting' (Check) field in DocType
-#. 'Accounts Settings'
-#: erpnext/accounts/doctype/accounts_settings/accounts_settings.json:322
-msgid "Learn about <a href=\"https://docs.frappe.io/erpnext/user/manual/en/common_party_accounting\" rel=\"noopener noreferrer\">Common Party</a>"
-msgstr "了解 <a href=\"https://docs.frappe.io/erpnext/user/manual/en/common_party_accounting\" rel=\"noopener noreferrer\">合并记账功能</a>"
 
 #. Label of the leave_encashed (Select) field in DocType 'Employee'
 #: erpnext/setup/doctype/employee/employee.json:651
@@ -39363,8 +39353,8 @@ msgstr "未开始"
 
 #. Description of the Onboarding Step 'Record a supplier's quote'
 #: erpnext/buying/onboarding_step/create_supplier_quotation/create_supplier_quotation.json:5
-msgid "Note down a price a supplier offered, so you can compare suppliers before you order. See [Supplier Quotation](https://docs.frappe.io/erpnext/user/manual/en/supplier-quotation)."
-msgstr "记下供应商报价，以便在下单前比较供应商。请参阅 [供应商报价](https://docs.frappe.io/erpnext/user/manual/en/supplier-quotation)。"
+msgid "Note down a price a supplier offered, so you can compare suppliers before you order."
+msgstr "记下供应商报价，以便在下单前比较供应商。"
 
 #: erpnext/manufacturing/doctype/bom_update_log/bom_update_log_list.js:21
 msgid "Note: Automatic log deletion only applies to logs of type <i>Update Cost</i>"
@@ -39888,8 +39878,8 @@ msgstr "生产工单关闭后，将无法恢复。"
 
 #. Description of the Onboarding Step 'Quote a price'
 #: erpnext/selling/onboarding_step/create_quotation/create_quotation.json:5
-msgid "Once the customer agrees, turn it into a sales order or an invoice from the quotation itself. See [Quotation](https://docs.frappe.io/erpnext/user/manual/en/quotation)."
-msgstr "客户同意后，可直接从报价单转换为销售订单或发票。请参阅[报价单](https://docs.frappe.io/erpnext/user/manual/en/quotation)。"
+msgid "Once the customer agrees, turn it into a sales order or an invoice from the quotation itself."
+msgstr "客户同意后，可直接从报价单转换为销售订单或发票。"
 
 #: erpnext/stock/doctype/item_standard_cost/item_standard_cost.py:76
 #, python-brace-format
@@ -41189,8 +41179,8 @@ msgstr "订单价值"
 
 #. Description of the Onboarding Step 'Place a purchase order'
 #: erpnext/buying/onboarding_step/create_purchase_order/create_purchase_order.json:5
-msgid "Order from the supplier. When the goods arrive, receive them and record the bill from the order itself. See [Purchase Order](https://docs.frappe.io/erpnext/user/manual/en/purchase-order)."
-msgstr "向供应商下单。货物到达后，进行收货，并直接从该订单中录入账单。请参阅[采购订单](https://docs.frappe.io/erpnext/user/manual/en/purchase-order)。"
+msgid "Order from the supplier. When the goods arrive, receive them and record the bill from the order itself."
+msgstr "向供应商下单。货物到达后，进行收货，并直接从该订单中录入账单。"
 
 #. Title of the Module Onboarding 'Buying Onboarding'
 #. Title of an Onboarding Step
@@ -51625,8 +51615,8 @@ msgstr "原材料 {0} 已映射到 {1}，而 {1} 不是此条目的成品"
 
 #. Description of the Onboarding Step 'Finish making it'
 #: erpnext/manufacturing/onboarding_step/finish_work_order/finish_work_order.json:5
-msgid "Raw materials come out of stock and the finished products go in. From the work order, **Finish** fills this in for you. See [Stock Entry](https://docs.frappe.io/erpnext/user/manual/en/stock-entry)."
-msgstr "原材料出库，成品入库。在生产工单中点击**完成**即可为您自动填写。参见[物料移动](https://docs.frappe.io/erpnext/user/manual/en/stock-entry)。"
+msgid "Raw materials come out of stock and the finished products go in. From the work order, **Finish** fills this in for you."
+msgstr "原材料出库，成品入库。在生产工单中点击**完成**即可为您自动填写。"
 
 #. Description of the 'Validate consumed quantity (as per BOM)' (Check) field
 #. in DocType 'Buying Settings'
@@ -52304,18 +52294,18 @@ msgstr "记录向其他银行/信用卡/现金账户的内部调拨。"
 
 #. Description of the Onboarding Step 'Log time against it'
 #: erpnext/projects/onboarding_step/create_timesheet/create_timesheet.json:5
-msgid "Record the hours spent on tasks. Bill them to the customer or use them to cost the project. See [Timesheet](https://docs.frappe.io/erpnext/user/manual/en/timesheets)."
-msgstr "记录在任务上花费的工时。可将其计入客户账单，或用于计算项目成本。请参阅[工时表](https://docs.frappe.io/erpnext/user/manual/en/timesheets)。"
+msgid "Record the hours spent on tasks. Bill them to the customer or use them to cost the project."
+msgstr "记录在任务上花费的工时。可将其计入客户账单，或用于计算项目成本。"
 
 #. Description of the Onboarding Step 'Inspect goods coming in or going out'
 #: erpnext/quality_management/onboarding_step/create_quality_inspection/create_quality_inspection.json:5
-msgid "Record the results against a receipt or a delivery, and accept or reject the goods. See [Quality Inspection](https://docs.frappe.io/erpnext/user/manual/en/quality-inspection)."
-msgstr "针对入库单或出货单记录检验结果，并接收或拒收货物。请参阅[质检单](https://docs.frappe.io/erpnext/user/manual/en/quality-inspection)。"
+msgid "Record the results against a receipt or a delivery, and accept or reject the goods."
+msgstr "针对入库单或出货单记录检验结果，并接收或拒收货物。"
 
 #. Description of the Onboarding Step 'Hand it to a person or place'
 #: erpnext/assets/onboarding_step/create_asset_movement/create_asset_movement.json:5
-msgid "Record who has it and where it is, so you always know. See [Asset Movement](https://docs.frappe.io/erpnext/user/manual/en/asset-movement)."
-msgstr "请记录该资产的持有人及存放位置，以便随时掌握。参见[资产调拨](https://docs.frappe.io/erpnext/user/manual/en/asset-movement)。"
+msgid "Record who has it and where it is, so you always know."
+msgstr "请记录该资产的持有人及存放位置，以便随时掌握。"
 
 #. Label of the recording_html (HTML) field in DocType 'Call Log'
 #: erpnext/telephony/doctype/call_log/call_log.json:91
@@ -52653,8 +52643,8 @@ msgstr "定期"
 
 #. Description of the Onboarding Step 'Plan maintenance visits'
 #: erpnext/quality_management/onboarding_step/create_maintenance_schedule/create_maintenance_schedule.json:5
-msgid "Regular service visits for equipment you sold, planned ahead for the whole contract. See [Maintenance Schedule](https://docs.frappe.io/erpnext/user/manual/en/maintenance-schedule)."
-msgstr "为您已售设备安排定期服务拜访，并在整个合同期内提前规划。参见[维护巡修计划](https://docs.frappe.io/erpnext/user/manual/en/maintenance-schedule)。"
+msgid "Regular service visits for equipment you sold, planned ahead for the whole contract."
+msgstr "为您已售设备安排定期服务拜访，并在整个合同期内提前规划。"
 
 #: erpnext/stock/doctype/inventory_dimension/inventory_dimension.py:230
 msgid "Rejected "
@@ -57435,7 +57425,7 @@ msgstr ""
 
 #. Description of the '3D Model' (Attach) field in DocType 'BOM Creator Item'
 #: erpnext/manufacturing/doctype/bom_creator_item/bom_creator_item.json:331
-msgid "STEP, STL or GLB file of a material added in ERPNext, used to place it in the 3D model."
+msgid "STEP, STL or GLB file of a material added in ClickNBalance, used to place it in the 3D model."
 msgstr ""
 
 #. Label of the swift_number (Read Only) field in DocType 'Payment Request'
@@ -58393,11 +58383,6 @@ msgstr "销售和退货"
 #: erpnext/selling/onboarding_step/view_sales_analytics/view_sales_analytics.json:17
 msgid "Sales by customer, item or territory, over any period."
 msgstr "按客户、物料或区域查看任意期间的销售情况。"
-
-#. Description of the Onboarding Step 'Spot your best sellers'
-#: erpnext/selling/onboarding_step/view_sales_analytics/view_sales_analytics.json:5
-msgid "Sales by customer, item or territory, over any period. See [Sales Analytics](https://docs.frappe.io/erpnext/user/manual/en/sales-analytics)."
-msgstr "按客户、物料或区域查看任意期间的销售情况。请参阅[销售分析](https://docs.frappe.io/erpnext/user/manual/en/sales-analytics)。"
 
 #: islands/src/project_costing/components/BillingCard.vue:183
 msgid "Sales invoice"
@@ -60619,8 +60604,8 @@ msgstr "服务"
 
 #. Description of the Onboarding Step 'Schedule its upkeep'
 #: erpnext/assets/onboarding_step/create_asset_maintenance/create_asset_maintenance.json:5
-msgid "Servicing, inspections and calibration, with reminders to the team doing it. See [Asset Maintenance](https://docs.frappe.io/erpnext/user/manual/en/asset-maintenance)."
-msgstr "维修保养、检验和校准，并向负责的团队发送提醒。请参阅[资产保养](https://docs.frappe.io/erpnext/user/manual/en/asset-maintenance)。"
+msgid "Servicing, inspections and calibration, with reminders to the team doing it."
+msgstr "维修保养、检验和校准，并向负责的团队发送提醒。"
 
 #. Label of the set_warehouse (Link) field in DocType 'Purchase Invoice'
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.json:590
@@ -62109,8 +62094,8 @@ msgstr "出错了，请重试"
 
 #. Description of the Onboarding Step 'Record an asset you already own'
 #: erpnext/assets/onboarding_step/create_existing_asset/create_existing_asset.json:5
-msgid "Something you bought before using ERPNext, with what you paid, where it is, and how much has already depreciated. See [Asset](https://docs.frappe.io/erpnext/user/manual/en/asset)."
-msgstr "您在使用 ERPNext 之前购买的物品，包括已付金额、存放位置以及已折旧的金额。请参阅 [资产](https://docs.frappe.io/erpnext/user/manual/en/asset)。"
+msgid "Something you bought before using ClickNBalance, with what you paid, where it is, and how much has already depreciated."
+msgstr "您在使用 ClickNBalance 之前购买的物品，包括已付金额、存放位置以及已折旧的金额。"
 
 #. Description of a DocType
 #: erpnext/quality_management/doctype/quality_goal/quality_goal.json:5
@@ -62119,13 +62104,13 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Add a raw material'
 #: erpnext/manufacturing/onboarding_step/create_raw_materials/create_raw_materials.json:5
-msgid "Something you use to make your products, kept in the Raw Material group. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item)."
-msgstr "用于生产产品的物料，保存在原材料组中。请参阅 [物料](https://docs.frappe.io/erpnext/user/manual/en/item)。"
+msgid "Something you use to make your products, kept in the Raw Material group."
+msgstr "用于生产产品的物料，保存在原材料组中。"
 
 #. Description of the Onboarding Step 'Set a quality goal'
 #: erpnext/quality_management/onboarding_step/create_quality_goal/create_quality_goal.json:5
-msgid "Something you want to measure and improve, like on-time delivery or returns, reviewed on a schedule you choose. See [Quality Management](https://docs.frappe.io/erpnext/user/manual/en/quality-management)."
-msgstr "您希望衡量和改进的事项，例如准时交货或退货，并可按您选择的计划进行审查。请参阅 [质量管理](https://docs.frappe.io/erpnext/user/manual/en/quality-management)。"
+msgid "Something you want to measure and improve, like on-time delivery or returns, reviewed on a schedule you choose."
+msgstr "您希望衡量和改进的事项，例如准时交货或退货，并可按您选择的计划进行审查。"
 
 #. Description of a DocType
 #: erpnext/assets/doctype/asset/asset.json:7
@@ -63844,13 +63829,13 @@ msgstr "库存冻结至"
 
 #. Description of the Onboarding Step 'Ship to a customer'
 #: erpnext/stock/onboarding_step/create_delivery_note/create_delivery_note.json:5
-msgid "Stock goes down as the goods leave, and the invoice can be made from the delivery. See [Delivery Note](https://docs.frappe.io/erpnext/user/manual/en/delivery-note)."
-msgstr "货物出库时库存减少，发票可以根据出货创建。请参阅[销售出库](https://docs.frappe.io/erpnext/user/manual/en/delivery-note)。"
+msgid "Stock goes down as the goods leave, and the invoice can be made from the delivery."
+msgstr "货物出库时库存减少，发票可以根据出货创建。"
 
 #. Description of the Onboarding Step 'Receive goods from a supplier'
 #: erpnext/stock/onboarding_step/create_purchase_receipt/create_purchase_receipt.json:5
-msgid "Stock goes up in the warehouse you receive into, and the bill can be made from the receipt. See [Purchase Receipt](https://docs.frappe.io/erpnext/user/manual/en/purchase-receipt)."
-msgstr "在接收货物的仓库中，库存增加，账单可以根据入库单创建。请参阅[采购入库](https://docs.frappe.io/erpnext/user/manual/en/purchase-receipt)。"
+msgid "Stock goes up in the warehouse you receive into, and the bill can be made from the receipt."
+msgstr "在接收货物的仓库中，库存增加，账单可以根据入库单创建。"
 
 #: erpnext/stock/doctype/stock_reservation_entry/stock_reservation_entry.py:1339
 #, python-brace-format
@@ -66847,7 +66832,7 @@ msgid "The 3D file could not be loaded."
 msgstr ""
 
 #: erpnext/public/js/bom_creator/model_loaders.js:98
-msgid "The 3D viewer files are missing. Run yarn install for ERPNext."
+msgid "The 3D viewer files are missing. Run yarn install for ClickNBalance."
 msgstr ""
 
 #. Description of the 'Routing' (Link) field in DocType 'BOM Creator'
@@ -67075,8 +67060,8 @@ msgstr "由于存在与 {0} 相关的物料凭证，其科目类型无法从 {1}
 
 #. Description of the Onboarding Step 'Add the bank account you use'
 #: erpnext/accounts/onboarding_step/add_bank_account/add_bank_account.json:5
-msgid "The account your customers pay into and you pay from, linked to its account in your chart of accounts. See [Bank Account](https://docs.frappe.io/erpnext/user/manual/en/bank-account)."
-msgstr "客户付款和您付款所使用的账户，并关联到会计科目表中对应的科目。请参阅[银行账户](https://docs.frappe.io/erpnext/user/manual/en/bank-account)。"
+msgid "The account your customers pay into and you pay from, linked to its account in your chart of accounts."
+msgstr "客户付款和您付款所使用的账户，并关联到会计科目表中对应的科目。"
 
 #: erpnext/accounts/doctype/cheque_print_template/cheque_print_template.py:264
 #, python-brace-format
@@ -67127,8 +67112,8 @@ msgstr "在物料移动 {0} 中消耗的批次只能供应 {1} 个整件（每�
 
 #. Description of the Onboarding Step 'Enter their bill'
 #: erpnext/buying/onboarding_step/create_purchase_invoice/create_purchase_invoice.json:5
-msgid "The bill your supplier sent, so you know what you owe and when it is due. See [Purchase Invoice](https://docs.frappe.io/erpnext/user/manual/en/purchase-invoice)."
-msgstr "供应商发送的账单，方便您了解应付金额和到期时间。请参阅[采购发票](https://docs.frappe.io/erpnext/user/manual/en/purchase-invoice)。"
+msgid "The bill your supplier sent, so you know what you owe and when it is due."
+msgstr "供应商发送的账单，方便您了解应付金额和到期时间。"
 
 #: erpnext/controllers/taxes_and_totals.py:307
 msgid "The cash or non-trade discount cannot be combined with discounts carried from other documents."
@@ -67439,8 +67424,8 @@ msgstr "工序卡{0}处于{1}状态，无法重新启动"
 
 #. Description of the Onboarding Step 'Add an asset item'
 #: erpnext/assets/onboarding_step/create_asset_item/create_asset_item.json:5
-msgid "The kind of thing you own, marked as a fixed asset. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item)."
-msgstr "您拥有的、标记为固定资产的物品种类。请参阅 [物料](https://docs.frappe.io/erpnext/user/manual/en/item)。"
+msgid "The kind of thing you own, marked as a fixed asset."
+msgstr "您拥有的、标记为固定资产的物品种类。"
 
 #: erpnext/accounts/doctype/bank_transaction_rule/bank_transaction_rule.py:129
 msgid "The last account row must not have any debit or credit amounts set."
@@ -67536,8 +67521,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Decide what to check'
 #: erpnext/quality_management/onboarding_step/create_quality_inspection_template/create_quality_inspection_template.json:5
-msgid "The parameters to inspect and what counts as a pass, reused on every inspection. See [Quality Inspection Template](https://docs.frappe.io/erpnext/user/manual/en/quality-inspection-template)."
-msgstr "要检验的参数以及何为通过的标准，每次检验时都会重复使用。请参阅 [质检模板](https://docs.frappe.io/erpnext/user/manual/en/quality-inspection-template)。"
+msgid "The parameters to inspect and what counts as a pass, reused on every inspection."
+msgstr "要检验的参数以及何为通过的标准，每次检验时都会重复使用。"
 
 #: erpnext/accounts/doctype/chart_of_accounts_importer/chart_of_accounts_importer.py:237
 #, python-brace-format
@@ -67654,10 +67639,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Write its bill of materials'
 #: erpnext/manufacturing/onboarding_step/create_bill_of_materials/create_bill_of_materials.json:5
-msgid "The raw materials, and how much of each, that go into one unit of your product. Submit it to use it in production. See [BOM](https://docs.frappe.io/erpnext/user/manual/en/bill-of-materials).\n\n"
-"Sending some of the work to a supplier? See [Subcontracting](https://docs.frappe.io/erpnext/user/manual/en/subcontracting)."
-msgstr "原材料及其每个单位产品所需的数量。提交后即可用于生产。请参阅 [物料清单](https://docs.frappe.io/erpnext/user/manual/en/bill-of-materials)。\n\n"
-"将部分工序外发给供应商？请参阅 [委外](https://docs.frappe.io/erpnext/user/manual/en/subcontracting)。"
+msgid "The raw materials, and how much of each, that go into one unit of your product. Submit it to use it in production."
+msgstr "原材料及其每个单位产品所需的数量。提交后即可用于生产。"
 
 #: banking/src/pages/BankStatementImporter.tsx:205
 msgid "The reference number of the transaction"
@@ -67795,13 +67778,13 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Write down how the work is done'
 #: erpnext/quality_management/onboarding_step/create_quality_procedure/create_quality_procedure.json:5
-msgid "The steps your team follows, so it is done the same way every time. See [Quality Management](https://docs.frappe.io/erpnext/user/manual/en/quality-management)."
-msgstr "团队遵循的步骤，确保每次都以相同的方式完成工作。请参阅[质量管理](https://docs.frappe.io/erpnext/user/manual/en/quality-management)。"
+msgid "The steps your team follows, so it is done the same way every time."
+msgstr "团队遵循的步骤，确保每次都以相同的方式完成工作。"
 
 #: erpnext/stock/stock_ledger.py:1276
 #, python-brace-format
-msgid "The stock for the item {0} in the {1} warehouse was negative on the {2}. You should create a positive entry {3} before the date {4} and time {5} to post the correct valuation rate. For more details, please read the <a href='https://docs.erpnext.com/docs/user/manual/en/stock-adjustment-cogs-with-negative-stock'>documentation</a>."
-msgstr "{2} 当天，{1} 仓库中物料 {0} 的库存为负数。为了过账正确的成本价，您应在日期 {4} 和时间 {5} 之前创建一个正数条目 {3}。如需更多详细信息，请阅读<a href='https://docs.erpnext.com/docs/user/manual/en/stock-adjustment-cogs-with-negative-stock'>文档</a>。"
+msgid "The stock for the item {0} in the {1} warehouse was negative on the {2}. You should create a positive entry {3} before the date {4} and time {5} to post the correct valuation rate."
+msgstr "{2} 当天，{1} 仓库中物料 {0} 的库存为负数。为了过账正确的成本价，您应在日期 {4} 和时间 {5} 之前创建一个正数条目 {3}。"
 
 #: erpnext/stock/doctype/stock_reconciliation/stock_reconciliation.py:981
 #, python-brace-format
@@ -67861,8 +67844,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Review your taxes'
 #: erpnext/accounts/onboarding_step/review_taxes/review_taxes.json:5
-msgid "The taxes that fill in on every invoice. We added your country's where we had them; check the rates match what you charge. Purchase taxes live in [Purchase Taxes and Charges Template](/desk/purchase-taxes-and-charges-template). See [Setting Up Taxes](https://docs.frappe.io/erpnext/user/manual/en/setting-up-taxes)."
-msgstr "每张发票上填写的税费。我们已在有数据的地方添加了您所在国家的税费；请检查税率是否与您的收费标准一致。采购税费请见[采购税费模板](/desk/purchase-taxes-and-charges-template)。请参阅[设置税费](https://docs.frappe.io/erpnext/user/manual/en/setting-up-taxes)。"
+msgid "The taxes that fill in on every invoice. We added your country's where we had them; check the rates match what you charge. Purchase taxes live in [Purchase Taxes and Charges Template](/desk/purchase-taxes-and-charges-template)."
+msgstr "每张发票上填写的税费。我们已在有数据的地方添加了您所在国家的税费；请检查税率是否与您的收费标准一致。采购税费请见[采购税费模板](/desk/purchase-taxes-and-charges-template)。请参阅设置税费。"
 
 #: erpnext/stock/doctype/material_request/material_request.py:500
 #, python-brace-format
@@ -68057,8 +68040,8 @@ msgid "There are no transactions in the system for the selected bank account and
 msgstr "系统中没有符合所选银行账户及日期筛选条件的交易。"
 
 #: erpnext/stock/doctype/item/item.js:1663
-msgid "There are two options to maintain valuation of stock. FIFO (first in - first out) and Moving Average. To understand this topic in detail please visit <a href='https://docs.frappe.io/erpnext/user/manual/en/calculation-of-valuation-rate-in-fifo-and-moving-average' target='_blank'>Item Valuation, FIFO and Moving Average.</a>"
-msgstr "库存计价有两种方法：先进先出（FIFO）和移动平均。详情请参阅<a href='https://docs.frappe.io/erpnext/user/manual/en/calculation-of-valuation-rate-in-fifo-and-moving-average' target='_blank'>物料计价方法</a>"
+msgid "There are two options to maintain valuation of stock. FIFO (first in - first out) and Moving Average."
+msgstr "库存计价有两种方法：先进先出（FIFO）和移动平均。"
 
 #: banking/src/components/features/BankReconciliation/MatchAndReconcile.tsx:982
 #, python-brace-format
@@ -68227,8 +68210,8 @@ msgid "This action will stop future billing. Are you sure you want to cancel thi
 msgstr "此操作将停止未来的结算。您确定要取消此订阅吗？"
 
 #: erpnext/accounts/doctype/bank_account/bank_account.js:35
-msgid "This action will unlink this account from any external service integrating ERPNext with your bank accounts. It cannot be undone. Are you certain ?"
-msgstr "此操作将取消此账户与将ERPNext与您的银行账户集成的任何外部服务的链接。它无法撤销。你确定吗 ？"
+msgid "This action will unlink this account from any external service integrating ClickNBalance with your bank accounts. It cannot be undone. Are you certain ?"
+msgstr "此操作将取消此账户与将ClickNBalance与您的银行账户集成的任何外部服务的链接。它无法撤销。你确定吗 ？"
 
 #. Description of the 'Allow Sales Order creation for expired Quotation'
 #. (Check) field in DocType 'Selling Settings'
@@ -69316,7 +69299,7 @@ msgstr "Tonne-Force(计量)"
 msgid "Too many columns. Export the report and print it using a spreadsheet application."
 msgstr "太多的列。导出报表，并使用电子表格应用程序进行打印。"
 
-#. Label of a chart in the ERPNext Settings Workspace
+#. Label of a chart in the ClickNBalance Settings Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:6
 msgid "Top Customers"
 msgstr "主要客户"
@@ -70209,7 +70192,7 @@ msgstr "供应商发票总成本（公司货币）"
 msgid "Total Views"
 msgstr "总访问量"
 
-#. Label of a number card in the ERPNext Settings Workspace
+#. Label of a number card in the ClickNBalance Settings Workspace
 #. Label of a number card in the Stock Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:35
 #: erpnext/stock/workspace/stock/stock.json:789
@@ -72374,8 +72357,8 @@ msgid "User has not applied rule on the invoice {0}"
 msgstr "用户未在发票{0}上应用规则"
 
 #: erpnext/crm/frappe_crm_api.py:208
-msgid "User not allowed to synchronize data from Frappe CRM on ERPNext. Contact System Manager of ERPNext."
-msgstr "用户无权将 Frappe CRM 中的数据同步到 ERPNext。请联系 ERPNext 的系统管理员。"
+msgid "User not allowed to synchronize data from Frappe CRM on ClickNBalance. Contact your System Manager."
+msgstr "用户无权将 Frappe CRM 中的数据同步到 ClickNBalance。请联系 ClickNBalance 的系统管理员。"
 
 #: erpnext/setup/doctype/employee/employee.py:361
 #, python-brace-format
@@ -73521,8 +73504,8 @@ msgid "Vouchers"
 msgstr "凭证"
 
 #: erpnext/patches/v15_0/remove_exotel_integration.py:33
-msgid "WARNING: Exotel app has been separated from ERPNext, please install the app to continue using Exotel integration."
-msgstr "警告：Exotel应用已从ERPNext分离，请安装该应用以继续使用Exotel集成"
+msgid "WARNING: Exotel app has been separated from ClickNBalance, please install the app to continue using Exotel integration."
+msgstr "警告：Exotel应用已从ClickNBalance分离，请安装该应用以继续使用Exotel集成"
 
 #. Label of the wip_composite_asset (Link) field in DocType 'Purchase Invoice
 #. Item'
@@ -74043,8 +74026,8 @@ msgstr "无法完成基础设置"
 
 #. Description of the Onboarding Step 'Review your warehouses'
 #: erpnext/stock/onboarding_step/setup_warehouse/setup_warehouse.json:5
-msgid "We created a few to start with. Rename them, or add the places you actually keep stock. See [Warehouse](https://docs.frappe.io/erpnext/user/manual/en/warehouse)."
-msgstr "我们为您预先创建了几个仓库。您可以重命名它们，或添加实际存放库存的地点。请参阅[仓库](https://docs.frappe.io/erpnext/user/manual/en/warehouse)。"
+msgid "We created a few to start with. Rename them, or add the places you actually keep stock."
+msgstr "我们为您预先创建了几个仓库。您可以重命名它们，或添加实际存放库存的地点。"
 
 #: erpnext/templates/emails/appointment_confirmed.html:3
 msgid "We look forward to meeting you"
@@ -74052,8 +74035,8 @@ msgstr "我们期待与您见面。"
 
 #. Description of the Onboarding Step 'Review your chart of accounts'
 #: erpnext/accounts/onboarding_step/chart_of_accounts/chart_of_accounts.json:5
-msgid "We set up a standard chart of accounts for your country. See how your accounts are grouped, and rename or add any to match how you report. See [Chart of Accounts](https://docs.frappe.io/erpnext/user/manual/en/chart-of-accounts)."
-msgstr "我们已为您所在的国家设置了标准会计科目表。请查看科目的分组方式，并根据您的报表需要重命名或添加科目。请参阅[会计科目表](https://docs.frappe.io/erpnext/user/manual/en/chart-of-accounts)。"
+msgid "We set up a standard chart of accounts for your country. See how your accounts are grouped, and rename or add any to match how you report."
+msgstr "我们已为您所在的国家设置了标准会计科目表。请查看科目的分组方式，并根据您的报表需要重命名或添加科目。"
 
 #: banking/src/pages/BankStatementImporter.tsx:169
 msgid "We support uploading CSV, XLSX, XLS and PDF files. Please make sure the file contains the correct columns."
@@ -74230,8 +74213,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Add a product you make'
 #: erpnext/manufacturing/onboarding_step/create_finished_goods/create_finished_goods.json:5
-msgid "What comes out at the end of production, kept in the Products group. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item)."
-msgstr "生产完成后产出的物料，保存在“产品”组中。请参阅[物料](https://docs.frappe.io/erpnext/user/manual/en/item)。"
+msgid "What comes out at the end of production, kept in the Products group."
+msgstr "生产完成后产出的物料，保存在“产品”组中。"
 
 #: erpnext/templates/pages/help.html:12
 msgid "What do you need help with?"
@@ -74354,8 +74337,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Log a problem'
 #: erpnext/quality_management/onboarding_step/create_non_conformance/create_non_conformance.json:5
-msgid "When something falls short of the procedure, note what happened, the cause, and what you will do about it. See [Non Conformance](https://docs.frappe.io/erpnext/user/manual/en/non-conformance)."
-msgstr "当某事不符合程序时，请记录发生的情况、原因以及您将采取的措施。请参阅[不合格报告单](https://docs.frappe.io/erpnext/user/manual/en/non-conformance)。"
+msgid "When something falls short of the procedure, note what happened, the cause, and what you will do about it."
+msgstr "当某事不符合程序时，请记录发生的情况、原因以及您将采取的措施。"
 
 #: erpnext/projects/doctype/project/project.js:825
 msgid "When spending goes over"
@@ -74373,8 +74356,8 @@ msgstr "启用后，物料清单将被定义为原材料的逻辑分组，而不
 
 #. Description of the Onboarding Step 'Get paid'
 #: erpnext/selling/onboarding_step/create_payment_entry/create_payment_entry.json:5
-msgid "When your customer pays, record it here. It is matched against their invoice, so you can see what is still owed. See [Payment Entry](https://docs.frappe.io/erpnext/user/manual/en/payment-entry)."
-msgstr "客户付款时，请在此处记录。系统会将其与客户的发票进行匹配，以便您查看仍未收回的金额。请参阅[收付款凭证](https://docs.frappe.io/erpnext/user/manual/en/payment-entry)。"
+msgid "When your customer pays, record it here. It is matched against their invoice, so you can see what is still owed."
+msgstr "客户付款时，请在此处记录。系统会将其与客户的发票进行匹配，以便您查看仍未收回的金额。"
 
 #. Description of a DocType
 #: erpnext/accounts/doctype/cheque_print_template/cheque_print_template.json:6
@@ -74417,19 +74400,14 @@ msgstr "您是为谁进行设置的？"
 
 #. Description of the Onboarding Step 'Break it into tasks'
 #: erpnext/projects/onboarding_step/create_tasks/create_tasks.json:5
-msgid "Who does what, by when. Tasks roll up into the project's progress. See [Task](https://docs.frappe.io/erpnext/user/manual/en/task)."
-msgstr "谁负责什么，以及截止时间。任务会汇总到项目进度中。请参阅[任务](https://docs.frappe.io/erpnext/user/manual/en/task)。"
+msgid "Who does what, by when. Tasks roll up into the project's progress."
+msgstr "谁负责什么，以及截止时间。任务会汇总到项目进度中。"
 
 #. Description of a report in the Onboarding Step 'Follow up on unpaid
 #. invoices'
 #: erpnext/selling/onboarding_step/view_accounts_receivable/view_accounts_receivable.json:17
 msgid "Who owes you, how much, and for how long."
 msgstr "谁欠您多少钱，欠了多长时间。"
-
-#. Description of the Onboarding Step 'Follow up on unpaid invoices'
-#: erpnext/selling/onboarding_step/view_accounts_receivable/view_accounts_receivable.json:5
-msgid "Who owes you, how much, and for how long. See [Accounts Receivable](https://docs.frappe.io/erpnext/user/manual/en/accounts-receivable)."
-msgstr "谁欠您多少钱，欠了多长时间。请参阅[应收账款](https://docs.frappe.io/erpnext/user/manual/en/accounts-receivable)。"
 
 #. Description of the Onboarding Step 'Check what you owe'
 #: erpnext/buying/onboarding_step/view_accounts_payable/view_accounts_payable.json:5
@@ -75593,8 +75571,8 @@ msgid "Zip File"
 msgstr "压缩文件"
 
 #: erpnext/stock/reorder_item.py:388
-msgid "[Important] [ERPNext] Auto Reorder Errors"
-msgstr "[重要][ERPNext]自动补货错误"
+msgid "[Important] [ClickNBalance] Auto Reorder Errors"
+msgstr "[重要][ClickNBalance]自动补货错误"
 
 #: erpnext/accounts/doctype/financial_report_template/financial_report_validation.py:483
 #: erpnext/accounts/doctype/financial_report_template/financial_report_validation.py:493

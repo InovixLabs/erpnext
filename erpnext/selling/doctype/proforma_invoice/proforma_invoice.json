@@ -3,7 +3,6 @@
  "autoname": "naming_series:",
  "creation": "2026-07-16 00:00:00",
  "doctype": "DocType",
- "documentation": "https://docs.frappe.io/erpnext/proforma-invoice",
  "engine": "InnoDB",
  "field_order": [
   "details_section",
@@ -245,7 +244,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2026-07-19 11:15:50.347119",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Selling",
  "name": "Proforma Invoice",

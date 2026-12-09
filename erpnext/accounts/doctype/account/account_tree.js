@@ -327,7 +327,7 @@ frappe.treeview_settings["Account"] = {
 		{
 			// same label and mechanism as the Account form's Actions button:
 			// NOT frappe's generic rename (Allow Rename stays off) — this is
-			// ERPNext's controlled update that rebuilds the derived
+			// ClickNBalance's controlled update that rebuilds the derived
 			// "number - name - abbr" document name
 			label: __("Update Account Name / Number"),
 			icon: "text-cursor-input",

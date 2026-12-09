@@ -6,7 +6,6 @@
  "creation": "2016-06-01 14:38:51.012597",
  "description": "Money you received or paid, matched against invoices.",
  "doctype": "DocType",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/payment-entry",
  "enable_upload_first_workflow": 1,
  "engine": "InnoDB",
  "field_order": [
@@ -918,7 +917,7 @@
    "table_fieldname": "payment_entries"
   }
  ],
- "modified": "2026-11-26 02:05:51.335246",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Accounts",
  "name": "Payment Entry",

@@ -4,7 +4,6 @@
  "creation": "2019-07-11 16:03:13.681045",
  "description": "The items and quantities to pick from the warehouse.",
  "doctype": "DocType",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/pick-list",
  "editable_grid": 1,
  "engine": "InnoDB",
  "field_order": [
@@ -282,7 +281,7 @@
  "icon": "list-checks",
  "is_submittable": 1,
  "links": [],
- "modified": "2026-08-07 10:30:00.000000",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Stock",
  "name": "Pick List",

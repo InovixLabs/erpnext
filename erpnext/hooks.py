@@ -1,10 +1,10 @@
 app_name = "erpnext"
 app_title = "ClickNBalance"
-app_publisher = "Frappe Technologies Pvt. Ltd."
+app_publisher = "ClickNBalance"
 app_description = """ERP made simple"""
 app_icon = "fa fa-th"
 app_color = "#e74c3c"
-app_email = "hello@frappe.io"
+app_email = ""
 app_license = "GNU General Public License (v3)"
 source_link = "https://github.com/frappe/erpnext"
 app_logo_url = "/assets/erpnext/images/clicknbalance-icon.svg"
@@ -26,7 +26,7 @@ add_to_apps_screen = [
 code_only_modules = {
 	# Integrations and Utilities are a handful of settings and tools each, so they sit in the Setup
 	# sidebar with the rest of the configuration rather than taking two places in the dock.
-	"ERPNext Integrations": ["Setup"],
+	"ClickNBalance Integrations": ["Setup"],
 	"Utilities": ["Setup"],
 	"Telephony": ["Setup"],
 	# Its one doctype, Communication Medium, describes how a call reaches someone, so it sits in
@@ -104,6 +104,7 @@ setup_wizard_requires = "assets/erpnext/js/setup_wizard.js"
 setup_wizard_stages = "erpnext.setup.setup_wizard.setup_wizard.get_setup_stages"
 
 after_install = "erpnext.setup.install.after_install"
+after_migrate = "erpnext.setup.install.remove_external_docs_links"
 
 after_app_install = "erpnext.setup.install.after_app_install"
 after_app_uninstall = "erpnext.setup.install.after_app_uninstall"
@@ -554,7 +555,7 @@ scheduler_events = {
 		"erpnext.utilities.bulk_transaction.retry",
 		"erpnext.projects.doctype.project.project.collect_project_status",
 		"erpnext.projects.doctype.project.project.project_status_update_reminder",
-		"erpnext.erpnext_integrations.doctype.plaid_settings.plaid_settings.automatic_synchronization",
+		"erpnext.clicknbalance_integrations.doctype.plaid_settings.plaid_settings.automatic_synchronization",
 		"erpnext.utilities.doctype.video.video.update_youtube_data",
 		"erpnext.accounts.doctype.bank_transaction_rule.bank_transaction_rule.scheduler_run_rule_evaluation",
 	],
@@ -601,15 +602,12 @@ scheduler_events = {
 	],
 }
 
-email_brand_image = "assets/erpnext/images/erpnext-logo.jpg"
+after_request = ["erpnext.setup.utils.strip_frappe_page_comment"]
+
+email_brand_image = "assets/erpnext/images/clicknbalance-logo.png"
 
 default_mail_footer = """
-	<span>
-		Sent via
-		<a class="text-muted" href="https://frappe.io/erpnext?source=via_email_footer" target="_blank">
-			ERPNext
-		</a>
-	</span>
+	<span>Sent via ClickNBalance</span>
 """
 
 get_translated_dict = {("doctype", "Global Defaults"): "frappe.geo.country_info.get_translated_dict"}
@@ -737,7 +735,7 @@ user_data_fields = [
 ]
 
 
-# ERPNext doctypes for Global Search
+# ClickNBalance doctypes for Global Search
 global_search_doctypes = {
 	"Default": [
 		{"doctype": "Customer", "index": 0},
@@ -789,7 +787,7 @@ default_log_clearing_doctypes = {
 
 export_python_type_annotations = True
 
-# Send non-GET requests for ERPNext's endpoints as native `application/json`
+# Send non-GET requests for ClickNBalance's endpoints as native `application/json`
 # bodies instead of form-encoded, per-key JSON-stringified values.
 use_json_request_body = True
 

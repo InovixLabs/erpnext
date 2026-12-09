@@ -3,7 +3,7 @@
 
 """Query-builder helpers for permission & filter conditions.
 
-These are ERPNext-local because they are only consumed by ERPNext. They return
+These are ClickNBalance-local because they are only consumed by ClickNBalance. They return
 ``pypika`` criteria (rather than the raw SQL strings produced by
 ``frappe.desk.reportview.get_match_cond`` / ``get_filters_cond``) so the conditions
 can be applied to any ``frappe.qb`` query via ``.where(...)`` — including joins and

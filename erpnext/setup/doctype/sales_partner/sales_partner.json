@@ -8,7 +8,6 @@
  "description": "A distributor, dealer or reseller who sells for you on commission.",
  "doctype": "DocType",
  "document_type": "Setup",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/sales-partner",
  "engine": "InnoDB",
  "field_order": [
   "partner_name",
@@ -195,7 +194,7 @@
  "icon": "handshake",
  "idx": 1,
  "links": [],
- "modified": "2026-11-06 01:16:48.000000",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Setup",
  "name": "Sales Partner",

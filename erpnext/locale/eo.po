@@ -816,7 +816,7 @@ msgstr "crwdns202017:0crwdne202017:0"
 
 #. Content of the 'uom_help_html' (HTML) field in DocType 'Item'
 #: erpnext/stock/doctype/item/item.json:1085
-msgid "<div style=\"margin-bottom:10px; color: var(--gray-500) !important;\">Define alternate units for this item. Eg: 1 Box = 12 Nos, set conversion factor as 12. (Will also apply for variants) <a href=\"https://docs.frappe.io/erpnext/uom\" target=\"_blank\">Learn more &#8594;</a></div>"
+msgid "<div style=\"margin-bottom:10px; color: var(--gray-500) !important;\">Define alternate units for this item. Eg: 1 Box = 12 Nos, set conversion factor as 12. (Will also apply for variants)</div>"
 msgstr "crwdns200704:0crwdne200704:0"
 
 #. Content of the 'settings' (HTML) field in DocType 'Cheque Print Template'
@@ -1075,8 +1075,8 @@ msgstr "crwdns205513:0crwdne205513:0"
 
 #: erpnext/accounts/services/gl_validator.py:127
 #, python-brace-format
-msgid "A Period Closing Voucher is already submitted and an Opening Entry can no longer be created. {0} to learn more."
-msgstr "crwdns204337:0{0}crwdne204337:0"
+msgid "A Period Closing Voucher is already submitted and an Opening Entry can no longer be created."
+msgstr ""
 
 #: erpnext/accounts/doctype/process_period_closing_voucher/process_period_closing_voucher.py:51
 #, python-brace-format
@@ -1139,13 +1139,13 @@ msgstr "crwdns274893:0crwdne274893:0"
 
 #. Description of the Onboarding Step 'Add a supplier'
 #: erpnext/buying/onboarding_step/create_supplier/create_supplier.json:5
-msgid "A business or person you buy from. See [Supplier](https://docs.frappe.io/erpnext/user/manual/en/supplier)."
-msgstr "crwdns272201:0https://docs.frappe.io/erpnext/user/manual/en/suppliercrwdne272201:0"
+msgid "A business or person you buy from."
+msgstr ""
 
 #. Description of the Onboarding Step 'Add a customer'
 #: erpnext/selling/onboarding_step/create_customer/create_customer.json:5
-msgid "A business or person you sell to. See [Customer](https://docs.frappe.io/erpnext/user/manual/en/customer)."
-msgstr "crwdns272203:0https://docs.frappe.io/erpnext/user/manual/en/customercrwdne272203:0"
+msgid "A business or person you sell to."
+msgstr ""
 
 #: erpnext/public/js/sales_order_proforma.js:312
 msgid "A cancelled Proforma Invoice cannot be emailed."
@@ -1491,8 +1491,8 @@ msgstr "crwdns274993:0crwdne274993:0"
 
 #. Description of the Onboarding Step 'Add an item you sell'
 #: erpnext/selling/onboarding_step/create_selling_item/create_selling_item.json:5
-msgid "A product or a service you sell. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item)."
-msgstr "crwdns272205:0https://docs.frappe.io/erpnext/user/manual/en/itemcrwdne272205:0"
+msgid "A product or a service you sell."
+msgstr ""
 
 #. Description of a DocType
 #: erpnext/stock/doctype/item/item.json:7
@@ -3121,7 +3121,7 @@ msgstr "crwdns132314:0crwdne132314:0"
 msgid "Activate Serial / Batch No for Item"
 msgstr "crwdns200182:0crwdne200182:0"
 
-#. Label of a number card in the ERPNext Settings Workspace
+#. Label of a number card in the ClickNBalance Settings Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:27
 msgid "Active Customers"
 msgstr "crwdns266537:0crwdne266537:0"
@@ -3135,7 +3135,7 @@ msgstr "crwdns63340:0crwdne63340:0"
 msgid "Active Status"
 msgstr "crwdns132316:0crwdne132316:0"
 
-#. Label of a number card in the ERPNext Settings Workspace
+#. Label of a number card in the ClickNBalance Settings Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:31
 msgid "Active Suppliers"
 msgstr "crwdns266539:0crwdne266539:0"
@@ -6347,13 +6347,13 @@ msgstr "crwdns64614:0crwdne64614:0"
 
 #. Description of the Onboarding Step 'Start a project'
 #: erpnext/projects/onboarding_step/create_project/create_project.json:5
-msgid "Anything with a start and an end: a client job, an installation, an internal initiative. See [Project](https://docs.frappe.io/erpnext/user/manual/en/project)."
-msgstr "crwdns272253:0https://docs.frappe.io/erpnext/user/manual/en/projectcrwdne272253:0"
+msgid "Anything with a start and an end: a client job, an installation, an internal initiative."
+msgstr ""
 
 #. Description of the Onboarding Step 'Add an item you stock'
 #: erpnext/stock/onboarding_step/create_item/create_item.json:5
-msgid "Anything you keep on shelves and count. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item)."
-msgstr "crwdns272255:0https://docs.frappe.io/erpnext/user/manual/en/itemcrwdne272255:0"
+msgid "Anything you keep on shelves and count."
+msgstr ""
 
 #: erpnext/setup/setup_wizard/data/industry_type.txt:6
 msgid "Apparel & Accessories"
@@ -7648,8 +7648,8 @@ msgstr "crwdns154230:0{assets_link}crwdnd154230:0{item_code}crwdne154230:0"
 
 #. Description of the Onboarding Step 'Know what you own and owe'
 #: erpnext/accounts/onboarding_step/view_balance_sheet/view_balance_sheet.json:5
-msgid "Assets, liabilities and equity on any date, straight from your ledger. See [Balance Sheet](https://docs.frappe.io/erpnext/user/manual/en/balance-sheet)."
-msgstr "crwdns272267:0https://docs.frappe.io/erpnext/user/manual/en/balance-sheetcrwdne272267:0"
+msgid "Assets, liabilities and equity on any date, straight from your ledger."
+msgstr ""
 
 #. Description of a report in the Onboarding Step 'Know what you own and owe'
 #: erpnext/accounts/onboarding_step/view_balance_sheet/view_balance_sheet.json:18
@@ -10030,8 +10030,8 @@ msgstr "crwdns65914:0crwdne65914:0"
 
 #. Description of the Onboarding Step 'Send your first invoice'
 #: erpnext/selling/onboarding_step/create_sales_invoice/create_sales_invoice.json:5
-msgid "Bill your customer for the item. Submit it, then use **Print** to see it on paper or send it as a PDF. See [Sales Invoice](https://docs.frappe.io/erpnext/user/manual/en/sales-invoice)."
-msgstr "crwdns272289:0https://docs.frappe.io/erpnext/user/manual/en/sales-invoicecrwdne272289:0"
+msgid "Bill your customer for the item. Submit it, then use **Print** to see it on paper or send it as a PDF."
+msgstr ""
 
 #: erpnext/public/js/project_overview.js:302
 msgid "Billable time not invoiced"
@@ -11123,7 +11123,7 @@ msgid "By Workstation"
 msgstr "crwdns267593:0crwdne267593:0"
 
 #: erpnext/buying/doctype/buying_settings/buying_settings.js:62
-msgid "By default, the Supplier Name is set as per the Supplier Name entered. If you want Suppliers to be named by a <a href='https://docs.erpnext.com/docs/user/manual/en/setting-up/settings/naming-series' target='_blank'>Naming Series</a> choose the 'Naming Series' option."
+msgid "By default, the Supplier Name is set as per the Supplier Name entered. If you want Suppliers to be named by a Naming Series choose the 'Naming Series' option."
 msgstr "crwdns66266:0crwdne66266:0"
 
 #: islands/src/project_costing/components/CostBreakdown.vue:20
@@ -14461,8 +14461,8 @@ msgstr "crwdns275207:0{0}crwdne275207:0"
 
 #. Description of the Onboarding Step 'Review how a goal is going'
 #: erpnext/quality_management/onboarding_step/create_quality_review/create_quality_review.json:5
-msgid "Compare the results against the goal, and decide what to change. See [Quality Management](https://docs.frappe.io/erpnext/user/manual/en/quality-management)."
-msgstr "crwdns272329:0https://docs.frappe.io/erpnext/user/manual/en/quality-managementcrwdne272329:0"
+msgid "Compare the results against the goal, and decide what to change."
+msgstr ""
 
 #: erpnext/manufacturing/doctype/bom_creator/bom_creator.js:100
 msgid "Compare with Previous Revision"
@@ -14721,8 +14721,8 @@ msgstr "crwdns291409:0{0}crwdne291409:0"
 
 #. Description of the Onboarding Step 'Set up an asset category'
 #: erpnext/assets/onboarding_step/create_asset_category/create_asset_category.json:5
-msgid "Computers, vehicles, furniture: how each kind depreciates, and which accounts it posts to. See [Asset Category](https://docs.frappe.io/erpnext/user/manual/en/asset-category)."
-msgstr "crwdns272335:0https://docs.frappe.io/erpnext/user/manual/en/asset-categorycrwdne272335:0"
+msgid "Computers, vehicles, furniture: how each kind depreciates, and which accounts it posts to."
+msgstr ""
 
 #. Label of the condition (Code) field in DocType 'Inventory Dimension'
 #: erpnext/stock/doctype/inventory_dimension/inventory_dimension.json:89
@@ -14800,8 +14800,8 @@ msgstr "crwdns155364:0crwdne155364:0"
 
 #. Description of the Onboarding Step 'Confirm a sales order'
 #: erpnext/selling/onboarding_step/create_sales_order/create_sales_order.json:5
-msgid "Confirm what the customer ordered and when it is due. Deliver and invoice from the order itself. See [Sales Order](https://docs.frappe.io/erpnext/user/manual/en/sales-order)."
-msgstr "crwdns272339:0https://docs.frappe.io/erpnext/user/manual/en/sales-ordercrwdne272339:0"
+msgid "Confirm what the customer ordered and when it is due. Deliver and invoice from the order itself."
+msgstr ""
 
 #. Label of the final_confirmation_date (Date) field in DocType 'Employee'
 #: erpnext/setup/doctype/employee/employee.json:326
@@ -18710,8 +18710,8 @@ msgstr "crwdns69360:0crwdne69360:0"
 
 #. Description of the Onboarding Step 'Plan a work order'
 #: erpnext/manufacturing/onboarding_step/create_work_order/create_work_order.json:5
-msgid "Decide how many to make. The raw materials you need are worked out from the BOM. See [Work Order](https://docs.frappe.io/erpnext/user/manual/en/work-order)."
-msgstr "crwdns272387:0https://docs.frappe.io/erpnext/user/manual/en/work-ordercrwdne272387:0"
+msgid "Decide how many to make. The raw materials you need are worked out from the BOM."
+msgstr ""
 
 #. Title of an Onboarding Step
 #: erpnext/quality_management/onboarding_step/create_quality_inspection_template/create_quality_inspection_template.json:19
@@ -20193,8 +20193,8 @@ msgstr "crwdns154183:0crwdne154183:0"
 
 #. Description of the Onboarding Step 'Check its depreciation'
 #: erpnext/assets/onboarding_step/view_asset_depreciation/view_asset_depreciation.json:5
-msgid "Depreciation is posted on schedule, asset by asset, without a journal entry from you. See [Depreciation](https://docs.frappe.io/erpnext/user/manual/en/asset-depreciation)."
-msgstr "crwdns272395:0https://docs.frappe.io/erpnext/user/manual/en/asset-depreciationcrwdne272395:0"
+msgid "Depreciation is posted on schedule, asset by asset, without a journal entry from you."
+msgstr ""
 
 #. Label of the description_rules (Table) field in DocType 'Bank Transaction
 #. Rule'
@@ -21856,7 +21856,7 @@ msgstr "crwdns112316:0crwdne112316:0"
 #. Label of a Desktop Icon
 #: erpnext/desktop_icon/erpnext.json:9
 #: erpnext/public/js/shop_floor/shop_floor.js:105
-msgid "ERPNext"
+msgid "ClickNBalance"
 msgstr "crwdns195842:0crwdne195842:0"
 
 #. Label of a Desktop Icon
@@ -21865,17 +21865,17 @@ msgstr "crwdns195842:0crwdne195842:0"
 #: erpnext/desktop_icon/erpnext_settings.json:10
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:19
 #: erpnext/workspace_sidebar/erpnext_settings.json:243
-msgid "ERPNext Settings"
+msgid "ClickNBalance Settings"
 msgstr "crwdns164186:0crwdne164186:0"
 
 #. Label of the user_id (Data) field in DocType 'Employee Group Table'
 #: erpnext/setup/doctype/employee_group_table/employee_group_table.json:32
-msgid "ERPNext User ID"
+msgid "User ID"
 msgstr "crwdns134144:0crwdne134144:0"
 
 #. Description of the 'Maintain Stock' (Check) field in DocType 'Item'
 #: erpnext/stock/doctype/item/item.json:244
-msgid "ERPNext will make a stock ledger entry for each transaction of this item. Keep unchecked for non-stock or service items."
+msgid "ClickNBalance will make a stock ledger entry for each transaction of this item. Keep unchecked for non-stock or service items."
 msgstr "crwdns200760:0crwdne200760:0"
 
 #. Option for the 'How often should project be updated of Total Purchase Cost
@@ -23212,8 +23212,8 @@ msgstr "crwdns272417:0crwdne272417:0"
 
 #. Description of the Onboarding Step 'Follow every movement'
 #: erpnext/stock/onboarding_step/view_stock_ledger/view_stock_ledger.json:5
-msgid "Every movement of every item, in and out, with the balance after each. See [Stock Ledger](https://docs.frappe.io/erpnext/user/manual/en/stock-ledger)."
-msgstr "crwdns272419:0https://docs.frappe.io/erpnext/user/manual/en/stock-ledgercrwdne272419:0"
+msgid "Every movement of every item, in and out, with the balance after each."
+msgstr ""
 
 #. Description of a report in the Onboarding Step 'Follow every movement'
 #: erpnext/stock/onboarding_step/view_stock_ledger/view_stock_ledger.json:17
@@ -23222,8 +23222,8 @@ msgstr "crwdns272421:0crwdne272421:0"
 
 #. Description of the Onboarding Step 'Trace every posting'
 #: erpnext/accounts/onboarding_step/view_general_ledger/view_general_ledger.json:5
-msgid "Every posting from your invoices and payments, with its debit and credit. See [General Ledger](https://docs.frappe.io/erpnext/user/manual/en/general-ledger)."
-msgstr "crwdns272423:0https://docs.frappe.io/erpnext/user/manual/en/general-ledgercrwdne272423:0"
+msgid "Every posting from your invoices and payments, with its debit and credit."
+msgstr ""
 
 #. Description of a report in the Onboarding Step 'Trace every posting'
 #: erpnext/accounts/onboarding_step/view_general_ledger/view_general_ledger.json:18
@@ -23255,8 +23255,8 @@ msgstr "crwdns272427:0crwdne272427:0"
 
 #. Description of the Onboarding Step 'See how production is going'
 #: erpnext/manufacturing/onboarding_step/view_work_order_summary_report/view_work_order_summary_report.json:5
-msgid "Every work order, how far along it is, and what is running late. See [Work Order Summary](https://docs.frappe.io/erpnext/user/manual/en/work-order-summary)."
-msgstr "crwdns272429:0https://docs.frappe.io/erpnext/user/manual/en/work-order-summarycrwdne272429:0"
+msgid "Every work order, how far along it is, and what is running late."
+msgstr ""
 
 #: erpnext/manufacturing/page/production_plan_visualizer/production_plan_visualizer.js:331
 msgid "Everything requested or in stock"
@@ -25305,8 +25305,8 @@ msgstr "crwdns205637:0{0}crwdne205637:0"
 
 #. Description of the Onboarding Step 'Post a journal entry'
 #: erpnext/accounts/onboarding_step/create_journal_entry/create_journal_entry.json:5
-msgid "For anything that isn't an invoice or a payment: accruals, depreciation, or fixing a mistake. See [Journal Entry](https://docs.frappe.io/erpnext/user/manual/en/journal-entry)."
-msgstr "crwdns272465:0https://docs.frappe.io/erpnext/user/manual/en/journal-entrycrwdne272465:0"
+msgid "For anything that isn't an invoice or a payment: accruals, depreciation, or fixing a mistake."
+msgstr ""
 
 #. Description of the 'Income Account' (Link) field in DocType 'Dunning'
 #: erpnext/accounts/doctype/dunning/dunning.json:257
@@ -25565,7 +25565,7 @@ msgid "Frappe CRM Allowed User"
 msgstr "crwdns205649:0crwdne205649:0"
 
 #: erpnext/crm/frappe_crm_api.py:196
-msgid "Frappe CRM data synchronization is not enabled on ERPNext. Contact System Manager of ERPNext."
+msgid "Frappe CRM data synchronization is not enabled on ClickNBalance. Contact your System Manager."
 msgstr "crwdns205651:0crwdne205651:0"
 
 #: erpnext/setup/install.py:317
@@ -25956,8 +25956,8 @@ msgstr "crwdns293231:0crwdne293231:0"
 
 #. Description of the Onboarding Step 'Move stock between warehouses'
 #: erpnext/stock/onboarding_step/move_stock/move_stock.json:5
-msgid "From the store to the shop floor, or between branches. See [Stock Entry](https://docs.frappe.io/erpnext/user/manual/en/stock-entry)."
-msgstr "crwdns272469:0https://docs.frappe.io/erpnext/user/manual/en/stock-entrycrwdne272469:0"
+msgid "From the store to the shop floor, or between branches."
+msgstr ""
 
 #. Label of the from_time (Time) field in DocType 'Project'
 #: erpnext/projects/doctype/project/project.json:428
@@ -26658,7 +26658,7 @@ msgstr "crwdns72462:0crwdne72462:0"
 
 #. Title of the Module Onboarding 'Organization Onboarding'
 #: erpnext/setup/module_onboarding/organization_onboarding/organization_onboarding.json:55
-msgid "Get to know ERPNext"
+msgid "Get to know ClickNBalance"
 msgstr "crwdns272473:0crwdne272473:0"
 
 #. Title of the Module Onboarding 'Accounting Onboarding'
@@ -26737,8 +26737,8 @@ msgstr "crwdns72494:0{0}crwdne72494:0"
 
 #. Description of the Onboarding Step 'Add an item you buy'
 #: erpnext/buying/onboarding_step/create_buying_item/create_buying_item.json:5
-msgid "Goods or services you buy from suppliers. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item)."
-msgstr "crwdns272477:0https://docs.frappe.io/erpnext/user/manual/en/itemcrwdne272477:0"
+msgid "Goods or services you buy from suppliers."
+msgstr ""
 
 #: erpnext/setup/setup_wizard/operations/install_fixtures.py:199
 msgid "Government"
@@ -27732,8 +27732,8 @@ msgstr "crwdns275303:0crwdne275303:0"
 
 #. Description of the Onboarding Step 'Enter the stock you have today'
 #: erpnext/stock/onboarding_step/create_opening_stock/create_opening_stock.json:5
-msgid "How much of each item is on your shelves, and what it is worth. From here, every receipt and delivery keeps it up to date. See [Stock Reconciliation](https://docs.frappe.io/erpnext/user/manual/en/stock-reconciliation)."
-msgstr "crwdns272483:0https://docs.frappe.io/erpnext/user/manual/en/stock-reconciliationcrwdne272483:0"
+msgid "How much of each item is on your shelves, and what it is worth. From here, every receipt and delivery keeps it up to date."
+msgstr ""
 
 #. Description of a DocType
 #: erpnext/manufacturing/doctype/master_production_schedule/master_production_schedule.json:6
@@ -28057,15 +28057,13 @@ msgstr "crwdns134816:0crwdne134816:0"
 #. Description of the 'Consider Projected Qty in Calculation' (Check) field in
 #. DocType 'Production Plan'
 #: erpnext/manufacturing/doctype/production_plan/production_plan.json:425
-msgid "If enabled, formula for <b>Qty to Order</b>: <br>\n"
-"Required Qty (BOM) - <a href=\"https://docs.frappe.io/erpnext/user/manual/en/projected-quantity\" rel=\"noopener noreferrer\">Projected Qty</a>. <br> This helps avoid over-ordering."
+msgid "If enabled, formula for <b>Qty to Order</b>: <br>\nRequired Qty (BOM) - Projected Qty. <br> This helps avoid over-ordering."
 msgstr "crwdns271517:0crwdne271517:0"
 
 #. Description of the 'Consider Projected Qty in Calculation (RM)' (Check)
 #. field in DocType 'Production Plan'
 #: erpnext/manufacturing/doctype/production_plan/production_plan.json:243
-msgid "If enabled, formula for <b>Required Qty</b>: <br>\n"
-"Required Qty (BOM) - <a href=\"https://docs.frappe.io/erpnext/user/manual/en/projected-quantity\" rel=\"noopener noreferrer\">Projected Qty</a>. <br> This helps avoid over-ordering."
+msgid "If enabled, formula for <b>Required Qty</b>: <br>\nRequired Qty (BOM) - Projected Qty. <br> This helps avoid over-ordering."
 msgstr "crwdns271519:0crwdne271519:0"
 
 #. Description of the 'Create Ledger Entries for Change Amount' (Check) field
@@ -28342,11 +28340,11 @@ msgid "If this item has variants, then it cannot be selected in sales orders etc
 msgstr "crwdns134850:0crwdne134850:0"
 
 #: erpnext/buying/doctype/buying_settings/buying_settings.js:76
-msgid "If this option is configured 'Yes', ERPNext will prevent you from creating a Purchase Invoice or Receipt without creating a Purchase Order first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Order' checkbox in the Supplier master."
+msgid "If this option is configured 'Yes', ClickNBalance will prevent you from creating a Purchase Invoice or Receipt without creating a Purchase Order first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Order' checkbox in the Supplier master."
 msgstr "crwdns72988:0crwdne72988:0"
 
 #: erpnext/buying/doctype/buying_settings/buying_settings.js:83
-msgid "If this option is configured 'Yes', ERPNext will prevent you from creating a Purchase Invoice without creating a Purchase Receipt first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Receipt' checkbox in the Supplier master."
+msgid "If this option is configured 'Yes', ClickNBalance will prevent you from creating a Purchase Invoice without creating a Purchase Receipt first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Receipt' checkbox in the Supplier master."
 msgstr "crwdns72990:0crwdne72990:0"
 
 #: erpnext/manufacturing/doctype/manufacturing_settings/manufacturing_settings.js:10
@@ -28372,7 +28370,7 @@ msgid "If yes, then this warehouse will be used to store rejected materials"
 msgstr "crwdns134852:0crwdne134852:0"
 
 #: erpnext/stock/doctype/item/item.js:1644
-msgid "If you are maintaining stock of this Item in your Inventory, ERPNext will make a stock ledger entry for each transaction of this item."
+msgid "If you are maintaining stock of this Item in your Inventory, ClickNBalance will make a stock ledger entry for each transaction of this item."
 msgstr "crwdns72996:0crwdne72996:0"
 
 #. Description of the 'Unreconciled Entries' (Section Break) field in DocType
@@ -28625,8 +28623,8 @@ msgstr "crwdns104588:0crwdne104588:0"
 
 #. Description of the Onboarding Step 'Match your bank statement'
 #: erpnext/accounts/onboarding_step/open_banking/open_banking.json:5
-msgid "Import a statement from your bank and pair each line with a payment, so your books agree with it. See [Bank Reconciliation](https://docs.frappe.io/erpnext/user/manual/en/bank-reconciliation)."
-msgstr "crwdns272485:0https://docs.frappe.io/erpnext/user/manual/en/bank-reconciliationcrwdne272485:0"
+msgid "Import a statement from your bank and pair each line with a payment, so your books agree with it."
+msgstr ""
 
 #: erpnext/edi/doctype/code_list/code_list_import.js:131
 #, python-brace-format
@@ -31484,8 +31482,8 @@ msgstr "crwdns74220:0crwdne74220:0"
 
 #. Description of the Onboarding Step 'Pay your supplier'
 #: erpnext/buying/onboarding_step/pay_supplier/pay_supplier.json:5
-msgid "It clears their bill and takes the money out of your bank or cash account. See [Payment Entry](https://docs.frappe.io/erpnext/user/manual/en/payment-entry)."
-msgstr "crwdns272507:0https://docs.frappe.io/erpnext/user/manual/en/payment-entrycrwdne272507:0"
+msgid "It clears their bill and takes the money out of your bank or cash account."
+msgstr ""
 
 #: erpnext/stock/report/stock_valuation_comparison/stock_valuation_comparison.py:536
 #: erpnext/stock/valuation_adjustment.py:396
@@ -31494,8 +31492,8 @@ msgstr "crwdns275323:0crwdne275323:0"
 
 #. Description of the Onboarding Step 'Enter a supplier's bill'
 #: erpnext/accounts/onboarding_step/create_accounting_purchase_invoice/create_accounting_purchase_invoice.json:5
-msgid "It posts the expense, and what you owe the supplier, to your ledger. See [Purchase Invoice](https://docs.frappe.io/erpnext/user/manual/en/purchase-invoice)."
-msgstr "crwdns272509:0https://docs.frappe.io/erpnext/user/manual/en/purchase-invoicecrwdne272509:0"
+msgid "It posts the expense, and what you owe the supplier, to your ledger."
+msgstr ""
 
 #: banking/src/components/features/BankReconciliation/BankBalance.tsx:138
 msgid "It takes into account all the transactions that have been posted and subtracts the transactions that have not cleared yet."
@@ -34206,12 +34204,6 @@ msgstr "crwdns135294:0crwdne135294:0"
 #: erpnext/utilities/activation.py:80
 msgid "Leads help you get business, add all your contacts and more as your leads"
 msgstr "crwdns75212:0crwdne75212:0"
-
-#. Description of the 'Enable Common Party Accounting' (Check) field in DocType
-#. 'Accounts Settings'
-#: erpnext/accounts/doctype/accounts_settings/accounts_settings.json:322
-msgid "Learn about <a href=\"https://docs.frappe.io/erpnext/user/manual/en/common_party_accounting\" rel=\"noopener noreferrer\">Common Party</a>"
-msgstr "crwdns195168:0crwdne195168:0"
 
 #. Label of the leave_encashed (Select) field in DocType 'Employee'
 #: erpnext/setup/doctype/employee/employee.json:651
@@ -39261,8 +39253,8 @@ msgstr "crwdns267671:0crwdne267671:0"
 
 #. Description of the Onboarding Step 'Record a supplier's quote'
 #: erpnext/buying/onboarding_step/create_supplier_quotation/create_supplier_quotation.json:5
-msgid "Note down a price a supplier offered, so you can compare suppliers before you order. See [Supplier Quotation](https://docs.frappe.io/erpnext/user/manual/en/supplier-quotation)."
-msgstr "crwdns272589:0https://docs.frappe.io/erpnext/user/manual/en/supplier-quotationcrwdne272589:0"
+msgid "Note down a price a supplier offered, so you can compare suppliers before you order."
+msgstr ""
 
 #: erpnext/manufacturing/doctype/bom_update_log/bom_update_log_list.js:21
 msgid "Note: Automatic log deletion only applies to logs of type <i>Update Cost</i>"
@@ -39786,8 +39778,8 @@ msgstr "crwdns205693:0crwdne205693:0"
 
 #. Description of the Onboarding Step 'Quote a price'
 #: erpnext/selling/onboarding_step/create_quotation/create_quotation.json:5
-msgid "Once the customer agrees, turn it into a sales order or an invoice from the quotation itself. See [Quotation](https://docs.frappe.io/erpnext/user/manual/en/quotation)."
-msgstr "crwdns272597:0https://docs.frappe.io/erpnext/user/manual/en/quotationcrwdne272597:0"
+msgid "Once the customer agrees, turn it into a sales order or an invoice from the quotation itself."
+msgstr ""
 
 #: erpnext/stock/doctype/item_standard_cost/item_standard_cost.py:76
 #, python-brace-format
@@ -41086,8 +41078,8 @@ msgstr "crwdns77790:0crwdne77790:0"
 
 #. Description of the Onboarding Step 'Place a purchase order'
 #: erpnext/buying/onboarding_step/create_purchase_order/create_purchase_order.json:5
-msgid "Order from the supplier. When the goods arrive, receive them and record the bill from the order itself. See [Purchase Order](https://docs.frappe.io/erpnext/user/manual/en/purchase-order)."
-msgstr "crwdns272659:0https://docs.frappe.io/erpnext/user/manual/en/purchase-ordercrwdne272659:0"
+msgid "Order from the supplier. When the goods arrive, receive them and record the bill from the order itself."
+msgstr ""
 
 #. Title of the Module Onboarding 'Buying Onboarding'
 #. Title of an Onboarding Step
@@ -51522,8 +51514,8 @@ msgstr "crwdns272725:0{0}crwdnd272725:0{1}crwdne272725:0"
 
 #. Description of the Onboarding Step 'Finish making it'
 #: erpnext/manufacturing/onboarding_step/finish_work_order/finish_work_order.json:5
-msgid "Raw materials come out of stock and the finished products go in. From the work order, **Finish** fills this in for you. See [Stock Entry](https://docs.frappe.io/erpnext/user/manual/en/stock-entry)."
-msgstr "crwdns272727:0https://docs.frappe.io/erpnext/user/manual/en/stock-entrycrwdne272727:0"
+msgid "Raw materials come out of stock and the finished products go in. From the work order, **Finish** fills this in for you."
+msgstr ""
 
 #. Description of the 'Validate consumed quantity (as per BOM)' (Check) field
 #. in DocType 'Buying Settings'
@@ -52201,18 +52193,18 @@ msgstr "crwdns201383:0crwdne201383:0"
 
 #. Description of the Onboarding Step 'Log time against it'
 #: erpnext/projects/onboarding_step/create_timesheet/create_timesheet.json:5
-msgid "Record the hours spent on tasks. Bill them to the customer or use them to cost the project. See [Timesheet](https://docs.frappe.io/erpnext/user/manual/en/timesheets)."
-msgstr "crwdns272749:0https://docs.frappe.io/erpnext/user/manual/en/timesheetscrwdne272749:0"
+msgid "Record the hours spent on tasks. Bill them to the customer or use them to cost the project."
+msgstr ""
 
 #. Description of the Onboarding Step 'Inspect goods coming in or going out'
 #: erpnext/quality_management/onboarding_step/create_quality_inspection/create_quality_inspection.json:5
-msgid "Record the results against a receipt or a delivery, and accept or reject the goods. See [Quality Inspection](https://docs.frappe.io/erpnext/user/manual/en/quality-inspection)."
-msgstr "crwdns272751:0https://docs.frappe.io/erpnext/user/manual/en/quality-inspectioncrwdne272751:0"
+msgid "Record the results against a receipt or a delivery, and accept or reject the goods."
+msgstr ""
 
 #. Description of the Onboarding Step 'Hand it to a person or place'
 #: erpnext/assets/onboarding_step/create_asset_movement/create_asset_movement.json:5
-msgid "Record who has it and where it is, so you always know. See [Asset Movement](https://docs.frappe.io/erpnext/user/manual/en/asset-movement)."
-msgstr "crwdns272753:0https://docs.frappe.io/erpnext/user/manual/en/asset-movementcrwdne272753:0"
+msgid "Record who has it and where it is, so you always know."
+msgstr ""
 
 #. Label of the recording_html (HTML) field in DocType 'Call Log'
 #: erpnext/telephony/doctype/call_log/call_log.json:91
@@ -52550,8 +52542,8 @@ msgstr "crwdns136732:0crwdne136732:0"
 
 #. Description of the Onboarding Step 'Plan maintenance visits'
 #: erpnext/quality_management/onboarding_step/create_maintenance_schedule/create_maintenance_schedule.json:5
-msgid "Regular service visits for equipment you sold, planned ahead for the whole contract. See [Maintenance Schedule](https://docs.frappe.io/erpnext/user/manual/en/maintenance-schedule)."
-msgstr "crwdns272757:0https://docs.frappe.io/erpnext/user/manual/en/maintenance-schedulecrwdne272757:0"
+msgid "Regular service visits for equipment you sold, planned ahead for the whole contract."
+msgstr ""
 
 #: erpnext/stock/doctype/inventory_dimension/inventory_dimension.py:230
 msgid "Rejected "
@@ -57332,7 +57324,7 @@ msgstr "crwdns291817:0crwdne291817:0"
 
 #. Description of the '3D Model' (Attach) field in DocType 'BOM Creator Item'
 #: erpnext/manufacturing/doctype/bom_creator_item/bom_creator_item.json:331
-msgid "STEP, STL or GLB file of a material added in ERPNext, used to place it in the 3D model."
+msgid "STEP, STL or GLB file of a material added in ClickNBalance, used to place it in the 3D model."
 msgstr "crwdns291819:0crwdne291819:0"
 
 #. Label of the swift_number (Read Only) field in DocType 'Payment Request'
@@ -58290,11 +58282,6 @@ msgstr "crwdns83854:0crwdne83854:0"
 #: erpnext/selling/onboarding_step/view_sales_analytics/view_sales_analytics.json:17
 msgid "Sales by customer, item or territory, over any period."
 msgstr "crwdns272797:0crwdne272797:0"
-
-#. Description of the Onboarding Step 'Spot your best sellers'
-#: erpnext/selling/onboarding_step/view_sales_analytics/view_sales_analytics.json:5
-msgid "Sales by customer, item or territory, over any period. See [Sales Analytics](https://docs.frappe.io/erpnext/user/manual/en/sales-analytics)."
-msgstr "crwdns272799:0https://docs.frappe.io/erpnext/user/manual/en/sales-analyticscrwdne272799:0"
 
 #: islands/src/project_costing/components/BillingCard.vue:183
 msgid "Sales invoice"
@@ -60513,8 +60500,8 @@ msgstr "crwdns84688:0crwdne84688:0"
 
 #. Description of the Onboarding Step 'Schedule its upkeep'
 #: erpnext/assets/onboarding_step/create_asset_maintenance/create_asset_maintenance.json:5
-msgid "Servicing, inspections and calibration, with reminders to the team doing it. See [Asset Maintenance](https://docs.frappe.io/erpnext/user/manual/en/asset-maintenance)."
-msgstr "crwdns272845:0https://docs.frappe.io/erpnext/user/manual/en/asset-maintenancecrwdne272845:0"
+msgid "Servicing, inspections and calibration, with reminders to the team doing it."
+msgstr ""
 
 #. Label of the set_warehouse (Link) field in DocType 'Purchase Invoice'
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.json:590
@@ -62001,8 +61988,8 @@ msgstr "crwdns205889:0crwdne205889:0"
 
 #. Description of the Onboarding Step 'Record an asset you already own'
 #: erpnext/assets/onboarding_step/create_existing_asset/create_existing_asset.json:5
-msgid "Something you bought before using ERPNext, with what you paid, where it is, and how much has already depreciated. See [Asset](https://docs.frappe.io/erpnext/user/manual/en/asset)."
-msgstr "crwdns272867:0https://docs.frappe.io/erpnext/user/manual/en/assetcrwdne272867:0"
+msgid "Something you bought before using ClickNBalance, with what you paid, where it is, and how much has already depreciated."
+msgstr ""
 
 #. Description of a DocType
 #: erpnext/quality_management/doctype/quality_goal/quality_goal.json:5
@@ -62011,13 +61998,13 @@ msgstr "crwdns275627:0crwdne275627:0"
 
 #. Description of the Onboarding Step 'Add a raw material'
 #: erpnext/manufacturing/onboarding_step/create_raw_materials/create_raw_materials.json:5
-msgid "Something you use to make your products, kept in the Raw Material group. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item)."
-msgstr "crwdns272869:0https://docs.frappe.io/erpnext/user/manual/en/itemcrwdne272869:0"
+msgid "Something you use to make your products, kept in the Raw Material group."
+msgstr ""
 
 #. Description of the Onboarding Step 'Set a quality goal'
 #: erpnext/quality_management/onboarding_step/create_quality_goal/create_quality_goal.json:5
-msgid "Something you want to measure and improve, like on-time delivery or returns, reviewed on a schedule you choose. See [Quality Management](https://docs.frappe.io/erpnext/user/manual/en/quality-management)."
-msgstr "crwdns272871:0https://docs.frappe.io/erpnext/user/manual/en/quality-managementcrwdne272871:0"
+msgid "Something you want to measure and improve, like on-time delivery or returns, reviewed on a schedule you choose."
+msgstr ""
 
 #. Description of a DocType
 #: erpnext/assets/doctype/asset/asset.json:7
@@ -63736,13 +63723,13 @@ msgstr "crwdns202315:0crwdne202315:0"
 
 #. Description of the Onboarding Step 'Ship to a customer'
 #: erpnext/stock/onboarding_step/create_delivery_note/create_delivery_note.json:5
-msgid "Stock goes down as the goods leave, and the invoice can be made from the delivery. See [Delivery Note](https://docs.frappe.io/erpnext/user/manual/en/delivery-note)."
-msgstr "crwdns272887:0https://docs.frappe.io/erpnext/user/manual/en/delivery-notecrwdne272887:0"
+msgid "Stock goes down as the goods leave, and the invoice can be made from the delivery."
+msgstr ""
 
 #. Description of the Onboarding Step 'Receive goods from a supplier'
 #: erpnext/stock/onboarding_step/create_purchase_receipt/create_purchase_receipt.json:5
-msgid "Stock goes up in the warehouse you receive into, and the bill can be made from the receipt. See [Purchase Receipt](https://docs.frappe.io/erpnext/user/manual/en/purchase-receipt)."
-msgstr "crwdns272889:0https://docs.frappe.io/erpnext/user/manual/en/purchase-receiptcrwdne272889:0"
+msgid "Stock goes up in the warehouse you receive into, and the bill can be made from the receipt."
+msgstr ""
 
 #: erpnext/stock/doctype/stock_reservation_entry/stock_reservation_entry.py:1339
 #, python-brace-format
@@ -66737,7 +66724,7 @@ msgid "The 3D file could not be loaded."
 msgstr "crwdns291873:0crwdne291873:0"
 
 #: erpnext/public/js/bom_creator/model_loaders.js:98
-msgid "The 3D viewer files are missing. Run yarn install for ERPNext."
+msgid "The 3D viewer files are missing. Run yarn install for ClickNBalance."
 msgstr "crwdns291875:0crwdne291875:0"
 
 #. Description of the 'Routing' (Link) field in DocType 'BOM Creator'
@@ -66965,8 +66952,8 @@ msgstr "crwdns241677:0{0}crwdnd241677:0{1}crwdne241677:0"
 
 #. Description of the Onboarding Step 'Add the bank account you use'
 #: erpnext/accounts/onboarding_step/add_bank_account/add_bank_account.json:5
-msgid "The account your customers pay into and you pay from, linked to its account in your chart of accounts. See [Bank Account](https://docs.frappe.io/erpnext/user/manual/en/bank-account)."
-msgstr "crwdns272903:0https://docs.frappe.io/erpnext/user/manual/en/bank-accountcrwdne272903:0"
+msgid "The account your customers pay into and you pay from, linked to its account in your chart of accounts."
+msgstr ""
 
 #: erpnext/accounts/doctype/cheque_print_template/cheque_print_template.py:264
 #, python-brace-format
@@ -67017,8 +67004,8 @@ msgstr "crwdns266743:0{0}crwdnd266743:0{1}crwdnd266743:0{2}crwdnd266743:0{3}crwd
 
 #. Description of the Onboarding Step 'Enter their bill'
 #: erpnext/buying/onboarding_step/create_purchase_invoice/create_purchase_invoice.json:5
-msgid "The bill your supplier sent, so you know what you owe and when it is due. See [Purchase Invoice](https://docs.frappe.io/erpnext/user/manual/en/purchase-invoice)."
-msgstr "crwdns272905:0https://docs.frappe.io/erpnext/user/manual/en/purchase-invoicecrwdne272905:0"
+msgid "The bill your supplier sent, so you know what you owe and when it is due."
+msgstr ""
 
 #: erpnext/controllers/taxes_and_totals.py:307
 msgid "The cash or non-trade discount cannot be combined with discounts carried from other documents."
@@ -67328,8 +67315,8 @@ msgstr "crwdns137736:0{0}crwdnd137736:0{1}crwdne137736:0"
 
 #. Description of the Onboarding Step 'Add an asset item'
 #: erpnext/assets/onboarding_step/create_asset_item/create_asset_item.json:5
-msgid "The kind of thing you own, marked as a fixed asset. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item)."
-msgstr "crwdns272907:0https://docs.frappe.io/erpnext/user/manual/en/itemcrwdne272907:0"
+msgid "The kind of thing you own, marked as a fixed asset."
+msgstr ""
 
 #: erpnext/accounts/doctype/bank_transaction_rule/bank_transaction_rule.py:129
 msgid "The last account row must not have any debit or credit amounts set."
@@ -67425,8 +67412,8 @@ msgstr "crwdns275713:0crwdne275713:0"
 
 #. Description of the Onboarding Step 'Decide what to check'
 #: erpnext/quality_management/onboarding_step/create_quality_inspection_template/create_quality_inspection_template.json:5
-msgid "The parameters to inspect and what counts as a pass, reused on every inspection. See [Quality Inspection Template](https://docs.frappe.io/erpnext/user/manual/en/quality-inspection-template)."
-msgstr "crwdns272909:0https://docs.frappe.io/erpnext/user/manual/en/quality-inspection-templatecrwdne272909:0"
+msgid "The parameters to inspect and what counts as a pass, reused on every inspection."
+msgstr ""
 
 #: erpnext/accounts/doctype/chart_of_accounts_importer/chart_of_accounts_importer.py:237
 #, python-brace-format
@@ -67543,9 +67530,8 @@ msgstr "crwdns275725:0crwdne275725:0"
 
 #. Description of the Onboarding Step 'Write its bill of materials'
 #: erpnext/manufacturing/onboarding_step/create_bill_of_materials/create_bill_of_materials.json:5
-msgid "The raw materials, and how much of each, that go into one unit of your product. Submit it to use it in production. See [BOM](https://docs.frappe.io/erpnext/user/manual/en/bill-of-materials).\n\n"
-"Sending some of the work to a supplier? See [Subcontracting](https://docs.frappe.io/erpnext/user/manual/en/subcontracting)."
-msgstr "crwdns272911:0https://docs.frappe.io/erpnext/user/manual/en/bill-of-materialscrwdnd272911:0https://docs.frappe.io/erpnext/user/manual/en/subcontractingcrwdne272911:0"
+msgid "The raw materials, and how much of each, that go into one unit of your product. Submit it to use it in production."
+msgstr ""
 
 #: banking/src/pages/BankStatementImporter.tsx:205
 msgid "The reference number of the transaction"
@@ -67683,12 +67669,12 @@ msgstr "crwdns275741:0crwdne275741:0"
 
 #. Description of the Onboarding Step 'Write down how the work is done'
 #: erpnext/quality_management/onboarding_step/create_quality_procedure/create_quality_procedure.json:5
-msgid "The steps your team follows, so it is done the same way every time. See [Quality Management](https://docs.frappe.io/erpnext/user/manual/en/quality-management)."
-msgstr "crwdns272925:0https://docs.frappe.io/erpnext/user/manual/en/quality-managementcrwdne272925:0"
+msgid "The steps your team follows, so it is done the same way every time."
+msgstr ""
 
 #: erpnext/stock/stock_ledger.py:1276
 #, python-brace-format
-msgid "The stock for the item {0} in the {1} warehouse was negative on the {2}. You should create a positive entry {3} before the date {4} and time {5} to post the correct valuation rate. For more details, please read the <a href='https://docs.erpnext.com/docs/user/manual/en/stock-adjustment-cogs-with-negative-stock'>documentation</a>."
+msgid "The stock for the item {0} in the {1} warehouse was negative on the {2}. You should create a positive entry {3} before the date {4} and time {5} to post the correct valuation rate."
 msgstr "crwdns205951:0{0}crwdnd205951:0{1}crwdnd205951:0{2}crwdnd205951:0{3}crwdnd205951:0{4}crwdnd205951:0{5}crwdne205951:0"
 
 #: erpnext/stock/doctype/stock_reconciliation/stock_reconciliation.py:981
@@ -67749,8 +67735,8 @@ msgstr "crwdns275749:0crwdne275749:0"
 
 #. Description of the Onboarding Step 'Review your taxes'
 #: erpnext/accounts/onboarding_step/review_taxes/review_taxes.json:5
-msgid "The taxes that fill in on every invoice. We added your country's where we had them; check the rates match what you charge. Purchase taxes live in [Purchase Taxes and Charges Template](/desk/purchase-taxes-and-charges-template). See [Setting Up Taxes](https://docs.frappe.io/erpnext/user/manual/en/setting-up-taxes)."
-msgstr "crwdns272927:0/desk/purchase-taxes-and-charges-templatecrwdnd272927:0https://docs.frappe.io/erpnext/user/manual/en/setting-up-taxescrwdne272927:0"
+msgid "The taxes that fill in on every invoice. We added your country's where we had them; check the rates match what you charge. Purchase taxes live in [Purchase Taxes and Charges Template](/desk/purchase-taxes-and-charges-template)."
+msgstr ""
 
 #: erpnext/stock/doctype/material_request/material_request.py:500
 #, python-brace-format
@@ -67945,7 +67931,7 @@ msgid "There are no transactions in the system for the selected bank account and
 msgstr "crwdns201543:0crwdne201543:0"
 
 #: erpnext/stock/doctype/item/item.js:1663
-msgid "There are two options to maintain valuation of stock. FIFO (first in - first out) and Moving Average. To understand this topic in detail please visit <a href='https://docs.frappe.io/erpnext/user/manual/en/calculation-of-valuation-rate-in-fifo-and-moving-average' target='_blank'>Item Valuation, FIFO and Moving Average.</a>"
+msgid "There are two options to maintain valuation of stock. FIFO (first in - first out) and Moving Average."
 msgstr "crwdns164294:0crwdne164294:0"
 
 #: banking/src/components/features/BankReconciliation/MatchAndReconcile.tsx:982
@@ -68115,7 +68101,7 @@ msgid "This action will stop future billing. Are you sure you want to cancel thi
 msgstr "crwdns87270:0crwdne87270:0"
 
 #: erpnext/accounts/doctype/bank_account/bank_account.js:35
-msgid "This action will unlink this account from any external service integrating ERPNext with your bank accounts. It cannot be undone. Are you certain ?"
+msgid "This action will unlink this account from any external service integrating ClickNBalance with your bank accounts. It cannot be undone. Are you certain ?"
 msgstr "crwdns87272:0crwdne87272:0"
 
 #. Description of the 'Allow Sales Order creation for expired Quotation'
@@ -69204,7 +69190,7 @@ msgstr "crwdns112646:0crwdne112646:0"
 msgid "Too many columns. Export the report and print it using a spreadsheet application."
 msgstr "crwdns112064:0crwdne112064:0"
 
-#. Label of a chart in the ERPNext Settings Workspace
+#. Label of a chart in the ClickNBalance Settings Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:6
 msgid "Top Customers"
 msgstr "crwdns266759:0crwdne266759:0"
@@ -70097,7 +70083,7 @@ msgstr "crwdns157232:0crwdne157232:0"
 msgid "Total Views"
 msgstr "crwdns88132:0crwdne88132:0"
 
-#. Label of a number card in the ERPNext Settings Workspace
+#. Label of a number card in the ClickNBalance Settings Workspace
 #. Label of a number card in the Stock Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:35
 #: erpnext/stock/workspace/stock/stock.json:789
@@ -72262,7 +72248,7 @@ msgid "User has not applied rule on the invoice {0}"
 msgstr "crwdns88868:0{0}crwdne88868:0"
 
 #: erpnext/crm/frappe_crm_api.py:208
-msgid "User not allowed to synchronize data from Frappe CRM on ERPNext. Contact System Manager of ERPNext."
+msgid "User not allowed to synchronize data from Frappe CRM on ClickNBalance. Contact your System Manager."
 msgstr "crwdns205991:0crwdne205991:0"
 
 #: erpnext/setup/doctype/employee/employee.py:361
@@ -73409,7 +73395,7 @@ msgid "Vouchers"
 msgstr "crwdns138238:0crwdne138238:0"
 
 #: erpnext/patches/v15_0/remove_exotel_integration.py:33
-msgid "WARNING: Exotel app has been separated from ERPNext, please install the app to continue using Exotel integration."
+msgid "WARNING: Exotel app has been separated from ClickNBalance, please install the app to continue using Exotel integration."
 msgstr "crwdns89270:0crwdne89270:0"
 
 #. Label of the wip_composite_asset (Link) field in DocType 'Purchase Invoice
@@ -73931,8 +73917,8 @@ msgstr "crwdns272983:0crwdne272983:0"
 
 #. Description of the Onboarding Step 'Review your warehouses'
 #: erpnext/stock/onboarding_step/setup_warehouse/setup_warehouse.json:5
-msgid "We created a few to start with. Rename them, or add the places you actually keep stock. See [Warehouse](https://docs.frappe.io/erpnext/user/manual/en/warehouse)."
-msgstr "crwdns272985:0https://docs.frappe.io/erpnext/user/manual/en/warehousecrwdne272985:0"
+msgid "We created a few to start with. Rename them, or add the places you actually keep stock."
+msgstr ""
 
 #: erpnext/templates/emails/appointment_confirmed.html:3
 msgid "We look forward to meeting you"
@@ -73940,8 +73926,8 @@ msgstr "crwdns241723:0crwdne241723:0"
 
 #. Description of the Onboarding Step 'Review your chart of accounts'
 #: erpnext/accounts/onboarding_step/chart_of_accounts/chart_of_accounts.json:5
-msgid "We set up a standard chart of accounts for your country. See how your accounts are grouped, and rename or add any to match how you report. See [Chart of Accounts](https://docs.frappe.io/erpnext/user/manual/en/chart-of-accounts)."
-msgstr "crwdns272987:0https://docs.frappe.io/erpnext/user/manual/en/chart-of-accountscrwdne272987:0"
+msgid "We set up a standard chart of accounts for your country. See how your accounts are grouped, and rename or add any to match how you report."
+msgstr ""
 
 #: banking/src/pages/BankStatementImporter.tsx:169
 msgid "We support uploading CSV, XLSX, XLS and PDF files. Please make sure the file contains the correct columns."
@@ -74118,8 +74104,8 @@ msgstr "crwdns275815:0crwdne275815:0"
 
 #. Description of the Onboarding Step 'Add a product you make'
 #: erpnext/manufacturing/onboarding_step/create_finished_goods/create_finished_goods.json:5
-msgid "What comes out at the end of production, kept in the Products group. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item)."
-msgstr "crwdns272991:0https://docs.frappe.io/erpnext/user/manual/en/itemcrwdne272991:0"
+msgid "What comes out at the end of production, kept in the Products group."
+msgstr ""
 
 #: erpnext/templates/pages/help.html:12
 msgid "What do you need help with?"
@@ -74242,8 +74228,8 @@ msgstr "crwdns288713:0crwdne288713:0"
 
 #. Description of the Onboarding Step 'Log a problem'
 #: erpnext/quality_management/onboarding_step/create_non_conformance/create_non_conformance.json:5
-msgid "When something falls short of the procedure, note what happened, the cause, and what you will do about it. See [Non Conformance](https://docs.frappe.io/erpnext/user/manual/en/non-conformance)."
-msgstr "crwdns273001:0https://docs.frappe.io/erpnext/user/manual/en/non-conformancecrwdne273001:0"
+msgid "When something falls short of the procedure, note what happened, the cause, and what you will do about it."
+msgstr ""
 
 #: erpnext/projects/doctype/project/project.js:825
 msgid "When spending goes over"
@@ -74261,8 +74247,8 @@ msgstr "crwdns271723:0crwdne271723:0"
 
 #. Description of the Onboarding Step 'Get paid'
 #: erpnext/selling/onboarding_step/create_payment_entry/create_payment_entry.json:5
-msgid "When your customer pays, record it here. It is matched against their invoice, so you can see what is still owed. See [Payment Entry](https://docs.frappe.io/erpnext/user/manual/en/payment-entry)."
-msgstr "crwdns273003:0https://docs.frappe.io/erpnext/user/manual/en/payment-entrycrwdne273003:0"
+msgid "When your customer pays, record it here. It is matched against their invoice, so you can see what is still owed."
+msgstr ""
 
 #. Description of a DocType
 #: erpnext/accounts/doctype/cheque_print_template/cheque_print_template.json:6
@@ -74305,19 +74291,14 @@ msgstr "crwdns207149:0crwdne207149:0"
 
 #. Description of the Onboarding Step 'Break it into tasks'
 #: erpnext/projects/onboarding_step/create_tasks/create_tasks.json:5
-msgid "Who does what, by when. Tasks roll up into the project's progress. See [Task](https://docs.frappe.io/erpnext/user/manual/en/task)."
-msgstr "crwdns273005:0https://docs.frappe.io/erpnext/user/manual/en/taskcrwdne273005:0"
+msgid "Who does what, by when. Tasks roll up into the project's progress."
+msgstr ""
 
 #. Description of a report in the Onboarding Step 'Follow up on unpaid
 #. invoices'
 #: erpnext/selling/onboarding_step/view_accounts_receivable/view_accounts_receivable.json:17
 msgid "Who owes you, how much, and for how long."
 msgstr "crwdns273007:0crwdne273007:0"
-
-#. Description of the Onboarding Step 'Follow up on unpaid invoices'
-#: erpnext/selling/onboarding_step/view_accounts_receivable/view_accounts_receivable.json:5
-msgid "Who owes you, how much, and for how long. See [Accounts Receivable](https://docs.frappe.io/erpnext/user/manual/en/accounts-receivable)."
-msgstr "crwdns273009:0https://docs.frappe.io/erpnext/user/manual/en/accounts-receivablecrwdne273009:0"
 
 #. Description of the Onboarding Step 'Check what you owe'
 #: erpnext/buying/onboarding_step/view_accounts_payable/view_accounts_payable.json:5
@@ -75481,7 +75462,7 @@ msgid "Zip File"
 msgstr "crwdns138392:0crwdne138392:0"
 
 #: erpnext/stock/reorder_item.py:388
-msgid "[Important] [ERPNext] Auto Reorder Errors"
+msgid "[Important] [ClickNBalance] Auto Reorder Errors"
 msgstr "crwdns90044:0crwdne90044:0"
 
 #: erpnext/accounts/doctype/financial_report_template/financial_report_validation.py:483

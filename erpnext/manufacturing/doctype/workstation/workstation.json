@@ -7,7 +7,6 @@
  "description": "A machine or place where operations are done.",
  "doctype": "DocType",
  "document_type": "Setup",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/workstation",
  "engine": "InnoDB",
  "field_order": [
   "details_tab",
@@ -219,7 +218,7 @@
  "idx": 1,
  "image_field": "on_status_image",
  "links": [],
- "modified": "2026-11-27 10:20:31.208254",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Manufacturing",
  "name": "Workstation",

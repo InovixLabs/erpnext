@@ -5,7 +5,6 @@
  "description": "A record of maintenance done on an asset.",
  "doctype": "DocType",
  "document_type": "Document",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/asset-maintenance-log",
  "editable_grid": 1,
  "engine": "InnoDB",
  "field_order": [
@@ -183,7 +182,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2024-09-24 15:12:37.497853",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Assets",
  "name": "Asset Maintenance Log",

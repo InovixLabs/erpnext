@@ -4,7 +4,6 @@
  "default_view": "List",
  "description": "Undo a payment's match against invoices.",
  "doctype": "DocType",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/unreconciliation",
  "editable_grid": 1,
  "engine": "InnoDB",
  "field_order": [
@@ -59,7 +58,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2024-10-10 12:03:50.022444",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Accounts",
  "name": "Unreconcile Payment",

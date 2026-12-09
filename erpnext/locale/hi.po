@@ -816,8 +816,8 @@ msgstr "<div id=\\\"item-prices-container\\\"></div>"
 
 #. Content of the 'uom_help_html' (HTML) field in DocType 'Item'
 #: erpnext/stock/doctype/item/item.json:1085
-msgid "<div style=\"margin-bottom:10px; color: var(--gray-500) !important;\">Define alternate units for this item. Eg: 1 Box = 12 Nos, set conversion factor as 12. (Will also apply for variants) <a href=\"https://docs.frappe.io/erpnext/uom\" target=\"_blank\">Learn more &#8594;</a></div>"
-msgstr "<div style=\"margin-bottom:10px; color: var(--gray-500) !important;\">इस आइटम के लिए वैकल्पिक इकाइयाँ परिभाषित करें। उदा: 1 बॉक्स = 12 नग, रूपांतरण कारक 12 सेट करें। (वेरिएंट पर भी लागू होगा) <a href=\"https://docs.frappe.io/erpnext/uom\" target=\"_blank\">और जानें &#8594;</a></div>"
+msgid "<div style=\"margin-bottom:10px; color: var(--gray-500) !important;\">Define alternate units for this item. Eg: 1 Box = 12 Nos, set conversion factor as 12. (Will also apply for variants)</div>"
+msgstr "<div style=\"margin-bottom:10px; color: var(--gray-500) !important;\">इस आइटम के लिए वैकल्पिक इकाइयाँ परिभाषित करें। उदा: 1 बॉक्स = 12 नग, रूपांतरण कारक 12 सेट करें। (वेरिएंट पर भी लागू होगा)</div>"
 
 #. Content of the 'settings' (HTML) field in DocType 'Cheque Print Template'
 #: erpnext/accounts/doctype/cheque_print_template/cheque_print_template.json:56
@@ -1141,8 +1141,8 @@ msgstr "पैकिंग स्लिप केवल मसौदा स्�
 
 #: erpnext/accounts/services/gl_validator.py:127
 #, python-brace-format
-msgid "A Period Closing Voucher is already submitted and an Opening Entry can no longer be created. {0} to learn more."
-msgstr "एक अवधि समापन वाउचर पहले से जमा किया जा चुका है और अब प्रारंभिक प्रविष्टि नहीं बनाई जा सकती। अधिक जानने के लिए {0}।"
+msgid "A Period Closing Voucher is already submitted and an Opening Entry can no longer be created."
+msgstr "एक अवधि समापन वाउचर पहले से जमा किया जा चुका है और अब प्रारंभिक प्रविष्टि नहीं बनाई जा सकती।"
 
 #: erpnext/accounts/doctype/process_period_closing_voucher/process_period_closing_voucher.py:51
 #, python-brace-format
@@ -1205,13 +1205,13 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Add a supplier'
 #: erpnext/buying/onboarding_step/create_supplier/create_supplier.json:5
-msgid "A business or person you buy from. See [Supplier](https://docs.frappe.io/erpnext/user/manual/en/supplier)."
-msgstr "वह व्यवसाय या व्यक्ति जिससे आप खरीदते हैं। देखें [आपूर्तिकर्ता](https://docs.frappe.io/erpnext/user/manual/en/supplier)।"
+msgid "A business or person you buy from."
+msgstr "वह व्यवसाय या व्यक्ति जिससे आप खरीदते हैं।"
 
 #. Description of the Onboarding Step 'Add a customer'
 #: erpnext/selling/onboarding_step/create_customer/create_customer.json:5
-msgid "A business or person you sell to. See [Customer](https://docs.frappe.io/erpnext/user/manual/en/customer)."
-msgstr "वह व्यवसाय या व्यक्ति जिसे आप बेचते हैं। देखें [ग्राहक](https://docs.frappe.io/erpnext/user/manual/en/customer)।"
+msgid "A business or person you sell to."
+msgstr "वह व्यवसाय या व्यक्ति जिसे आप बेचते हैं।"
 
 #: erpnext/public/js/sales_order_proforma.js:312
 msgid "A cancelled Proforma Invoice cannot be emailed."
@@ -1557,8 +1557,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Add an item you sell'
 #: erpnext/selling/onboarding_step/create_selling_item/create_selling_item.json:5
-msgid "A product or a service you sell. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item)."
-msgstr "एक उत्पाद या सेवा जो आप बेचते हैं। देखें [आइटम](https://docs.frappe.io/erpnext/user/manual/en/item)।"
+msgid "A product or a service you sell."
+msgstr "एक उत्पाद या सेवा जो आप बेचते हैं।"
 
 #. Description of a DocType
 #: erpnext/stock/doctype/item/item.json:7
@@ -3187,7 +3187,7 @@ msgstr "की गई कार्रवाइयाँ"
 msgid "Activate Serial / Batch No for Item"
 msgstr "आइटम के लिए सीरियल / बैच नंबर सक्रिय करें"
 
-#. Label of a number card in the ERPNext Settings Workspace
+#. Label of a number card in the ClickNBalance Settings Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:27
 msgid "Active Customers"
 msgstr "सक्रिय ग्राहक"
@@ -3201,7 +3201,7 @@ msgstr "सक्रिय लीड"
 msgid "Active Status"
 msgstr "सक्रिय स्थिति"
 
-#. Label of a number card in the ERPNext Settings Workspace
+#. Label of a number card in the ClickNBalance Settings Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:31
 msgid "Active Suppliers"
 msgstr "सक्रिय आपूर्तिकर्ता"
@@ -6413,13 +6413,13 @@ msgstr "निम्नलिखित में से कोई एक फ़�
 
 #. Description of the Onboarding Step 'Start a project'
 #: erpnext/projects/onboarding_step/create_project/create_project.json:5
-msgid "Anything with a start and an end: a client job, an installation, an internal initiative. See [Project](https://docs.frappe.io/erpnext/user/manual/en/project)."
-msgstr "ऐसी कोई भी चीज़ जिसकी शुरुआत और अंत हो: ग्राहक कार्य, इंस्टॉलेशन, या आंतरिक पहल। देखें [परियोजना](https://docs.frappe.io/erpnext/user/manual/en/project)।"
+msgid "Anything with a start and an end: a client job, an installation, an internal initiative."
+msgstr "ऐसी कोई भी चीज़ जिसकी शुरुआत और अंत हो: ग्राहक कार्य, इंस्टॉलेशन, या आंतरिक पहल।"
 
 #. Description of the Onboarding Step 'Add an item you stock'
 #: erpnext/stock/onboarding_step/create_item/create_item.json:5
-msgid "Anything you keep on shelves and count. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item)."
-msgstr "ऐसी कोई भी चीज़ जिसे आप शेल्फ़ पर रखते और गिनते हैं। देखें [आइटम](https://docs.frappe.io/erpnext/user/manual/en/item)।"
+msgid "Anything you keep on shelves and count."
+msgstr "ऐसी कोई भी चीज़ जिसे आप शेल्फ़ पर रखते और गिनते हैं।"
 
 #: erpnext/setup/setup_wizard/data/industry_type.txt:6
 msgid "Apparel & Accessories"
@@ -7714,8 +7714,8 @@ msgstr "{item_code} के लिए संपत्तियाँ {assets_link
 
 #. Description of the Onboarding Step 'Know what you own and owe'
 #: erpnext/accounts/onboarding_step/view_balance_sheet/view_balance_sheet.json:5
-msgid "Assets, liabilities and equity on any date, straight from your ledger. See [Balance Sheet](https://docs.frappe.io/erpnext/user/manual/en/balance-sheet)."
-msgstr "किसी भी तारीख पर संपत्ति, देनदारियाँ और इक्विटी, सीधे आपकी लेजर से। देखें [तुलन पत्र](https://docs.frappe.io/erpnext/user/manual/en/balance-sheet)."
+msgid "Assets, liabilities and equity on any date, straight from your ledger."
+msgstr "किसी भी तारीख पर संपत्ति, देनदारियाँ और इक्विटी, सीधे आपकी लेजर से।"
 
 #. Description of a report in the Onboarding Step 'Know what you own and owe'
 #: erpnext/accounts/onboarding_step/view_balance_sheet/view_balance_sheet.json:18
@@ -10096,8 +10096,8 @@ msgstr "सामग्री का बिल"
 
 #. Description of the Onboarding Step 'Send your first invoice'
 #: erpnext/selling/onboarding_step/create_sales_invoice/create_sales_invoice.json:5
-msgid "Bill your customer for the item. Submit it, then use **Print** to see it on paper or send it as a PDF. See [Sales Invoice](https://docs.frappe.io/erpnext/user/manual/en/sales-invoice)."
-msgstr "आइटम के लिए अपने ग्राहक को बिल बनाएँ। इसे जमा करें, फिर कागज़ पर देखने या PDF के रूप में भेजने के लिए **प्रिंट** का उपयोग करें। देखें [बिक्री चालान](https://docs.frappe.io/erpnext/user/manual/en/sales-invoice)।"
+msgid "Bill your customer for the item. Submit it, then use **Print** to see it on paper or send it as a PDF."
+msgstr "आइटम के लिए अपने ग्राहक को बिल बनाएँ। इसे जमा करें, फिर कागज़ पर देखने या PDF के रूप में भेजने के लिए **प्रिंट** का उपयोग करें।"
 
 #: erpnext/public/js/project_overview.js:302
 msgid "Billable time not invoiced"
@@ -11189,8 +11189,8 @@ msgid "By Workstation"
 msgstr "कार्य केंद्र के अनुसार"
 
 #: erpnext/buying/doctype/buying_settings/buying_settings.js:62
-msgid "By default, the Supplier Name is set as per the Supplier Name entered. If you want Suppliers to be named by a <a href='https://docs.erpnext.com/docs/user/manual/en/setting-up/settings/naming-series' target='_blank'>Naming Series</a> choose the 'Naming Series' option."
-msgstr "डिफ़ॉल्ट रूप से, आपूर्तिकर्ता का नाम दर्ज किए गए आपूर्तिकर्ता नाम के अनुसार सेट होता है। यदि आप चाहते हैं कि आपूर्तिकर्ताओं का नामकरण <a href='https://docs.erpnext.com/docs/user/manual/en/setting-up/settings/naming-series' target='_blank'>नामकरण श्रृंखला</a> द्वारा हो, तो 'नामकरण श्रृंखला' विकल्प चुनें।"
+msgid "By default, the Supplier Name is set as per the Supplier Name entered. If you want Suppliers to be named by a Naming Series choose the 'Naming Series' option."
+msgstr "डिफ़ॉल्ट रूप से, आपूर्तिकर्ता का नाम दर्ज किए गए आपूर्तिकर्ता नाम के अनुसार सेट होता है। यदि आप चाहते हैं कि आपूर्तिकर्ताओं का नामकरण नामकरण श्रृंखला द्वारा हो, तो 'नामकरण श्रृंखला' विकल्प चुनें।"
 
 #: islands/src/project_costing/components/CostBreakdown.vue:20
 #: islands/src/project_costing/components/CostTrend.vue:22
@@ -14527,8 +14527,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Review how a goal is going'
 #: erpnext/quality_management/onboarding_step/create_quality_review/create_quality_review.json:5
-msgid "Compare the results against the goal, and decide what to change. See [Quality Management](https://docs.frappe.io/erpnext/user/manual/en/quality-management)."
-msgstr "परिणामों की लक्ष्य से तुलना करें, और तय करें कि क्या बदलना है। देखें [गुणवत्ता प्रबंधन](https://docs.frappe.io/erpnext/user/manual/en/quality-management)।"
+msgid "Compare the results against the goal, and decide what to change."
+msgstr "परिणामों की लक्ष्य से तुलना करें, और तय करें कि क्या बदलना है।"
 
 #: erpnext/manufacturing/doctype/bom_creator/bom_creator.js:100
 msgid "Compare with Previous Revision"
@@ -14787,8 +14787,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Set up an asset category'
 #: erpnext/assets/onboarding_step/create_asset_category/create_asset_category.json:5
-msgid "Computers, vehicles, furniture: how each kind depreciates, and which accounts it posts to. See [Asset Category](https://docs.frappe.io/erpnext/user/manual/en/asset-category)."
-msgstr "कंप्यूटर, वाहन, फ़र्नीचर: प्रत्येक प्रकार का मूल्यह्रास कैसे होता है और वे किन खातों में दर्ज होते हैं। देखें [परिसंपत्ति श्रेणी](https://docs.frappe.io/erpnext/user/manual/en/asset-category)।"
+msgid "Computers, vehicles, furniture: how each kind depreciates, and which accounts it posts to."
+msgstr "कंप्यूटर, वाहन, फ़र्नीचर: प्रत्येक प्रकार का मूल्यह्रास कैसे होता है और वे किन खातों में दर्ज होते हैं।"
 
 #. Label of the condition (Code) field in DocType 'Inventory Dimension'
 #: erpnext/stock/doctype/inventory_dimension/inventory_dimension.json:89
@@ -14866,8 +14866,8 @@ msgstr "पोस्टिंग तिथि रीसेट करने स�
 
 #. Description of the Onboarding Step 'Confirm a sales order'
 #: erpnext/selling/onboarding_step/create_sales_order/create_sales_order.json:5
-msgid "Confirm what the customer ordered and when it is due. Deliver and invoice from the order itself. See [Sales Order](https://docs.frappe.io/erpnext/user/manual/en/sales-order)."
-msgstr "पुष्टि करें कि ग्राहक ने क्या ऑर्डर किया है और उसकी देय तिथि कब है। ऑर्डर से ही डिलीवरी और चालान बनाएं। [बिक्री आदेश](https://docs.frappe.io/erpnext/user/manual/en/sales-order) देखें।"
+msgid "Confirm what the customer ordered and when it is due. Deliver and invoice from the order itself."
+msgstr "पुष्टि करें कि ग्राहक ने क्या ऑर्डर किया है और उसकी देय तिथि कब है। ऑर्डर से ही डिलीवरी और चालान बनाएं।"
 
 #. Label of the final_confirmation_date (Date) field in DocType 'Employee'
 #: erpnext/setup/doctype/employee/employee.json:326
@@ -18777,8 +18777,8 @@ msgstr "देनदार"
 
 #. Description of the Onboarding Step 'Plan a work order'
 #: erpnext/manufacturing/onboarding_step/create_work_order/create_work_order.json:5
-msgid "Decide how many to make. The raw materials you need are worked out from the BOM. See [Work Order](https://docs.frappe.io/erpnext/user/manual/en/work-order)."
-msgstr "तय करें कि कितने बनाने हैं। आवश्यक कच्चा माल BOM से निकाला जाता है। देखें [कार्य आदेश](https://docs.frappe.io/erpnext/user/manual/en/work-order)।"
+msgid "Decide how many to make. The raw materials you need are worked out from the BOM."
+msgstr "तय करें कि कितने बनाने हैं। आवश्यक कच्चा माल BOM से निकाला जाता है।"
 
 #. Title of an Onboarding Step
 #: erpnext/quality_management/onboarding_step/create_quality_inspection_template/create_quality_inspection_template.json:19
@@ -20260,8 +20260,8 @@ msgstr "रिवर्सल के माध्यम से हटाया �
 
 #. Description of the Onboarding Step 'Check its depreciation'
 #: erpnext/assets/onboarding_step/view_asset_depreciation/view_asset_depreciation.json:5
-msgid "Depreciation is posted on schedule, asset by asset, without a journal entry from you. See [Depreciation](https://docs.frappe.io/erpnext/user/manual/en/asset-depreciation)."
-msgstr "मूल्यह्रास अनुसूची के अनुसार, संपत्ति-दर-संपत्ति, आपकी ओर से जर्नल प्रविष्टि के बिना दर्ज किया जाता है। [मूल्यह्रास](https://docs.frappe.io/erpnext/user/manual/en/asset-depreciation) देखें।"
+msgid "Depreciation is posted on schedule, asset by asset, without a journal entry from you."
+msgstr "मूल्यह्रास अनुसूची के अनुसार, संपत्ति-दर-संपत्ति, आपकी ओर से जर्नल प्रविष्टि के बिना दर्ज किया जाता है।"
 
 #. Label of the description_rules (Table) field in DocType 'Bank Transaction
 #. Rule'
@@ -21923,7 +21923,7 @@ msgstr "धारा का EMU"
 #. Label of a Desktop Icon
 #: erpnext/desktop_icon/erpnext.json:9
 #: erpnext/public/js/shop_floor/shop_floor.js:105
-msgid "ERPNext"
+msgid "ClickNBalance"
 msgstr ""
 
 #. Label of a Desktop Icon
@@ -21932,18 +21932,18 @@ msgstr ""
 #: erpnext/desktop_icon/erpnext_settings.json:10
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:19
 #: erpnext/workspace_sidebar/erpnext_settings.json:243
-msgid "ERPNext Settings"
-msgstr "ERPNext सेटिंग्स"
+msgid "ClickNBalance Settings"
+msgstr "ClickNBalance सेटिंग्स"
 
 #. Label of the user_id (Data) field in DocType 'Employee Group Table'
 #: erpnext/setup/doctype/employee_group_table/employee_group_table.json:32
-msgid "ERPNext User ID"
-msgstr "ERPNext उपयोगकर्ता आईडी"
+msgid "User ID"
+msgstr "उपयोगकर्ता आईडी"
 
 #. Description of the 'Maintain Stock' (Check) field in DocType 'Item'
 #: erpnext/stock/doctype/item/item.json:244
-msgid "ERPNext will make a stock ledger entry for each transaction of this item. Keep unchecked for non-stock or service items."
-msgstr "ERPNext इस आइटम के प्रत्येक लेन-देन के लिए एक स्टॉक लेजर प्रविष्टि बनाएगा। गैर-स्टॉक या सेवा आइटम के लिए इसे अनचेक रखें।"
+msgid "ClickNBalance will make a stock ledger entry for each transaction of this item. Keep unchecked for non-stock or service items."
+msgstr "ClickNBalance इस आइटम के प्रत्येक लेन-देन के लिए एक स्टॉक लेजर प्रविष्टि बनाएगा। गैर-स्टॉक या सेवा आइटम के लिए इसे अनचेक रखें।"
 
 #. Option for the 'How often should project be updated of Total Purchase Cost
 #. ?' (Select) field in DocType 'Buying Settings'
@@ -23285,8 +23285,8 @@ msgstr "पोस्ट किया गया हर मूल्यह्र�
 
 #. Description of the Onboarding Step 'Follow every movement'
 #: erpnext/stock/onboarding_step/view_stock_ledger/view_stock_ledger.json:5
-msgid "Every movement of every item, in and out, with the balance after each. See [Stock Ledger](https://docs.frappe.io/erpnext/user/manual/en/stock-ledger)."
-msgstr "प्रत्येक आइटम की हर संचलन, आवक और जावक, हर एक के बाद शेष के साथ। देखें [स्टॉक खाता बही](https://docs.frappe.io/erpnext/user/manual/en/stock-ledger)."
+msgid "Every movement of every item, in and out, with the balance after each."
+msgstr "प्रत्येक आइटम की हर संचलन, आवक और जावक, हर एक के बाद शेष के साथ।"
 
 #. Description of a report in the Onboarding Step 'Follow every movement'
 #: erpnext/stock/onboarding_step/view_stock_ledger/view_stock_ledger.json:17
@@ -23295,8 +23295,8 @@ msgstr "प्रत्येक आइटम की हर संचलन, आ
 
 #. Description of the Onboarding Step 'Trace every posting'
 #: erpnext/accounts/onboarding_step/view_general_ledger/view_general_ledger.json:5
-msgid "Every posting from your invoices and payments, with its debit and credit. See [General Ledger](https://docs.frappe.io/erpnext/user/manual/en/general-ledger)."
-msgstr "आपके चालान और भुगतानों से हर पोस्टिंग, उसके डेबिट और क्रेडिट के साथ। देखें [सामान्य खाता बही](https://docs.frappe.io/erpnext/user/manual/en/general-ledger)."
+msgid "Every posting from your invoices and payments, with its debit and credit."
+msgstr "आपके चालान और भुगतानों से हर पोस्टिंग, उसके डेबिट और क्रेडिट के साथ।"
 
 #. Description of a report in the Onboarding Step 'Trace every posting'
 #: erpnext/accounts/onboarding_step/view_general_ledger/view_general_ledger.json:18
@@ -23328,8 +23328,8 @@ msgstr "हर कार्य आदेश, उसकी प्रगति, �
 
 #. Description of the Onboarding Step 'See how production is going'
 #: erpnext/manufacturing/onboarding_step/view_work_order_summary_report/view_work_order_summary_report.json:5
-msgid "Every work order, how far along it is, and what is running late. See [Work Order Summary](https://docs.frappe.io/erpnext/user/manual/en/work-order-summary)."
-msgstr "हर कार्य आदेश, उसकी प्रगति, और कौन-सा देर से चल रहा है। देखें [कार्य आदेश सारांश](https://docs.frappe.io/erpnext/user/manual/en/work-order-summary)।"
+msgid "Every work order, how far along it is, and what is running late."
+msgstr "हर कार्य आदेश, उसकी प्रगति, और कौन-सा देर से चल रहा है।"
 
 #: erpnext/manufacturing/page/production_plan_visualizer/production_plan_visualizer.js:331
 msgid "Everything requested or in stock"
@@ -25379,8 +25379,8 @@ msgstr "आइटम {0} के लिए, मात्रा एक धना�
 
 #. Description of the Onboarding Step 'Post a journal entry'
 #: erpnext/accounts/onboarding_step/create_journal_entry/create_journal_entry.json:5
-msgid "For anything that isn't an invoice or a payment: accruals, depreciation, or fixing a mistake. See [Journal Entry](https://docs.frappe.io/erpnext/user/manual/en/journal-entry)."
-msgstr "उन सभी चीज़ों के लिए जो चालान या भुगतान नहीं हैं: उपचय, मूल्यह्रास, या किसी गलती को सुधारना। देखें [जर्नल प्रविष्टि](https://docs.frappe.io/erpnext/user/manual/en/journal-entry)।"
+msgid "For anything that isn't an invoice or a payment: accruals, depreciation, or fixing a mistake."
+msgstr "उन सभी चीज़ों के लिए जो चालान या भुगतान नहीं हैं: उपचय, मूल्यह्रास, या किसी गलती को सुधारना।"
 
 #. Description of the 'Income Account' (Link) field in DocType 'Dunning'
 #: erpnext/accounts/doctype/dunning/dunning.json:257
@@ -25639,8 +25639,8 @@ msgid "Frappe CRM Allowed User"
 msgstr "Frappe CRM अनुमत उपयोगकर्ता"
 
 #: erpnext/crm/frappe_crm_api.py:196
-msgid "Frappe CRM data synchronization is not enabled on ERPNext. Contact System Manager of ERPNext."
-msgstr "ERPNext पर Frappe CRM डेटा सिंक्रनाइज़ेशन सक्षम नहीं है। ERPNext के सिस्टम प्रबंधक से संपर्क करें।"
+msgid "Frappe CRM data synchronization is not enabled on ClickNBalance. Contact your System Manager."
+msgstr "ClickNBalance पर Frappe CRM डेटा सिंक्रनाइज़ेशन सक्षम नहीं है। ClickNBalance के सिस्टम प्रबंधक से संपर्क करें।"
 
 #: erpnext/setup/install.py:317
 msgid "Frappe School"
@@ -26030,8 +26030,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Move stock between warehouses'
 #: erpnext/stock/onboarding_step/move_stock/move_stock.json:5
-msgid "From the store to the shop floor, or between branches. See [Stock Entry](https://docs.frappe.io/erpnext/user/manual/en/stock-entry)."
-msgstr "स्टोर से शॉप फ्लोर तक, या शाखाओं के बीच। देखें [स्टॉक प्रविष्टि](https://docs.frappe.io/erpnext/user/manual/en/stock-entry)।"
+msgid "From the store to the shop floor, or between branches."
+msgstr "स्टोर से शॉप फ्लोर तक, या शाखाओं के बीच।"
 
 #. Label of the from_time (Time) field in DocType 'Project'
 #: erpnext/projects/doctype/project/project.json:428
@@ -26732,8 +26732,8 @@ msgstr "यहां से स्टॉप प्राप्त करें"
 
 #. Title of the Module Onboarding 'Organization Onboarding'
 #: erpnext/setup/module_onboarding/organization_onboarding/organization_onboarding.json:55
-msgid "Get to know ERPNext"
-msgstr "ERPNext से परिचित हों"
+msgid "Get to know ClickNBalance"
+msgstr "ClickNBalance से परिचित हों"
 
 #. Title of the Module Onboarding 'Accounting Onboarding'
 #. Title of an Onboarding Step
@@ -26811,8 +26811,8 @@ msgstr "माल पहले से ही जावक प्रविष्�
 
 #. Description of the Onboarding Step 'Add an item you buy'
 #: erpnext/buying/onboarding_step/create_buying_item/create_buying_item.json:5
-msgid "Goods or services you buy from suppliers. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item)."
-msgstr "वे माल या सेवाएं जो आप आपूर्तिकर्ताओं से खरीदते हैं। देखें [आइटम](https://docs.frappe.io/erpnext/user/manual/en/item)।"
+msgid "Goods or services you buy from suppliers."
+msgstr "वे माल या सेवाएं जो आप आपूर्तिकर्ताओं से खरीदते हैं।"
 
 #: erpnext/setup/setup_wizard/operations/install_fixtures.py:199
 msgid "Government"
@@ -27806,8 +27806,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Enter the stock you have today'
 #: erpnext/stock/onboarding_step/create_opening_stock/create_opening_stock.json:5
-msgid "How much of each item is on your shelves, and what it is worth. From here, every receipt and delivery keeps it up to date. See [Stock Reconciliation](https://docs.frappe.io/erpnext/user/manual/en/stock-reconciliation)."
-msgstr "आपकी अलमारियों पर हर आइटम कितना है और उसकी कीमत क्या है। यहाँ से, हर प्राप्ति और डिलीवरी इसे अद्यतन रखती है। देखें [स्टॉक मिलान](https://docs.frappe.io/erpnext/user/manual/en/stock-reconciliation)।"
+msgid "How much of each item is on your shelves, and what it is worth. From here, every receipt and delivery keeps it up to date."
+msgstr "आपकी अलमारियों पर हर आइटम कितना है और उसकी कीमत क्या है। यहाँ से, हर प्राप्ति और डिलीवरी इसे अद्यतन रखती है।"
 
 #. Description of a DocType
 #: erpnext/manufacturing/doctype/master_production_schedule/master_production_schedule.json:6
@@ -28132,18 +28132,14 @@ msgstr "सक्षम होने पर, स्वचालित सीर�
 #. Description of the 'Consider Projected Qty in Calculation' (Check) field in
 #. DocType 'Production Plan'
 #: erpnext/manufacturing/doctype/production_plan/production_plan.json:425
-msgid "If enabled, formula for <b>Qty to Order</b>: <br>\n"
-"Required Qty (BOM) - <a href=\"https://docs.frappe.io/erpnext/user/manual/en/projected-quantity\" rel=\"noopener noreferrer\">Projected Qty</a>. <br> This helps avoid over-ordering."
-msgstr "यदि सक्षम है, तो <b>ऑर्डर के लिए मात्रा</b> का सूत्र: <br>\n"
-"आवश्यक मात्रा (BOM) - <a href=\"https://docs.frappe.io/erpnext/user/manual/en/projected-quantity\" rel=\"noopener noreferrer\">अनुमानित मात्रा</a>. <br> इससे अधिक ऑर्डर करने से बचने में मदद मिलती है।"
+msgid "If enabled, formula for <b>Qty to Order</b>: <br>\nRequired Qty (BOM) - Projected Qty. <br> This helps avoid over-ordering."
+msgstr "यदि सक्षम है, तो <b>ऑर्डर के लिए मात्रा</b> का सूत्र: <br>\nआवश्यक मात्रा (BOM) - अनुमानित मात्रा. <br> इससे अधिक ऑर्डर करने से बचने में मदद मिलती है।"
 
 #. Description of the 'Consider Projected Qty in Calculation (RM)' (Check)
 #. field in DocType 'Production Plan'
 #: erpnext/manufacturing/doctype/production_plan/production_plan.json:243
-msgid "If enabled, formula for <b>Required Qty</b>: <br>\n"
-"Required Qty (BOM) - <a href=\"https://docs.frappe.io/erpnext/user/manual/en/projected-quantity\" rel=\"noopener noreferrer\">Projected Qty</a>. <br> This helps avoid over-ordering."
-msgstr "यदि सक्षम है, तो <b>आवश्यक मात्रा</b> का सूत्र: <br>\n"
-"आवश्यक मात्रा (BOM) - <a href=\"https://docs.frappe.io/erpnext/user/manual/en/projected-quantity\" rel=\"noopener noreferrer\">अनुमानित मात्रा</a>. <br> इससे अधिक ऑर्डर करने से बचने में मदद मिलती है।"
+msgid "If enabled, formula for <b>Required Qty</b>: <br>\nRequired Qty (BOM) - Projected Qty. <br> This helps avoid over-ordering."
+msgstr "यदि सक्षम है, तो <b>आवश्यक मात्रा</b> का सूत्र: <br>\nआवश्यक मात्रा (BOM) - अनुमानित मात्रा. <br> इससे अधिक ऑर्डर करने से बचने में मदद मिलती है।"
 
 #. Description of the 'Create Ledger Entries for Change Amount' (Check) field
 #. in DocType 'POS Settings'
@@ -28419,12 +28415,12 @@ msgid "If this item has variants, then it cannot be selected in sales orders etc
 msgstr "यदि इस आइटम के वेरिएंट हैं, तो इसे बिक्री आदेशों आदि में चुना नहीं जा सकता।"
 
 #: erpnext/buying/doctype/buying_settings/buying_settings.js:76
-msgid "If this option is configured 'Yes', ERPNext will prevent you from creating a Purchase Invoice or Receipt without creating a Purchase Order first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Order' checkbox in the Supplier master."
-msgstr "यदि यह विकल्प 'हाँ' पर कॉन्फ़िगर किया गया है, तो ERPNext पहले क्रय आदेश बनाए बिना आपको खरीद चालान या प्राप्ति बनाने से रोकेगा। किसी विशेष आपूर्तिकर्ता के लिए यह कॉन्फ़िगरेशन आपूर्तिकर्ता मास्टर में 'क्रय आदेश के बिना खरीद चालान निर्माण की अनुमति दें' चेकबॉक्स सक्षम करके ओवरराइड किया जा सकता है।"
+msgid "If this option is configured 'Yes', ClickNBalance will prevent you from creating a Purchase Invoice or Receipt without creating a Purchase Order first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Order' checkbox in the Supplier master."
+msgstr "यदि यह विकल्प 'हाँ' पर कॉन्फ़िगर किया गया है, तो ClickNBalance पहले क्रय आदेश बनाए बिना आपको खरीद चालान या प्राप्ति बनाने से रोकेगा। किसी विशेष आपूर्तिकर्ता के लिए यह कॉन्फ़िगरेशन आपूर्तिकर्ता मास्टर में 'क्रय आदेश के बिना खरीद चालान निर्माण की अनुमति दें' चेकबॉक्स सक्षम करके ओवरराइड किया जा सकता है।"
 
 #: erpnext/buying/doctype/buying_settings/buying_settings.js:83
-msgid "If this option is configured 'Yes', ERPNext will prevent you from creating a Purchase Invoice without creating a Purchase Receipt first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Receipt' checkbox in the Supplier master."
-msgstr "यदि यह विकल्प 'हाँ' पर कॉन्फ़िगर किया गया है, तो ERPNext आपको पहले क्रय रसीद बनाए बिना खरीद चालान बनाने से रोकेगा। आपूर्तिकर्ता मास्टर में 'क्रय रसीद के बिना खरीद चालान निर्माण की अनुमति दें' चेकबॉक्स सक्षम करके किसी विशेष आपूर्तिकर्ता के लिए इस कॉन्फ़िगरेशन को ओवरराइड किया जा सकता है।"
+msgid "If this option is configured 'Yes', ClickNBalance will prevent you from creating a Purchase Invoice without creating a Purchase Receipt first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Receipt' checkbox in the Supplier master."
+msgstr "यदि यह विकल्प 'हाँ' पर कॉन्फ़िगर किया गया है, तो ClickNBalance आपको पहले क्रय रसीद बनाए बिना खरीद चालान बनाने से रोकेगा। आपूर्तिकर्ता मास्टर में 'क्रय रसीद के बिना खरीद चालान निर्माण की अनुमति दें' चेकबॉक्स सक्षम करके किसी विशेष आपूर्तिकर्ता के लिए इस कॉन्फ़िगरेशन को ओवरराइड किया जा सकता है।"
 
 #: erpnext/manufacturing/doctype/manufacturing_settings/manufacturing_settings.js:10
 msgid "If ticked, multiple materials can be used for a single Work Order. This is useful if one or more time consuming products are being manufactured."
@@ -28449,8 +28445,8 @@ msgid "If yes, then this warehouse will be used to store rejected materials"
 msgstr "यदि हाँ, तो इस गोदाम का उपयोग अस्वीकृत सामग्री संग्रहीत करने के लिए किया जाएगा"
 
 #: erpnext/stock/doctype/item/item.js:1644
-msgid "If you are maintaining stock of this Item in your Inventory, ERPNext will make a stock ledger entry for each transaction of this item."
-msgstr "यदि आप अपनी इन्वेंटरी में इस आइटम का स्टॉक रखते हैं, तो ERPNext इस आइटम के प्रत्येक लेन-देन के लिए एक स्टॉक लेजर प्रविष्टि बनाएगा।"
+msgid "If you are maintaining stock of this Item in your Inventory, ClickNBalance will make a stock ledger entry for each transaction of this item."
+msgstr "यदि आप अपनी इन्वेंटरी में इस आइटम का स्टॉक रखते हैं, तो ClickNBalance इस आइटम के प्रत्येक लेन-देन के लिए एक स्टॉक लेजर प्रविष्टि बनाएगा।"
 
 #. Description of the 'Unreconciled Entries' (Section Break) field in DocType
 #. 'Payment Reconciliation'
@@ -28702,8 +28698,8 @@ msgstr "CSV फ़ाइल का उपयोग करके आयात क
 
 #. Description of the Onboarding Step 'Match your bank statement'
 #: erpnext/accounts/onboarding_step/open_banking/open_banking.json:5
-msgid "Import a statement from your bank and pair each line with a payment, so your books agree with it. See [Bank Reconciliation](https://docs.frappe.io/erpnext/user/manual/en/bank-reconciliation)."
-msgstr "अपने बैंक से एक स्टेटमेंट आयात करें और हर पंक्ति को एक भुगतान से मिलाएँ, ताकि आपकी बहियाँ उसके अनुरूप हों। देखें [बैंक समाधान](https://docs.frappe.io/erpnext/user/manual/en/bank-reconciliation)।"
+msgid "Import a statement from your bank and pair each line with a payment, so your books agree with it."
+msgstr "अपने बैंक से एक स्टेटमेंट आयात करें और हर पंक्ति को एक भुगतान से मिलाएँ, ताकि आपकी बहियाँ उसके अनुरूप हों।"
 
 #: erpnext/edi/doctype/code_list/code_list_import.js:131
 #, python-brace-format
@@ -31561,8 +31557,8 @@ msgstr "आइटम विलय के बाद सटीक स्टॉक 
 
 #. Description of the Onboarding Step 'Pay your supplier'
 #: erpnext/buying/onboarding_step/pay_supplier/pay_supplier.json:5
-msgid "It clears their bill and takes the money out of your bank or cash account. See [Payment Entry](https://docs.frappe.io/erpnext/user/manual/en/payment-entry)."
-msgstr "यह आपूर्तिकर्ता का बिल चुकता करता है और आपके बैंक या नकद खाते से राशि निकालता है। देखें [भुगतान प्रविष्टि](https://docs.frappe.io/erpnext/user/manual/en/payment-entry)।"
+msgid "It clears their bill and takes the money out of your bank or cash account."
+msgstr "यह आपूर्तिकर्ता का बिल चुकता करता है और आपके बैंक या नकद खाते से राशि निकालता है।"
 
 #: erpnext/stock/report/stock_valuation_comparison/stock_valuation_comparison.py:536
 #: erpnext/stock/valuation_adjustment.py:396
@@ -31571,8 +31567,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Enter a supplier's bill'
 #: erpnext/accounts/onboarding_step/create_accounting_purchase_invoice/create_accounting_purchase_invoice.json:5
-msgid "It posts the expense, and what you owe the supplier, to your ledger. See [Purchase Invoice](https://docs.frappe.io/erpnext/user/manual/en/purchase-invoice)."
-msgstr "यह व्यय और आपूर्तिकर्ता को देय राशि, आपकी लेजर में दर्ज करता है। देखें [खरीद चालान](https://docs.frappe.io/erpnext/user/manual/en/purchase-invoice)।"
+msgid "It posts the expense, and what you owe the supplier, to your ledger."
+msgstr "यह व्यय और आपूर्तिकर्ता को देय राशि, आपकी लेजर में दर्ज करता है।"
 
 #: banking/src/components/features/BankReconciliation/BankBalance.tsx:138
 msgid "It takes into account all the transactions that have been posted and subtracts the transactions that have not cleared yet."
@@ -34283,12 +34279,6 @@ msgstr "लीड्स"
 #: erpnext/utilities/activation.py:80
 msgid "Leads help you get business, add all your contacts and more as your leads"
 msgstr "लीड आपको व्यवसाय पाने में मदद करते हैं; अपने सभी संपर्क और अन्य को लीड के रूप में जोड़ें।"
-
-#. Description of the 'Enable Common Party Accounting' (Check) field in DocType
-#. 'Accounts Settings'
-#: erpnext/accounts/doctype/accounts_settings/accounts_settings.json:322
-msgid "Learn about <a href=\"https://docs.frappe.io/erpnext/user/manual/en/common_party_accounting\" rel=\"noopener noreferrer\">Common Party</a>"
-msgstr "<a href=\"https://docs.frappe.io/erpnext/user/manual/en/common_party_accounting\" rel=\"noopener noreferrer\">सामान्य पक्ष</a> के बारे में जानें"
 
 #. Label of the leave_encashed (Select) field in DocType 'Employee'
 #: erpnext/setup/doctype/employee/employee.json:651
@@ -39338,8 +39328,8 @@ msgstr "शुरू नहीं किया गया"
 
 #. Description of the Onboarding Step 'Record a supplier's quote'
 #: erpnext/buying/onboarding_step/create_supplier_quotation/create_supplier_quotation.json:5
-msgid "Note down a price a supplier offered, so you can compare suppliers before you order. See [Supplier Quotation](https://docs.frappe.io/erpnext/user/manual/en/supplier-quotation)."
-msgstr "किसी आपूर्तिकर्ता द्वारा दिया गया मूल्य नोट करें, ताकि ऑर्डर देने से पहले आप आपूर्तिकर्ताओं की तुलना कर सकें। देखें [आपूर्तिकर्ता कोटेशन](https://docs.frappe.io/erpnext/user/manual/en/supplier-quotation)।"
+msgid "Note down a price a supplier offered, so you can compare suppliers before you order."
+msgstr "किसी आपूर्तिकर्ता द्वारा दिया गया मूल्य नोट करें, ताकि ऑर्डर देने से पहले आप आपूर्तिकर्ताओं की तुलना कर सकें।"
 
 #: erpnext/manufacturing/doctype/bom_update_log/bom_update_log_list.js:21
 msgid "Note: Automatic log deletion only applies to logs of type <i>Update Cost</i>"
@@ -39863,8 +39853,8 @@ msgstr "एक बार कार्य आदेश बंद हो जान
 
 #. Description of the Onboarding Step 'Quote a price'
 #: erpnext/selling/onboarding_step/create_quotation/create_quotation.json:5
-msgid "Once the customer agrees, turn it into a sales order or an invoice from the quotation itself. See [Quotation](https://docs.frappe.io/erpnext/user/manual/en/quotation)."
-msgstr "ग्राहक सहमत होने पर, कोटेशन से ही इसे बिक्री आदेश या चालान में बदलें। देखें [कोटेशन](https://docs.frappe.io/erpnext/user/manual/en/quotation)।"
+msgid "Once the customer agrees, turn it into a sales order or an invoice from the quotation itself."
+msgstr "ग्राहक सहमत होने पर, कोटेशन से ही इसे बिक्री आदेश या चालान में बदलें।"
 
 #: erpnext/stock/doctype/item_standard_cost/item_standard_cost.py:76
 #, python-brace-format
@@ -41164,8 +41154,8 @@ msgstr "ऑर्डर मूल्य"
 
 #. Description of the Onboarding Step 'Place a purchase order'
 #: erpnext/buying/onboarding_step/create_purchase_order/create_purchase_order.json:5
-msgid "Order from the supplier. When the goods arrive, receive them and record the bill from the order itself. See [Purchase Order](https://docs.frappe.io/erpnext/user/manual/en/purchase-order)."
-msgstr "आपूर्तिकर्ता से ऑर्डर करें। जब माल पहुँचे, तो उसे प्राप्त करें और उसी ऑर्डर से बिल दर्ज करें। देखें [क्रय आदेश](https://docs.frappe.io/erpnext/user/manual/en/purchase-order)।"
+msgid "Order from the supplier. When the goods arrive, receive them and record the bill from the order itself."
+msgstr "आपूर्तिकर्ता से ऑर्डर करें। जब माल पहुँचे, तो उसे प्राप्त करें और उसी ऑर्डर से बिल दर्ज करें।"
 
 #. Title of the Module Onboarding 'Buying Onboarding'
 #. Title of an Onboarding Step
@@ -51601,8 +51591,8 @@ msgstr "कच्चा माल {0} को {1} से मैप किया �
 
 #. Description of the Onboarding Step 'Finish making it'
 #: erpnext/manufacturing/onboarding_step/finish_work_order/finish_work_order.json:5
-msgid "Raw materials come out of stock and the finished products go in. From the work order, **Finish** fills this in for you. See [Stock Entry](https://docs.frappe.io/erpnext/user/manual/en/stock-entry)."
-msgstr "कच्चा माल स्टॉक से बाहर जाता है और तैयार माल अंदर आता है। वर्क ऑर्डर से **समाप्त करें** इसे आपके लिए भर देता है। देखें [स्टॉक प्रविष्टि](https://docs.frappe.io/erpnext/user/manual/en/stock-entry)।"
+msgid "Raw materials come out of stock and the finished products go in. From the work order, **Finish** fills this in for you."
+msgstr "कच्चा माल स्टॉक से बाहर जाता है और तैयार माल अंदर आता है। वर्क ऑर्डर से **समाप्त करें** इसे आपके लिए भर देता है।"
 
 #. Description of the 'Validate consumed quantity (as per BOM)' (Check) field
 #. in DocType 'Buying Settings'
@@ -52280,18 +52270,18 @@ msgstr "किसी अन्य बैंक/क्रेडिट कार�
 
 #. Description of the Onboarding Step 'Log time against it'
 #: erpnext/projects/onboarding_step/create_timesheet/create_timesheet.json:5
-msgid "Record the hours spent on tasks. Bill them to the customer or use them to cost the project. See [Timesheet](https://docs.frappe.io/erpnext/user/manual/en/timesheets)."
-msgstr "कार्यों पर बिताए गए घंटे रिकॉर्ड करें। उन्हें ग्राहक को बिल करें या उनका उपयोग परियोजना की लागत तय करने के लिए करें। देखें [टाइमशीट](https://docs.frappe.io/erpnext/user/manual/en/timesheets)।"
+msgid "Record the hours spent on tasks. Bill them to the customer or use them to cost the project."
+msgstr "कार्यों पर बिताए गए घंटे रिकॉर्ड करें। उन्हें ग्राहक को बिल करें या उनका उपयोग परियोजना की लागत तय करने के लिए करें।"
 
 #. Description of the Onboarding Step 'Inspect goods coming in or going out'
 #: erpnext/quality_management/onboarding_step/create_quality_inspection/create_quality_inspection.json:5
-msgid "Record the results against a receipt or a delivery, and accept or reject the goods. See [Quality Inspection](https://docs.frappe.io/erpnext/user/manual/en/quality-inspection)."
-msgstr "किसी प्राप्ति या डिलीवरी के विरुद्ध परिणाम रिकॉर्ड करें, और माल को स्वीकार या अस्वीकार करें। देखें [गुणवत्ता निरीक्षण](https://docs.frappe.io/erpnext/user/manual/en/quality-inspection)।"
+msgid "Record the results against a receipt or a delivery, and accept or reject the goods."
+msgstr "किसी प्राप्ति या डिलीवरी के विरुद्ध परिणाम रिकॉर्ड करें, और माल को स्वीकार या अस्वीकार करें।"
 
 #. Description of the Onboarding Step 'Hand it to a person or place'
 #: erpnext/assets/onboarding_step/create_asset_movement/create_asset_movement.json:5
-msgid "Record who has it and where it is, so you always know. See [Asset Movement](https://docs.frappe.io/erpnext/user/manual/en/asset-movement)."
-msgstr "रिकॉर्ड रखें कि इसे किसके पास है और यह कहाँ है, ताकि आप हमेशा जान सकें। देखें [परिसंपत्ति संचलन](https://docs.frappe.io/erpnext/user/manual/en/asset-movement)।"
+msgid "Record who has it and where it is, so you always know."
+msgstr "रिकॉर्ड रखें कि इसे किसके पास है और यह कहाँ है, ताकि आप हमेशा जान सकें।"
 
 #. Label of the recording_html (HTML) field in DocType 'Call Log'
 #: erpnext/telephony/doctype/call_log/call_log.json:91
@@ -52629,8 +52619,8 @@ msgstr "नियमित"
 
 #. Description of the Onboarding Step 'Plan maintenance visits'
 #: erpnext/quality_management/onboarding_step/create_maintenance_schedule/create_maintenance_schedule.json:5
-msgid "Regular service visits for equipment you sold, planned ahead for the whole contract. See [Maintenance Schedule](https://docs.frappe.io/erpnext/user/manual/en/maintenance-schedule)."
-msgstr "आपके द्वारा बेचे गए उपकरणों के लिए नियमित सेवा दौरे, पूरे अनुबंध के लिए पहले से योजनाबद्ध। देखें [रखरखाव अनुसूची](https://docs.frappe.io/erpnext/user/manual/en/maintenance-schedule)।"
+msgid "Regular service visits for equipment you sold, planned ahead for the whole contract."
+msgstr "आपके द्वारा बेचे गए उपकरणों के लिए नियमित सेवा दौरे, पूरे अनुबंध के लिए पहले से योजनाबद्ध।"
 
 #: erpnext/stock/doctype/inventory_dimension/inventory_dimension.py:230
 msgid "Rejected "
@@ -57411,7 +57401,7 @@ msgstr ""
 
 #. Description of the '3D Model' (Attach) field in DocType 'BOM Creator Item'
 #: erpnext/manufacturing/doctype/bom_creator_item/bom_creator_item.json:331
-msgid "STEP, STL or GLB file of a material added in ERPNext, used to place it in the 3D model."
+msgid "STEP, STL or GLB file of a material added in ClickNBalance, used to place it in the 3D model."
 msgstr ""
 
 #. Label of the swift_number (Read Only) field in DocType 'Payment Request'
@@ -58369,11 +58359,6 @@ msgstr "बिक्री और वापसी"
 #: erpnext/selling/onboarding_step/view_sales_analytics/view_sales_analytics.json:17
 msgid "Sales by customer, item or territory, over any period."
 msgstr "ग्राहक, आइटम या क्षेत्र के अनुसार बिक्री, किसी भी अवधि में।"
-
-#. Description of the Onboarding Step 'Spot your best sellers'
-#: erpnext/selling/onboarding_step/view_sales_analytics/view_sales_analytics.json:5
-msgid "Sales by customer, item or territory, over any period. See [Sales Analytics](https://docs.frappe.io/erpnext/user/manual/en/sales-analytics)."
-msgstr "ग्राहक, आइटम या क्षेत्र के अनुसार बिक्री, किसी भी अवधि में। देखें [बिक्री एनालिटिक्स](https://docs.frappe.io/erpnext/user/manual/en/sales-analytics)."
 
 #: islands/src/project_costing/components/BillingCard.vue:183
 msgid "Sales invoice"
@@ -60595,8 +60580,8 @@ msgstr "सेवाएं"
 
 #. Description of the Onboarding Step 'Schedule its upkeep'
 #: erpnext/assets/onboarding_step/create_asset_maintenance/create_asset_maintenance.json:5
-msgid "Servicing, inspections and calibration, with reminders to the team doing it. See [Asset Maintenance](https://docs.frappe.io/erpnext/user/manual/en/asset-maintenance)."
-msgstr "सर्विसिंग, निरीक्षण और कैलिब्रेशन, जिसे करने वाली टीम के लिए अनुस्मारक के साथ। देखें [परिसंपत्ति रखरखाव](https://docs.frappe.io/erpnext/user/manual/en/asset-maintenance)."
+msgid "Servicing, inspections and calibration, with reminders to the team doing it."
+msgstr "सर्विसिंग, निरीक्षण और कैलिब्रेशन, जिसे करने वाली टीम के लिए अनुस्मारक के साथ।"
 
 #. Label of the set_warehouse (Link) field in DocType 'Purchase Invoice'
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.json:590
@@ -62083,8 +62068,8 @@ msgstr "कुछ गलत हो गया, कृपया पुनः प�
 
 #. Description of the Onboarding Step 'Record an asset you already own'
 #: erpnext/assets/onboarding_step/create_existing_asset/create_existing_asset.json:5
-msgid "Something you bought before using ERPNext, with what you paid, where it is, and how much has already depreciated. See [Asset](https://docs.frappe.io/erpnext/user/manual/en/asset)."
-msgstr "कोई ऐसी चीज़ जो आपने ERPNext का उपयोग करने से पहले खरीदी थी, उसके लिए भुगतान की गई राशि, उसका स्थान और अब तक कितना मूल्यह्रास हो चुका है। देखें [संपत्ति](https://docs.frappe.io/erpnext/user/manual/en/asset)."
+msgid "Something you bought before using ClickNBalance, with what you paid, where it is, and how much has already depreciated."
+msgstr "कोई ऐसी चीज़ जो आपने ClickNBalance का उपयोग करने से पहले खरीदी थी, उसके लिए भुगतान की गई राशि, उसका स्थान और अब तक कितना मूल्यह्रास हो चुका है।"
 
 #. Description of a DocType
 #: erpnext/quality_management/doctype/quality_goal/quality_goal.json:5
@@ -62093,13 +62078,13 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Add a raw material'
 #: erpnext/manufacturing/onboarding_step/create_raw_materials/create_raw_materials.json:5
-msgid "Something you use to make your products, kept in the Raw Material group. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item)."
-msgstr "कुछ ऐसा जिसका उपयोग आप अपने उत्पाद बनाने के लिए करते हैं और जो कच्चा माल समूह में रखा जाता है। देखें [आइटम](https://docs.frappe.io/erpnext/user/manual/en/item)."
+msgid "Something you use to make your products, kept in the Raw Material group."
+msgstr "कुछ ऐसा जिसका उपयोग आप अपने उत्पाद बनाने के लिए करते हैं और जो कच्चा माल समूह में रखा जाता है।"
 
 #. Description of the Onboarding Step 'Set a quality goal'
 #: erpnext/quality_management/onboarding_step/create_quality_goal/create_quality_goal.json:5
-msgid "Something you want to measure and improve, like on-time delivery or returns, reviewed on a schedule you choose. See [Quality Management](https://docs.frappe.io/erpnext/user/manual/en/quality-management)."
-msgstr "कुछ ऐसा जिसे आप मापना और सुधारना चाहते हैं, जैसे समय पर डिलीवरी या वापसी, जिसकी समीक्षा आपके चुने हुए शेड्यूल पर की जाती है। देखें [गुणवत्ता प्रबंधन](https://docs.frappe.io/erpnext/user/manual/en/quality-management)."
+msgid "Something you want to measure and improve, like on-time delivery or returns, reviewed on a schedule you choose."
+msgstr "कुछ ऐसा जिसे आप मापना और सुधारना चाहते हैं, जैसे समय पर डिलीवरी या वापसी, जिसकी समीक्षा आपके चुने हुए शेड्यूल पर की जाती है।"
 
 #. Description of a DocType
 #: erpnext/assets/doctype/asset/asset.json:7
@@ -63818,13 +63803,13 @@ msgstr "स्टॉक इस तारीख तक फ़्रीज़ क�
 
 #. Description of the Onboarding Step 'Ship to a customer'
 #: erpnext/stock/onboarding_step/create_delivery_note/create_delivery_note.json:5
-msgid "Stock goes down as the goods leave, and the invoice can be made from the delivery. See [Delivery Note](https://docs.frappe.io/erpnext/user/manual/en/delivery-note)."
-msgstr "माल बाहर जाने पर स्टॉक घटता है, और डिलीवरी से चालान बनाया जा सकता है। [डिलीवरी नोट](https://docs.frappe.io/erpnext/user/manual/en/delivery-note) देखें।"
+msgid "Stock goes down as the goods leave, and the invoice can be made from the delivery."
+msgstr "माल बाहर जाने पर स्टॉक घटता है, और डिलीवरी से चालान बनाया जा सकता है।"
 
 #. Description of the Onboarding Step 'Receive goods from a supplier'
 #: erpnext/stock/onboarding_step/create_purchase_receipt/create_purchase_receipt.json:5
-msgid "Stock goes up in the warehouse you receive into, and the bill can be made from the receipt. See [Purchase Receipt](https://docs.frappe.io/erpnext/user/manual/en/purchase-receipt)."
-msgstr "जिस गोदाम में आप माल प्राप्त करते हैं, वहाँ स्टॉक बढ़ता है, और प्राप्ति से बिल बनाया जा सकता है। [क्रय रसीद](https://docs.frappe.io/erpnext/user/manual/en/purchase-receipt) देखें।"
+msgid "Stock goes up in the warehouse you receive into, and the bill can be made from the receipt."
+msgstr "जिस गोदाम में आप माल प्राप्त करते हैं, वहाँ स्टॉक बढ़ता है, और प्राप्ति से बिल बनाया जा सकता है।"
 
 #: erpnext/stock/doctype/stock_reservation_entry/stock_reservation_entry.py:1339
 #, python-brace-format
@@ -66820,7 +66805,7 @@ msgid "The 3D file could not be loaded."
 msgstr ""
 
 #: erpnext/public/js/bom_creator/model_loaders.js:98
-msgid "The 3D viewer files are missing. Run yarn install for ERPNext."
+msgid "The 3D viewer files are missing. Run yarn install for ClickNBalance."
 msgstr ""
 
 #. Description of the 'Routing' (Link) field in DocType 'BOM Creator'
@@ -67048,8 +67033,8 @@ msgstr "{0} का खाता प्रकार {1} से बदला न�
 
 #. Description of the Onboarding Step 'Add the bank account you use'
 #: erpnext/accounts/onboarding_step/add_bank_account/add_bank_account.json:5
-msgid "The account your customers pay into and you pay from, linked to its account in your chart of accounts. See [Bank Account](https://docs.frappe.io/erpnext/user/manual/en/bank-account)."
-msgstr "वह खाता जिसमें आपके ग्राहक भुगतान करते हैं और जिससे आप भुगतान करते हैं, जो आपके लेखा चार्ट में उसके खाते से जुड़ा होता है। देखें [बैंक खाता](https://docs.frappe.io/erpnext/user/manual/en/bank-account)।"
+msgid "The account your customers pay into and you pay from, linked to its account in your chart of accounts."
+msgstr "वह खाता जिसमें आपके ग्राहक भुगतान करते हैं और जिससे आप भुगतान करते हैं, जो आपके लेखा चार्ट में उसके खाते से जुड़ा होता है।"
 
 #: erpnext/accounts/doctype/cheque_print_template/cheque_print_template.py:264
 #, python-brace-format
@@ -67100,8 +67085,8 @@ msgstr "स्टॉक प्रविष्टि {0} में उपभो�
 
 #. Description of the Onboarding Step 'Enter their bill'
 #: erpnext/buying/onboarding_step/create_purchase_invoice/create_purchase_invoice.json:5
-msgid "The bill your supplier sent, so you know what you owe and when it is due. See [Purchase Invoice](https://docs.frappe.io/erpnext/user/manual/en/purchase-invoice)."
-msgstr "आपके आपूर्तिकर्ता द्वारा भेजा गया बिल, ताकि आप जान सकें कि आपको कितना भुगतान करना है और कब तक। देखें [खरीद चालान](https://docs.frappe.io/erpnext/user/manual/en/purchase-invoice)।"
+msgid "The bill your supplier sent, so you know what you owe and when it is due."
+msgstr "आपके आपूर्तिकर्ता द्वारा भेजा गया बिल, ताकि आप जान सकें कि आपको कितना भुगतान करना है और कब तक।"
 
 #: erpnext/controllers/taxes_and_totals.py:307
 msgid "The cash or non-trade discount cannot be combined with discounts carried from other documents."
@@ -67412,8 +67397,8 @@ msgstr "जॉब कार्ड {0} की स्थिति {1} है औ�
 
 #. Description of the Onboarding Step 'Add an asset item'
 #: erpnext/assets/onboarding_step/create_asset_item/create_asset_item.json:5
-msgid "The kind of thing you own, marked as a fixed asset. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item)."
-msgstr "वह प्रकार की चीज़ जो आपके पास है, जिसे अचल संपत्ति के रूप में चिह्नित किया गया है। देखें [आइटम](https://docs.frappe.io/erpnext/user/manual/en/item)।"
+msgid "The kind of thing you own, marked as a fixed asset."
+msgstr "वह प्रकार की चीज़ जो आपके पास है, जिसे अचल संपत्ति के रूप में चिह्नित किया गया है।"
 
 #: erpnext/accounts/doctype/bank_transaction_rule/bank_transaction_rule.py:129
 msgid "The last account row must not have any debit or credit amounts set."
@@ -67509,8 +67494,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Decide what to check'
 #: erpnext/quality_management/onboarding_step/create_quality_inspection_template/create_quality_inspection_template.json:5
-msgid "The parameters to inspect and what counts as a pass, reused on every inspection. See [Quality Inspection Template](https://docs.frappe.io/erpnext/user/manual/en/quality-inspection-template)."
-msgstr "निरीक्षण के लिए पैरामीटर और क्या 'उत्तीर्ण' माना जाएगा, जो हर निरीक्षण में दोबारा उपयोग होते हैं। देखें [गुणवत्ता निरीक्षण टेम्पलेट](https://docs.frappe.io/erpnext/user/manual/en/quality-inspection-template)।"
+msgid "The parameters to inspect and what counts as a pass, reused on every inspection."
+msgstr "निरीक्षण के लिए पैरामीटर और क्या 'उत्तीर्ण' माना जाएगा, जो हर निरीक्षण में दोबारा उपयोग होते हैं।"
 
 #: erpnext/accounts/doctype/chart_of_accounts_importer/chart_of_accounts_importer.py:237
 #, python-brace-format
@@ -67627,10 +67612,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Write its bill of materials'
 #: erpnext/manufacturing/onboarding_step/create_bill_of_materials/create_bill_of_materials.json:5
-msgid "The raw materials, and how much of each, that go into one unit of your product. Submit it to use it in production. See [BOM](https://docs.frappe.io/erpnext/user/manual/en/bill-of-materials).\n\n"
-"Sending some of the work to a supplier? See [Subcontracting](https://docs.frappe.io/erpnext/user/manual/en/subcontracting)."
-msgstr "कच्चा माल, और प्रत्येक की कितनी मात्रा, जो आपके उत्पाद की एक इकाई में जाती है। उत्पादन में उपयोग के लिए इसे जमा करें। देखें [BOM](https://docs.frappe.io/erpnext/user/manual/en/bill-of-materials)।\n\n"
-"कुछ काम किसी आपूर्तिकर्ता को भेज रहे हैं? देखें [उप-अनुबंध](https://docs.frappe.io/erpnext/user/manual/en/subcontracting)।"
+msgid "The raw materials, and how much of each, that go into one unit of your product. Submit it to use it in production."
+msgstr "कच्चा माल, और प्रत्येक की कितनी मात्रा, जो आपके उत्पाद की एक इकाई में जाती है। उत्पादन में उपयोग के लिए इसे जमा करें।"
 
 #: banking/src/pages/BankStatementImporter.tsx:205
 msgid "The reference number of the transaction"
@@ -67768,13 +67751,13 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Write down how the work is done'
 #: erpnext/quality_management/onboarding_step/create_quality_procedure/create_quality_procedure.json:5
-msgid "The steps your team follows, so it is done the same way every time. See [Quality Management](https://docs.frappe.io/erpnext/user/manual/en/quality-management)."
-msgstr "वे चरण जिनका आपकी टीम पालन करती है, ताकि काम हर बार एक ही तरीके से किया जाए। देखें [गुणवत्ता प्रबंधन](https://docs.frappe.io/erpnext/user/manual/en/quality-management)।"
+msgid "The steps your team follows, so it is done the same way every time."
+msgstr "वे चरण जिनका आपकी टीम पालन करती है, ताकि काम हर बार एक ही तरीके से किया जाए।"
 
 #: erpnext/stock/stock_ledger.py:1276
 #, python-brace-format
-msgid "The stock for the item {0} in the {1} warehouse was negative on the {2}. You should create a positive entry {3} before the date {4} and time {5} to post the correct valuation rate. For more details, please read the <a href='https://docs.erpnext.com/docs/user/manual/en/stock-adjustment-cogs-with-negative-stock'>documentation</a>."
-msgstr "{2} को {1} गोदाम में आइटम {0} का स्टॉक ऋणात्मक था। सही मूल्यांकन दर पोस्ट करने के लिए आपको तारीख {4} और समय {5} से पहले एक सकारात्मक प्रविष्टि {3} बनानी चाहिए। अधिक जानकारी के लिए, कृपया <a href='https://docs.erpnext.com/docs/user/manual/en/stock-adjustment-cogs-with-negative-stock'>प्रलेखन</a> पढ़ें।"
+msgid "The stock for the item {0} in the {1} warehouse was negative on the {2}. You should create a positive entry {3} before the date {4} and time {5} to post the correct valuation rate."
+msgstr "{2} को {1} गोदाम में आइटम {0} का स्टॉक ऋणात्मक था। सही मूल्यांकन दर पोस्ट करने के लिए आपको तारीख {4} और समय {5} से पहले एक सकारात्मक प्रविष्टि {3} बनानी चाहिए।"
 
 #: erpnext/stock/doctype/stock_reconciliation/stock_reconciliation.py:981
 #, python-brace-format
@@ -67834,8 +67817,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Review your taxes'
 #: erpnext/accounts/onboarding_step/review_taxes/review_taxes.json:5
-msgid "The taxes that fill in on every invoice. We added your country's where we had them; check the rates match what you charge. Purchase taxes live in [Purchase Taxes and Charges Template](/desk/purchase-taxes-and-charges-template). See [Setting Up Taxes](https://docs.frappe.io/erpnext/user/manual/en/setting-up-taxes)."
-msgstr "हर इनवॉइस पर भरे जाने वाले कर। जहाँ हमारे पास आपके देश के कर थे, वहाँ हमने उन्हें जोड़ दिया है; जाँचें कि दरें आपके द्वारा वसूले जाने वाले शुल्क से मेल खाती हैं। खरीद कर [खरीद पर कर और शुल्क टेम्पलेट](/desk/purchase-taxes-and-charges-template) में रहते हैं। [कर सेट अप करना](https://docs.frappe.io/erpnext/user/manual/en/setting-up-taxes) देखें।"
+msgid "The taxes that fill in on every invoice. We added your country's where we had them; check the rates match what you charge. Purchase taxes live in [Purchase Taxes and Charges Template](/desk/purchase-taxes-and-charges-template)."
+msgstr "हर इनवॉइस पर भरे जाने वाले कर। जहाँ हमारे पास आपके देश के कर थे, वहाँ हमने उन्हें जोड़ दिया है; जाँचें कि दरें आपके द्वारा वसूले जाने वाले शुल्क से मेल खाती हैं। खरीद कर [खरीद पर कर और शुल्क टेम्पलेट](/desk/purchase-taxes-and-charges-template) में रहते हैं। कर सेट अप करना देखें।"
 
 #: erpnext/stock/doctype/material_request/material_request.py:500
 #, python-brace-format
@@ -68030,8 +68013,8 @@ msgid "There are no transactions in the system for the selected bank account and
 msgstr "चयनित बैंक खाते और तारीखों के लिए सिस्टम में फ़िल्टर से मेल खाने वाला कोई लेन-देन नहीं है।"
 
 #: erpnext/stock/doctype/item/item.js:1663
-msgid "There are two options to maintain valuation of stock. FIFO (first in - first out) and Moving Average. To understand this topic in detail please visit <a href='https://docs.frappe.io/erpnext/user/manual/en/calculation-of-valuation-rate-in-fifo-and-moving-average' target='_blank'>Item Valuation, FIFO and Moving Average.</a>"
-msgstr "स्टॉक के मूल्यांकन को बनाए रखने के दो विकल्प हैं। FIFO (first in - first out, यानी पहले आया, पहले गया) और चल औसत। इस विषय को विस्तार से समझने के लिए कृपया <a href='https://docs.frappe.io/erpnext/user/manual/en/calculation-of-valuation-rate-in-fifo-and-moving-average' target='_blank'>वस्तु मूल्यांकन, FIFO और चल औसत.</a> पर जाएँ।"
+msgid "There are two options to maintain valuation of stock. FIFO (first in - first out) and Moving Average."
+msgstr "स्टॉक के मूल्यांकन को बनाए रखने के दो विकल्प हैं। FIFO (first in - first out, यानी पहले आया, पहले गया) और चल औसत।"
 
 #: banking/src/components/features/BankReconciliation/MatchAndReconcile.tsx:982
 #, python-brace-format
@@ -68200,8 +68183,8 @@ msgid "This action will stop future billing. Are you sure you want to cancel thi
 msgstr "यह कार्रवाई भविष्य की बिलिंग को रोक देगी। क्या आप वाकई इस सदस्यता को रद्द करना चाहते हैं?"
 
 #: erpnext/accounts/doctype/bank_account/bank_account.js:35
-msgid "This action will unlink this account from any external service integrating ERPNext with your bank accounts. It cannot be undone. Are you certain ?"
-msgstr "यह क्रिया इस खाते को किसी भी बाहरी सेवा से अनलिंक कर देगी जो ERPNext को आपके बैंक खातों से जोड़ती है। इसे पूर्ववत नहीं किया जा सकता। क्या आप निश्चित हैं?"
+msgid "This action will unlink this account from any external service integrating ClickNBalance with your bank accounts. It cannot be undone. Are you certain ?"
+msgstr "यह क्रिया इस खाते को किसी भी बाहरी सेवा से अनलिंक कर देगी जो ClickNBalance को आपके बैंक खातों से जोड़ती है। इसे पूर्ववत नहीं किया जा सकता। क्या आप निश्चित हैं?"
 
 #. Description of the 'Allow Sales Order creation for expired Quotation'
 #. (Check) field in DocType 'Selling Settings'
@@ -69289,7 +69272,7 @@ msgstr "टन-बल (मीट्रिक)"
 msgid "Too many columns. Export the report and print it using a spreadsheet application."
 msgstr "बहुत अधिक कॉलम हैं। रिपोर्ट एक्सपोर्ट करें और उसे स्प्रेडशीट एप्लिकेशन का उपयोग करके प्रिंट करें।"
 
-#. Label of a chart in the ERPNext Settings Workspace
+#. Label of a chart in the ClickNBalance Settings Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:6
 msgid "Top Customers"
 msgstr "शीर्ष ग्राहक"
@@ -70182,7 +70165,7 @@ msgstr "कुल विक्रेता चालान लागत (कं�
 msgid "Total Views"
 msgstr "कुल दृश्य"
 
-#. Label of a number card in the ERPNext Settings Workspace
+#. Label of a number card in the ClickNBalance Settings Workspace
 #. Label of a number card in the Stock Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:35
 #: erpnext/stock/workspace/stock/stock.json:789
@@ -72347,8 +72330,8 @@ msgid "User has not applied rule on the invoice {0}"
 msgstr "उपयोगकर्ता ने चालान {0} पर नियम लागू नहीं किया है"
 
 #: erpnext/crm/frappe_crm_api.py:208
-msgid "User not allowed to synchronize data from Frappe CRM on ERPNext. Contact System Manager of ERPNext."
-msgstr "उपयोगकर्ता को Frappe CRM से ERPNext पर डेटा सिंक्रोनाइज़ करने की अनुमति नहीं है। ERPNext के सिस्टम प्रबंधक से संपर्क करें।"
+msgid "User not allowed to synchronize data from Frappe CRM on ClickNBalance. Contact your System Manager."
+msgstr "उपयोगकर्ता को Frappe CRM से ClickNBalance पर डेटा सिंक्रोनाइज़ करने की अनुमति नहीं है। ClickNBalance के सिस्टम प्रबंधक से संपर्क करें।"
 
 #: erpnext/setup/doctype/employee/employee.py:361
 #, python-brace-format
@@ -73494,8 +73477,8 @@ msgid "Vouchers"
 msgstr "वाउचर"
 
 #: erpnext/patches/v15_0/remove_exotel_integration.py:33
-msgid "WARNING: Exotel app has been separated from ERPNext, please install the app to continue using Exotel integration."
-msgstr "चेतावनी: Exotel ऐप को ERPNext से अलग कर दिया गया है, Exotel एकीकरण का उपयोग जारी रखने के लिए कृपया ऐप इंस्टॉल करें।"
+msgid "WARNING: Exotel app has been separated from ClickNBalance, please install the app to continue using Exotel integration."
+msgstr "चेतावनी: Exotel ऐप को ClickNBalance से अलग कर दिया गया है, Exotel एकीकरण का उपयोग जारी रखने के लिए कृपया ऐप इंस्टॉल करें।"
 
 #. Label of the wip_composite_asset (Link) field in DocType 'Purchase Invoice
 #. Item'
@@ -74016,8 +73999,8 @@ msgstr "हम बुनियादी सेटअप नहीं कर स�
 
 #. Description of the Onboarding Step 'Review your warehouses'
 #: erpnext/stock/onboarding_step/setup_warehouse/setup_warehouse.json:5
-msgid "We created a few to start with. Rename them, or add the places you actually keep stock. See [Warehouse](https://docs.frappe.io/erpnext/user/manual/en/warehouse)."
-msgstr "शुरुआत के लिए हमने कुछ बनाए हैं। उनका नाम बदलें, या वे स्थान जोड़ें जहाँ आप वास्तव में स्टॉक रखते हैं। देखें [गोदाम](https://docs.frappe.io/erpnext/user/manual/en/warehouse)।"
+msgid "We created a few to start with. Rename them, or add the places you actually keep stock."
+msgstr "शुरुआत के लिए हमने कुछ बनाए हैं। उनका नाम बदलें, या वे स्थान जोड़ें जहाँ आप वास्तव में स्टॉक रखते हैं।"
 
 #: erpnext/templates/emails/appointment_confirmed.html:3
 msgid "We look forward to meeting you"
@@ -74025,8 +74008,8 @@ msgstr "हम आपसे मिलने के लिए उत्सुक 
 
 #. Description of the Onboarding Step 'Review your chart of accounts'
 #: erpnext/accounts/onboarding_step/chart_of_accounts/chart_of_accounts.json:5
-msgid "We set up a standard chart of accounts for your country. See how your accounts are grouped, and rename or add any to match how you report. See [Chart of Accounts](https://docs.frappe.io/erpnext/user/manual/en/chart-of-accounts)."
-msgstr "हमने आपके देश के लिए एक मानक लेखा चार्ट सेट किया है। देखें कि आपके खाते कैसे समूहित हैं, और अपनी रिपोर्टिंग से मेल खाने के लिए किसी को भी नाम बदलें या जोड़ें। देखें [लेखा चार्ट](https://docs.frappe.io/erpnext/user/manual/en/chart-of-accounts)।"
+msgid "We set up a standard chart of accounts for your country. See how your accounts are grouped, and rename or add any to match how you report."
+msgstr "हमने आपके देश के लिए एक मानक लेखा चार्ट सेट किया है। देखें कि आपके खाते कैसे समूहित हैं, और अपनी रिपोर्टिंग से मेल खाने के लिए किसी को भी नाम बदलें या जोड़ें।"
 
 #: banking/src/pages/BankStatementImporter.tsx:169
 msgid "We support uploading CSV, XLSX, XLS and PDF files. Please make sure the file contains the correct columns."
@@ -74203,8 +74186,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Add a product you make'
 #: erpnext/manufacturing/onboarding_step/create_finished_goods/create_finished_goods.json:5
-msgid "What comes out at the end of production, kept in the Products group. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item)."
-msgstr "उत्पादन के अंत में जो तैयार होता है, वह उत्पाद समूह में रखा जाता है। देखें [आइटम](https://docs.frappe.io/erpnext/user/manual/en/item)।"
+msgid "What comes out at the end of production, kept in the Products group."
+msgstr "उत्पादन के अंत में जो तैयार होता है, वह उत्पाद समूह में रखा जाता है।"
 
 #: erpnext/templates/pages/help.html:12
 msgid "What do you need help with?"
@@ -74327,8 +74310,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Log a problem'
 #: erpnext/quality_management/onboarding_step/create_non_conformance/create_non_conformance.json:5
-msgid "When something falls short of the procedure, note what happened, the cause, and what you will do about it. See [Non Conformance](https://docs.frappe.io/erpnext/user/manual/en/non-conformance)."
-msgstr "जब कोई चीज़ प्रक्रिया के अनुरूप नहीं होती, तो क्या हुआ, उसका कारण और आप इसके लिए क्या करेंगे, यह दर्ज करें। देखें [गैर-अनुरूपता](https://docs.frappe.io/erpnext/user/manual/en/non-conformance)।"
+msgid "When something falls short of the procedure, note what happened, the cause, and what you will do about it."
+msgstr "जब कोई चीज़ प्रक्रिया के अनुरूप नहीं होती, तो क्या हुआ, उसका कारण और आप इसके लिए क्या करेंगे, यह दर्ज करें।"
 
 #: erpnext/projects/doctype/project/project.js:825
 msgid "When spending goes over"
@@ -74346,8 +74329,8 @@ msgstr "जब यह सक्षम होता है, तो BOM को ब
 
 #. Description of the Onboarding Step 'Get paid'
 #: erpnext/selling/onboarding_step/create_payment_entry/create_payment_entry.json:5
-msgid "When your customer pays, record it here. It is matched against their invoice, so you can see what is still owed. See [Payment Entry](https://docs.frappe.io/erpnext/user/manual/en/payment-entry)."
-msgstr "जब आपका ग्राहक भुगतान करे, तो उसे यहाँ दर्ज करें। यह उसके चालान से मिलान किया जाता है, ताकि आप देख सकें कि कितना बकाया है। देखें [भुगतान प्रविष्टि](https://docs.frappe.io/erpnext/user/manual/en/payment-entry)."
+msgid "When your customer pays, record it here. It is matched against their invoice, so you can see what is still owed."
+msgstr "जब आपका ग्राहक भुगतान करे, तो उसे यहाँ दर्ज करें। यह उसके चालान से मिलान किया जाता है, ताकि आप देख सकें कि कितना बकाया है।"
 
 #. Description of a DocType
 #: erpnext/accounts/doctype/cheque_print_template/cheque_print_template.json:6
@@ -74390,19 +74373,14 @@ msgstr "आप यह सेटअप किसके लिए कर रहे
 
 #. Description of the Onboarding Step 'Break it into tasks'
 #: erpnext/projects/onboarding_step/create_tasks/create_tasks.json:5
-msgid "Who does what, by when. Tasks roll up into the project's progress. See [Task](https://docs.frappe.io/erpnext/user/manual/en/task)."
-msgstr "कौन क्या करता है, और कब तक। कार्य परियोजना की प्रगति में जुड़ते हैं। देखें [कार्य](https://docs.frappe.io/erpnext/user/manual/en/task)।"
+msgid "Who does what, by when. Tasks roll up into the project's progress."
+msgstr "कौन क्या करता है, और कब तक। कार्य परियोजना की प्रगति में जुड़ते हैं।"
 
 #. Description of a report in the Onboarding Step 'Follow up on unpaid
 #. invoices'
 #: erpnext/selling/onboarding_step/view_accounts_receivable/view_accounts_receivable.json:17
 msgid "Who owes you, how much, and for how long."
 msgstr "कौन आपका कितना बकाया है और कितने समय से।"
-
-#. Description of the Onboarding Step 'Follow up on unpaid invoices'
-#: erpnext/selling/onboarding_step/view_accounts_receivable/view_accounts_receivable.json:5
-msgid "Who owes you, how much, and for how long. See [Accounts Receivable](https://docs.frappe.io/erpnext/user/manual/en/accounts-receivable)."
-msgstr "कौन आपका कितना बकाया है और कितने समय से। देखें [प्राप्य खाते](https://docs.frappe.io/erpnext/user/manual/en/accounts-receivable)।"
 
 #. Description of the Onboarding Step 'Check what you owe'
 #: erpnext/buying/onboarding_step/view_accounts_payable/view_accounts_payable.json:5
@@ -75566,8 +75544,8 @@ msgid "Zip File"
 msgstr "ZIP फ़ाइल"
 
 #: erpnext/stock/reorder_item.py:388
-msgid "[Important] [ERPNext] Auto Reorder Errors"
-msgstr "[महत्वपूर्ण] [ERPNext] स्वचालित पुनःऑर्डर त्रुटियाँ"
+msgid "[Important] [ClickNBalance] Auto Reorder Errors"
+msgstr "[महत्वपूर्ण] [ClickNBalance] स्वचालित पुनःऑर्डर त्रुटियाँ"
 
 #: erpnext/accounts/doctype/financial_report_template/financial_report_validation.py:483
 #: erpnext/accounts/doctype/financial_report_template/financial_report_validation.py:493

@@ -5,7 +5,6 @@
  "creation": "2013-06-25 11:48:03",
  "description": "Works out the shipping charge on a sale or purchase.",
  "doctype": "DocType",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/shipping-rule",
  "engine": "InnoDB",
  "field_order": [
   "label",
@@ -151,7 +150,7 @@
  "icon": "truck",
  "idx": 1,
  "links": [],
- "modified": "2026-11-03 12:00:00.000000",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Accounts",
  "name": "Shipping Rule",

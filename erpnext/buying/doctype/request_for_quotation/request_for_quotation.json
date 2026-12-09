@@ -6,7 +6,6 @@
  "description": "Ask suppliers for prices on the items you need.",
  "doctype": "DocType",
  "document_type": "Document",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/request-for-quotation",
  "engine": "InnoDB",
  "field_order": [
   "naming_series",
@@ -389,7 +388,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2026-05-28 12:28:46.606963",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Buying",
  "name": "Request for Quotation",

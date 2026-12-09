@@ -7,7 +7,6 @@
  "description": "A marketing campaign, to see which leads and sales it brought in.",
  "doctype": "DocType",
  "document_type": "Setup",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/campaign",
  "engine": "InnoDB",
  "field_order": [
   "campaign",
@@ -68,7 +67,7 @@
  "icon": "megaphone",
  "idx": 1,
  "links": [],
- "modified": "2024-03-27 13:06:43.861206",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "CRM",
  "name": "Campaign",

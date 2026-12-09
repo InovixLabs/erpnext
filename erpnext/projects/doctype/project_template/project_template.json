@@ -5,7 +5,6 @@
  "creation": "2019-02-18 17:23:11.708371",
  "description": "A set of tasks to start new projects from.",
  "doctype": "DocType",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/project-template",
  "editable_grid": 1,
  "engine": "InnoDB",
  "field_order": [
@@ -37,7 +36,7 @@
  ],
  "icon": "folder",
  "links": [],
- "modified": "2026-10-05 17:03:50.245948",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Projects",
  "name": "Project Template",

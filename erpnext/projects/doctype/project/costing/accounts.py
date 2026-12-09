@@ -147,7 +147,7 @@ class ProjectAccounts:
 
 	@cached_property
 	def ordered(self) -> dict[str, float]:
-		"""Open purchase orders and material requests on each expense account, counted as ERPNext's
+		"""Open purchase orders and material requests on each expense account, counted as ClickNBalance's
 		budget controller counts them (`BudgetValidation.get_ordered_amount` and
 		`get_requested_amount`), for every account at once."""
 		return {account: flt(amount) for account, amount in self.ordered_by_account()}
@@ -277,7 +277,7 @@ class ProjectAccounts:
 	@cached_property
 	def budget_spend(self) -> dict[str, dict[str, float]]:
 		"""Debit less credit on each budgeted account over its Budget's whole period, in all and to
-		the end of this month. ERPNext's ledger check measures an expense this way, so a Budget that
+		the end of this month. ClickNBalance's ledger check measures an expense this way, so a Budget that
 		runs over several fiscal years counts what its earlier years spent."""
 		if not self.budgets:
 			return {}
@@ -327,7 +327,7 @@ class ProjectAccounts:
 
 	@cached_property
 	def budgets(self) -> dict[str, dict]:
-		"""The submitted Budget on each account that applies today, as ERPNext picks the one to check
+		"""The submitted Budget on each account that applies today, as ClickNBalance picks the one to check
 		a new document against, with its distribution by month."""
 		if not self.can_read_budgets:
 			return {}

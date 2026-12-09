@@ -4,7 +4,6 @@
  "creation": "2018-10-15 16:25:41.548432",
  "description": "A meeting to review quality, with its agenda and minutes.",
  "doctype": "DocType",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/quality_meeting",
  "editable_grid": 1,
  "engine": "InnoDB",
  "field_order": [
@@ -51,7 +50,7 @@
  "icon": "users",
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-10-05 16:00:00.000000",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Quality Management",
  "name": "Quality Meeting",

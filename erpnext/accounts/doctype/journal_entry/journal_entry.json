@@ -7,7 +7,6 @@
  "description": "A direct entry in your books, for anything without its own form.",
  "doctype": "DocType",
  "document_type": "Document",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/journal-entry",
  "enable_upload_first_workflow": 1,
  "engine": "InnoDB",
  "field_order": [
@@ -681,7 +680,7 @@
    "table_fieldname": "payment_entries"
   }
  ],
- "modified": "2026-11-15 00:15:49.322062",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Accounts",
  "name": "Journal Entry",

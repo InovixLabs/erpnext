@@ -45,7 +45,7 @@ class TestNegativeBatchReport(ERPNextTestSuite):
 		self.assertFalse([row for row in data if row.get("batch_no") == batch])
 
 	def test_negative_batch_is_flagged(self):
-		# ERPNext blocks a negative batch balance at submission time (across several
+		# ClickNBalance blocks a negative batch balance at submission time (across several
 		# layers), so a genuinely negative batch only exists as corrupt historical
 		# data -- which is exactly what this report is meant to surface. Reproduce
 		# that state directly by forcing the batch's ledger quantity below zero.

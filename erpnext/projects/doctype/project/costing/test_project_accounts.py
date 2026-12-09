@@ -90,7 +90,7 @@ class TestProjectAccounts(ERPNextTestSuite):
 		self.assertIsNone(budget_control(budget_doc(mr="Ignore", po="Ignore", expense="Ignore")))
 
 	def test_status_matches_what_erpnext_enforces(self) -> None:
-		"""ERPNext's budget controller warns on orders past a budget that warns, and refuses the next
+		"""ClickNBalance's budget controller warns on orders past a budget that warns, and refuses the next
 		order once the budget stops: the account reads over, then blocked."""
 		project = self.project_with_budget(budget_amount=4000)
 		self.book(project, invoiced=1000, ordered=[3000, 2000])
@@ -102,7 +102,7 @@ class TestProjectAccounts(ERPNextTestSuite):
 			order_for_project(project, rate=100)
 
 	def test_expense_counts_the_budgets_whole_period(self) -> None:
-		"""ERPNext checks an expense against all the Budget's period has spent, earlier fiscal years
+		"""ClickNBalance checks an expense against all the Budget's period has spent, earlier fiscal years
 		included, and orders against this fiscal year alone. A two-year budget mostly spent last year
 		refuses this year's invoice past it, and reads over once a warning lets one through."""
 		project = make_project({"project_name": f"_Test Two Years {frappe.generate_hash(length=6)}"}).name

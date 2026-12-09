@@ -5,7 +5,6 @@
  "description": "Turns stock items or services into an asset, or one asset into another.",
  "doctype": "DocType",
  "document_type": "Document",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/asset-capitalization",
  "editable_grid": 1,
  "engine": "InnoDB",
  "field_order": [
@@ -299,7 +298,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2026-10-19 16:05:58.000000",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Assets",
  "name": "Asset Capitalization",

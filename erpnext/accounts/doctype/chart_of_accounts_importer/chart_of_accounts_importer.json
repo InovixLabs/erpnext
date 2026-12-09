@@ -5,7 +5,6 @@
  "description": "Bring in your chart of accounts from a spreadsheet.",
  "doctype": "DocType",
  "document_type": "Other",
- "documentation": "https://docs.frappe.io/erpnext/user/manual/en/chart-of-accounts-importer",
  "editable_grid": 1,
  "engine": "InnoDB",
  "field_order": [
@@ -52,7 +51,7 @@
  "in_create": 1,
  "issingle": 1,
  "links": [],
- "modified": "2024-03-27 13:06:44.535780",
+ "modified": "2026-12-09 22:07:49.000000",
  "modified_by": "Administrator",
  "module": "Accounts",
  "name": "Chart of Accounts Importer",
