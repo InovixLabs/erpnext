@@ -1,0 +1,177 @@
+# Reference copy of the compose file the ERP dev server runs (Dokploy project "ClickNBalance ERP",
+# environment dev, compose service "erp"). Dokploy holds the real one: edit it there, then update
+# this copy. Taken from what Dokploy deployed on 2026-12-12, so:
+#  - Dokploy renamed the YAML anchors to &a1 / &a2 and dropped the comments of its source;
+#  - the Traefik labels Dokploy adds to erp-frontend from its Domains tab are left out here.
+# ${SITE_NAME}, ${DB_ROOT_PASSWORD} and ${ADMIN_PASSWORD} come from the service's Environment tab.
+
+x-image: &a1
+  image: clicknbalance-erp:dev
+  restart: unless-stopped
+x-bench: &a2
+  <<: *a1
+  volumes:
+    - sites:/home/frappe/frappe-bench/sites
+    - logs:/home/frappe/frappe-bench/logs
+    - flow-run:/home/frappe/frappe-bench/flow-server
+  depends_on:
+    site:
+      condition: service_completed_successfully
+services:
+  db:
+    image: mariadb:11.8
+    restart: unless-stopped
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+      - --skip-character-set-client-handshake
+      - --innodb-snapshot-isolation=OFF
+    environment:
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+    healthcheck:
+      test:
+        - CMD
+        - healthcheck.sh
+        - --connect
+        - --innodb_initialized
+      start_period: 10s
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    volumes:
+      - db-data:/var/lib/mysql
+    mem_limit: 2g
+    cpus: 2
+  redis-cache:
+    image: redis:7-alpine
+    restart: unless-stopped
+    mem_limit: 512m
+    cpus: 0.5
+  redis-queue:
+    image: redis:7-alpine
+    restart: unless-stopped
+    volumes:
+      - redis-queue-data:/data
+    mem_limit: 512m
+    cpus: 0.5
+  configurator:
+    <<: *a1
+    build:
+      context: ../files
+      dockerfile: Dockerfile
+    restart: no
+    entrypoint:
+      - bash
+      - -c
+    command:
+      - |
+        ls -1 apps > sites/apps.txt; bench set-config -g db_host db; bench set-config -gp db_port 3306; bench set-config -g redis_cache "redis://redis-cache:6379"; bench set-config -g redis_queue "redis://redis-queue:6379"; bench set-config -g redis_socketio "redis://redis-queue:6379"; bench set-config -gp socketio_port 9000; bench set-config -g chromium_path /usr/lib/chromium/chromium-headless-shell; bench set-config -g mail_server mail-relay; bench set-config -gp mail_port 587; bench set-config -g auto_email_id notifications@mail.inovixlabs.com; bench set-config -g email_sender_name ClickNBalance; bench set-config -gp always_use_account_email_id_as_sender 1; bench set-config -gp disable_mail_smtp_authentication 1; bench set-config -g flow_server_manager supervisor; bench set-config -g flow_server_url http://erp-backend:8000;
+    volumes:
+      - sites:/home/frappe/frappe-bench/sites
+      - logs:/home/frappe/frappe-bench/logs
+    depends_on:
+      db:
+        condition: service_healthy
+      redis-cache:
+        condition: service_started
+      redis-queue:
+        condition: service_started
+  site:
+    <<: *a1
+    restart: no
+    entrypoint:
+      - bash
+      - -c
+    command:
+      - |
+        set -e; if [ -f "sites/$$SITE_NAME/site_config.json" ]; then
+          bench --site "$$SITE_NAME" migrate;
+        else
+          bench new-site --mariadb-user-host-login-scope='%' --admin-password="$$ADMIN_PASSWORD" --db-root-username=root --db-root-password="$$DB_ROOT_PASSWORD" --install-app erpnext --set-default "$$SITE_NAME";
+        fi
+    environment:
+      SITE_NAME: ${SITE_NAME}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+      DB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+    volumes:
+      - sites:/home/frappe/frappe-bench/sites
+      - logs:/home/frappe/frappe-bench/logs
+    depends_on:
+      configurator:
+        condition: service_completed_successfully
+  erp-backend:
+    <<: *a2
+    environment:
+      GUNICORN_WORKERS: 2
+      GUNICORN_THREADS: 4
+      GUNICORN_TIMEOUT: 120
+      FORWARDED_ALLOW_IPS: "*"
+    mem_limit: 3g
+    cpus: 2
+  erp-websocket:
+    <<: *a2
+    command:
+      - node
+      - /home/frappe/frappe-bench/apps/frappe/socketio.js
+    mem_limit: 512m
+    cpus: 0.5
+  queue-short:
+    <<: *a2
+    command: bench worker --queue short,default
+    mem_limit: 2g
+    cpus: 1
+  queue-long:
+    <<: *a2
+    command: bench worker --queue long,default,short
+    mem_limit: 2g
+    cpus: 1
+  scheduler:
+    <<: *a2
+    command: bench schedule
+    mem_limit: 1g
+    cpus: 0.5
+  flow-server:
+    <<: *a2
+    command:
+      - bench
+      - flow-server
+      - serve
+    environment:
+      FLOW_SERVER_MANAGER: supervisor
+    mem_limit: 1g
+    cpus: 1
+  erp-frontend:
+    <<: *a1
+    command:
+      - nginx-entrypoint.sh
+    stop_signal: SIGQUIT
+    stop_grace_period: 10s
+    environment:
+      BACKEND: erp-backend:8000
+      SOCKETIO: erp-websocket:9000
+      FRAPPE_SITE_NAME_HEADER: ${SITE_NAME}
+      TRUST_UPSTREAM_FORWARDED_PROTO: on
+      UPSTREAM_REAL_IP_ADDRESS: 10.0.0.0/8
+      UPSTREAM_REAL_IP_HEADER: X-Forwarded-For
+      UPSTREAM_REAL_IP_RECURSIVE: off
+      PROXY_READ_TIMEOUT: 120
+      CLIENT_MAX_BODY_SIZE: 50m
+    volumes:
+      - sites:/home/frappe/frappe-bench/sites
+    depends_on:
+      - erp-backend
+      - erp-websocket
+    mem_limit: 512m
+    cpus: 1
+    networks:
+      - dokploy-network
+      - default
+volumes:
+  db-data: null
+  redis-queue-data: null
+  sites: null
+  logs: null
+  flow-run: null
+networks:
+  dokploy-network:
+    external: true
