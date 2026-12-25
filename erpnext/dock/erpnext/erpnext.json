@@ -8,34 +8,26 @@
   {
    "added": 0,
    "hidden": 0,
-   "icon": "sliders-soft",
-   "link_to": "Setup",
+   "icon": "house",
+   "link_to": "Home",
    "link_type": "Sidebar",
-   "title": "Setup"
-  },
-  {
-   "added": 0,
-   "hidden": 0,
-   "icon": "calculator-soft",
-   "link_to": "Accounts",
-   "link_type": "Sidebar",
-   "title": "Accounts"
+   "title": "Home"
   },
   {
    "added": 0,
    "hidden": 0,
    "icon": "storefront-soft",
-   "link_to": "Selling",
+   "link_to": "Sales",
    "link_type": "Sidebar",
-   "title": "Selling"
+   "title": "Sales"
   },
   {
    "added": 0,
    "hidden": 0,
    "icon": "shopping-cart-soft",
-   "link_to": "Buying",
+   "link_to": "Purchases",
    "link_type": "Sidebar",
-   "title": "Buying"
+   "title": "Purchases"
   },
   {
    "added": 0,
@@ -48,10 +40,34 @@
   {
    "added": 0,
    "hidden": 0,
+   "icon": "calculator-soft",
+   "link_to": "Accounts",
+   "link_type": "Sidebar",
+   "title": "Accounts"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
    "icon": "factory-soft",
    "link_to": "Manufacturing",
    "link_type": "Sidebar",
    "title": "Manufacturing"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "briefcase-soft",
+   "link_to": "Employees",
+   "link_type": "Sidebar",
+   "title": "Employees"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "wallet-soft",
+   "link_to": "Payroll",
+   "link_type": "Sidebar",
+   "title": "Payroll"
   },
   {
    "added": 0,
@@ -72,22 +88,6 @@
   {
    "added": 0,
    "hidden": 0,
-   "icon": "quality-seal-soft",
-   "link_to": "Quality",
-   "link_type": "Sidebar",
-   "title": "Quality"
-  },
-  {
-   "added": 0,
-   "hidden": 1,
-   "icon": "handshake-soft",
-   "link_to": "CRM",
-   "link_type": "Sidebar",
-   "title": "CRM"
-  },
-  {
-   "added": 0,
-   "hidden": 1,
    "icon": "headset-soft",
    "link_to": "Support",
    "link_type": "Sidebar",
@@ -96,13 +96,13 @@
   {
    "added": 0,
    "hidden": 0,
-   "icon": "portal-user-soft",
-   "link_to": "Portal",
+   "icon": "sliders-soft",
+   "link_to": "Settings",
    "link_type": "Sidebar",
-   "title": "Portal"
+   "title": "Settings"
   }
  ],
- "modified": "2026-10-08 19:00:00.000000",
+ "modified": "2026-12-25 16:00:00.000000",
  "modified_by": "Administrator",
  "name": "erpnext",
  "owner": "Administrator",

@@ -1,0 +1,638 @@
+{
+ "VAT Registration Status": [
+  {
+   "status_name": "VAT Registered",
+   "requires_bin": 1,
+   "is_registered": 1,
+   "description": "Charges VAT and issues Mushak 6.3"
+  },
+  {
+   "status_name": "Turnover Tax",
+   "requires_bin": 1,
+   "is_registered": 0,
+   "description": "Enlisted for turnover tax"
+  },
+  {
+   "status_name": "Unregistered",
+   "requires_bin": 0,
+   "is_registered": 0
+  },
+  {
+   "status_name": "Exempt",
+   "requires_bin": 0,
+   "is_registered": 0
+  },
+  {
+   "status_name": "Foreign Supplier",
+   "requires_bin": 0,
+   "is_registered": 0
+  }
+ ],
+ "Tax Document Type": [
+  {
+   "document_type": "BIN Certificate (Mushak 2.3)",
+   "has_expiry": 0
+  },
+  {
+   "document_type": "TIN Certificate",
+   "has_expiry": 0,
+   "is_required": 1
+  },
+  {
+   "document_type": "PSR / Acknowledgement Slip",
+   "has_expiry": 1
+  },
+  {
+   "document_type": "Trade Licence",
+   "has_expiry": 1
+  },
+  {
+   "document_type": "Tax Exemption Certificate",
+   "has_expiry": 1
+  }
+ ],
+ "VDS Service": [
+  {
+   "service_name": "Construction Firm",
+   "service_code": "S004.00",
+   "skip_when_mushak_63": 0,
+   "rates": [
+    {
+     "from_date": "2026-07-01",
+     "rate": 10
+    }
+   ],
+   "notes": "One guide lists 7.5%. Starting rate from published 2026-27 guides. Confirm it with your tax adviser."
+  },
+  {
+   "service_name": "Procurement Provider",
+   "service_code": "S037.00",
+   "skip_when_mushak_63": 0,
+   "rates": [
+    {
+     "from_date": "2026-07-01",
+     "rate": 10
+    }
+   ],
+   "notes": "One guide lists 7.5%. Starting rate from published 2026-27 guides. Confirm it with your tax adviser."
+  },
+  {
+   "service_name": "Motor Garage and Workshop",
+   "service_code": "",
+   "skip_when_mushak_63": 0,
+   "rates": [
+    {
+     "from_date": "2026-07-01",
+     "rate": 10
+    }
+   ],
+   "notes": "Starting rate from published 2026-27 guides. Confirm it with your tax adviser."
+  },
+  {
+   "service_name": "Furniture",
+   "service_code": "S024.00",
+   "skip_when_mushak_63": 0,
+   "rates": [
+    {
+     "from_date": "2026-07-01",
+     "rate": 7.5
+    }
+   ],
+   "notes": "Starting rate from published 2026-27 guides. Confirm it with your tax adviser."
+  },
+  {
+   "service_name": "Space and Establishment Rent",
+   "service_code": "S074.00",
+   "skip_when_mushak_63": 0,
+   "rates": [
+    {
+     "from_date": "2026-07-01",
+     "rate": 15
+    }
+   ],
+   "notes": "Usually paid by the tenant. Starting rate from published 2026-27 guides. Confirm it with your tax adviser."
+  },
+  {
+   "service_name": "Consultancy and Supervisory Firm",
+   "service_code": "",
+   "skip_when_mushak_63": 0,
+   "rates": [
+    {
+     "from_date": "2026-07-01",
+     "rate": 15
+    }
+   ],
+   "notes": "Starting rate from published 2026-27 guides. Confirm it with your tax adviser."
+  },
+  {
+   "service_name": "Audit and Accounting Firm",
+   "service_code": "",
+   "skip_when_mushak_63": 0,
+   "rates": [
+    {
+     "from_date": "2026-07-01",
+     "rate": 15
+    }
+   ],
+   "notes": "Starting rate from published 2026-27 guides. Confirm it with your tax adviser."
+  },
+  {
+   "service_name": "Legal Adviser",
+   "service_code": "",
+   "skip_when_mushak_63": 0,
+   "rates": [
+    {
+     "from_date": "2026-07-01",
+     "rate": 15
+    }
+   ],
+   "notes": "Starting rate from published 2026-27 guides. Confirm it with your tax adviser."
+  },
+  {
+   "service_name": "Security Service",
+   "service_code": "",
+   "skip_when_mushak_63": 0,
+   "rates": [
+    {
+     "from_date": "2026-07-01",
+     "rate": 15
+    }
+   ],
+   "notes": "Starting rate from published 2026-27 guides. Confirm it with your tax adviser."
+  },
+  {
+   "service_name": "Manpower Supply",
+   "service_code": "",
+   "skip_when_mushak_63": 0,
+   "rates": [
+    {
+     "from_date": "2026-07-01",
+     "rate": 15
+    }
+   ],
+   "notes": "Starting rate from published 2026-27 guides. Confirm it with your tax adviser."
+  },
+  {
+   "service_name": "Courier and Express Mail",
+   "service_code": "",
+   "skip_when_mushak_63": 0,
+   "rates": [
+    {
+     "from_date": "2026-07-01",
+     "rate": 15
+    }
+   ],
+   "notes": "Starting rate from published 2026-27 guides. Confirm it with your tax adviser."
+  },
+  {
+   "service_name": "Advertising Agency",
+   "service_code": "",
+   "skip_when_mushak_63": 0,
+   "rates": [
+    {
+     "from_date": "2026-07-01",
+     "rate": 15
+    }
+   ],
+   "notes": "Starting rate from published 2026-27 guides. Confirm it with your tax adviser."
+  },
+  {
+   "service_name": "Online Advertisement",
+   "service_code": "S007.20",
+   "skip_when_mushak_63": 0,
+   "rates": [
+    {
+     "from_date": "2026-07-01",
+     "rate": 5
+    }
+   ],
+   "notes": "Starting rate from published 2026-27 guides. Confirm it with your tax adviser."
+  },
+  {
+   "service_name": "Event Management",
+   "service_code": "",
+   "skip_when_mushak_63": 0,
+   "rates": [
+    {
+     "from_date": "2026-07-01",
+     "rate": 15
+    }
+   ],
+   "notes": "Starting rate from published 2026-27 guides. Confirm it with your tax adviser."
+  },
+  {
+   "service_name": "Engineering Firm",
+   "service_code": "",
+   "skip_when_mushak_63": 0,
+   "rates": [
+    {
+     "from_date": "2026-07-01",
+     "rate": 15
+    }
+   ],
+   "notes": "Starting rate from published 2026-27 guides. Confirm it with your tax adviser."
+  },
+  {
+   "service_name": "IT Enabled Services",
+   "service_code": "",
+   "skip_when_mushak_63": 0,
+   "rates": [
+    {
+     "from_date": "2026-07-01",
+     "rate": 5
+    }
+   ],
+   "notes": "Starting rate from published 2026-27 guides. Confirm it with your tax adviser."
+  },
+  {
+   "service_name": "Transport of Petroleum Products",
+   "service_code": "",
+   "skip_when_mushak_63": 0,
+   "rates": [
+    {
+     "from_date": "2026-07-01",
+     "rate": 5
+    }
+   ],
+   "notes": "Starting rate from published 2026-27 guides. Confirm it with your tax adviser."
+  },
+  {
+   "service_name": "Goods from a Manufacturer",
+   "service_code": "",
+   "skip_when_mushak_63": 1,
+   "rates": [
+    {
+     "from_date": "2026-07-01",
+     "rate": 10
+    }
+   ],
+   "notes": "No VDS when the manufacturer gives a Mushak 6.3 invoice. The rate used without one starts equal to Procurement Provider. Confirm it with your tax adviser."
+  }
+ ],
+ "Business Tax Profile": [
+  {
+   "profile_name": "Trading",
+   "chart_of_accounts": "Bangladesh - Trading (with account codes)",
+   "description": "Edit the list, then use Add Missing Templates in Bangladesh Tax Settings.",
+   "templates": [
+    {
+     "template_for": "Sales",
+     "title": "Sales VAT 15%",
+     "vat_rate": 15,
+     "treatment": "Claimable",
+     "is_default": 1
+    },
+    {
+     "template_for": "Sales",
+     "title": "Sales VAT 5% (trade)",
+     "vat_rate": 5,
+     "treatment": "Claimable",
+     "is_default": 0
+    },
+    {
+     "template_for": "Sales",
+     "title": "Export - zero rated",
+     "vat_rate": 0,
+     "treatment": "Claimable",
+     "is_default": 0
+    },
+    {
+     "template_for": "Purchase",
+     "title": "Purchase VAT 15% - claimable",
+     "vat_rate": 15,
+     "treatment": "Claimable",
+     "is_default": 1
+    },
+    {
+     "template_for": "Purchase",
+     "title": "Purchase VAT 15% - not claimable",
+     "vat_rate": 15,
+     "treatment": "Not Claimable",
+     "is_default": 0
+    },
+    {
+     "template_for": "Purchase",
+     "title": "Purchase VAT 10% - not claimable",
+     "vat_rate": 10,
+     "treatment": "Not Claimable",
+     "is_default": 0
+    },
+    {
+     "template_for": "Purchase",
+     "title": "Purchase VAT 7.5% - not claimable",
+     "vat_rate": 7.5,
+     "treatment": "Not Claimable",
+     "is_default": 0
+    },
+    {
+     "template_for": "Purchase",
+     "title": "Purchase VAT 5% - not claimable",
+     "vat_rate": 5,
+     "treatment": "Not Claimable",
+     "is_default": 0
+    }
+   ]
+  },
+  {
+   "profile_name": "Manufacturing",
+   "chart_of_accounts": "Bangladesh - Manufacturing (with account codes)",
+   "description": "Edit the list, then use Add Missing Templates in Bangladesh Tax Settings.",
+   "templates": [
+    {
+     "template_for": "Sales",
+     "title": "Sales VAT 15%",
+     "vat_rate": 15,
+     "treatment": "Claimable",
+     "is_default": 1
+    },
+    {
+     "template_for": "Sales",
+     "title": "Sales VAT 7.5%",
+     "vat_rate": 7.5,
+     "treatment": "Claimable",
+     "is_default": 0
+    },
+    {
+     "template_for": "Sales",
+     "title": "Sales VAT 5%",
+     "vat_rate": 5,
+     "treatment": "Claimable",
+     "is_default": 0
+    },
+    {
+     "template_for": "Sales",
+     "title": "Export - zero rated",
+     "vat_rate": 0,
+     "treatment": "Claimable",
+     "is_default": 0
+    },
+    {
+     "template_for": "Purchase",
+     "title": "Purchase VAT 15% - claimable",
+     "vat_rate": 15,
+     "treatment": "Claimable",
+     "is_default": 1
+    },
+    {
+     "template_for": "Purchase",
+     "title": "Purchase VAT 15% - not claimable",
+     "vat_rate": 15,
+     "treatment": "Not Claimable",
+     "is_default": 0
+    },
+    {
+     "template_for": "Purchase",
+     "title": "Purchase VAT 10% - not claimable",
+     "vat_rate": 10,
+     "treatment": "Not Claimable",
+     "is_default": 0
+    },
+    {
+     "template_for": "Purchase",
+     "title": "Purchase VAT 7.5% - not claimable",
+     "vat_rate": 7.5,
+     "treatment": "Not Claimable",
+     "is_default": 0
+    },
+    {
+     "template_for": "Purchase",
+     "title": "Purchase VAT 5% - not claimable",
+     "vat_rate": 5,
+     "treatment": "Not Claimable",
+     "is_default": 0
+    }
+   ]
+  },
+  {
+   "profile_name": "Service",
+   "chart_of_accounts": "Bangladesh - Service (with account codes)",
+   "description": "Edit the list, then use Add Missing Templates in Bangladesh Tax Settings.",
+   "templates": [
+    {
+     "template_for": "Sales",
+     "title": "Sales VAT 15%",
+     "vat_rate": 15,
+     "treatment": "Claimable",
+     "is_default": 1
+    },
+    {
+     "template_for": "Sales",
+     "title": "Service VAT 10%",
+     "vat_rate": 10,
+     "treatment": "Claimable",
+     "is_default": 0
+    },
+    {
+     "template_for": "Sales",
+     "title": "Service VAT 7.5%",
+     "vat_rate": 7.5,
+     "treatment": "Claimable",
+     "is_default": 0
+    },
+    {
+     "template_for": "Sales",
+     "title": "Service VAT 5%",
+     "vat_rate": 5,
+     "treatment": "Claimable",
+     "is_default": 0
+    },
+    {
+     "template_for": "Sales",
+     "title": "Export - zero rated",
+     "vat_rate": 0,
+     "treatment": "Claimable",
+     "is_default": 0
+    },
+    {
+     "template_for": "Purchase",
+     "title": "Purchase VAT 15% - claimable",
+     "vat_rate": 15,
+     "treatment": "Claimable",
+     "is_default": 1
+    },
+    {
+     "template_for": "Purchase",
+     "title": "Purchase VAT 15% - not claimable",
+     "vat_rate": 15,
+     "treatment": "Not Claimable",
+     "is_default": 0
+    },
+    {
+     "template_for": "Purchase",
+     "title": "Purchase VAT 10% - not claimable",
+     "vat_rate": 10,
+     "treatment": "Not Claimable",
+     "is_default": 0
+    },
+    {
+     "template_for": "Purchase",
+     "title": "Purchase VAT 7.5% - not claimable",
+     "vat_rate": 7.5,
+     "treatment": "Not Claimable",
+     "is_default": 0
+    },
+    {
+     "template_for": "Purchase",
+     "title": "Purchase VAT 5% - not claimable",
+     "vat_rate": 5,
+     "treatment": "Not Claimable",
+     "is_default": 0
+    }
+   ]
+  },
+  {
+   "profile_name": "Importer",
+   "chart_of_accounts": "",
+   "description": "Edit the list, then use Add Missing Templates in Bangladesh Tax Settings.",
+   "templates": [
+    {
+     "template_for": "Sales",
+     "title": "Sales VAT 15%",
+     "vat_rate": 15,
+     "treatment": "Claimable",
+     "is_default": 1
+    },
+    {
+     "template_for": "Sales",
+     "title": "Sales VAT 5% (trade)",
+     "vat_rate": 5,
+     "treatment": "Claimable",
+     "is_default": 0
+    },
+    {
+     "template_for": "Purchase",
+     "title": "Purchase VAT 15% - claimable",
+     "vat_rate": 15,
+     "treatment": "Claimable",
+     "is_default": 1
+    },
+    {
+     "template_for": "Purchase",
+     "title": "Purchase VAT 15% - not claimable",
+     "vat_rate": 15,
+     "treatment": "Not Claimable",
+     "is_default": 0
+    },
+    {
+     "template_for": "Purchase",
+     "title": "Purchase VAT 10% - not claimable",
+     "vat_rate": 10,
+     "treatment": "Not Claimable",
+     "is_default": 0
+    },
+    {
+     "template_for": "Purchase",
+     "title": "Purchase VAT 7.5% - not claimable",
+     "vat_rate": 7.5,
+     "treatment": "Not Claimable",
+     "is_default": 0
+    },
+    {
+     "template_for": "Purchase",
+     "title": "Purchase VAT 5% - not claimable",
+     "vat_rate": 5,
+     "treatment": "Not Claimable",
+     "is_default": 0
+    }
+   ]
+  },
+  {
+   "profile_name": "Exporter",
+   "chart_of_accounts": "",
+   "description": "Edit the list, then use Add Missing Templates in Bangladesh Tax Settings.",
+   "templates": [
+    {
+     "template_for": "Sales",
+     "title": "Export - zero rated",
+     "vat_rate": 0,
+     "treatment": "Claimable",
+     "is_default": 1
+    },
+    {
+     "template_for": "Sales",
+     "title": "Sales VAT 15%",
+     "vat_rate": 15,
+     "treatment": "Claimable",
+     "is_default": 0
+    },
+    {
+     "template_for": "Purchase",
+     "title": "Purchase VAT 15% - claimable",
+     "vat_rate": 15,
+     "treatment": "Claimable",
+     "is_default": 1
+    },
+    {
+     "template_for": "Purchase",
+     "title": "Purchase VAT 15% - not claimable",
+     "vat_rate": 15,
+     "treatment": "Not Claimable",
+     "is_default": 0
+    },
+    {
+     "template_for": "Purchase",
+     "title": "Purchase VAT 10% - not claimable",
+     "vat_rate": 10,
+     "treatment": "Not Claimable",
+     "is_default": 0
+    },
+    {
+     "template_for": "Purchase",
+     "title": "Purchase VAT 7.5% - not claimable",
+     "vat_rate": 7.5,
+     "treatment": "Not Claimable",
+     "is_default": 0
+    },
+    {
+     "template_for": "Purchase",
+     "title": "Purchase VAT 5% - not claimable",
+     "vat_rate": 5,
+     "treatment": "Not Claimable",
+     "is_default": 0
+    }
+   ]
+  },
+  {
+   "profile_name": "Turnover Tax",
+   "chart_of_accounts": "",
+   "description": "Edit the list, then use Add Missing Templates in Bangladesh Tax Settings.",
+   "templates": [
+    {
+     "template_for": "Sales",
+     "title": "Turnover tax invoice - no VAT",
+     "vat_rate": 0,
+     "treatment": "Claimable",
+     "is_default": 1
+    },
+    {
+     "template_for": "Purchase",
+     "title": "Purchase VAT 15% - not claimable",
+     "vat_rate": 15,
+     "treatment": "Not Claimable",
+     "is_default": 1
+    },
+    {
+     "template_for": "Purchase",
+     "title": "Purchase VAT 10% - not claimable",
+     "vat_rate": 10,
+     "treatment": "Not Claimable",
+     "is_default": 0
+    },
+    {
+     "template_for": "Purchase",
+     "title": "Purchase VAT 7.5% - not claimable",
+     "vat_rate": 7.5,
+     "treatment": "Not Claimable",
+     "is_default": 0
+    },
+    {
+     "template_for": "Purchase",
+     "title": "Purchase VAT 5% - not claimable",
+     "vat_rate": 5,
+     "treatment": "Not Claimable",
+     "is_default": 0
+    }
+   ]
+  }
+ ]
+}

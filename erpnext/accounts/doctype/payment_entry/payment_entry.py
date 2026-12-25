@@ -733,14 +733,7 @@ class PaymentEntry(AccountsController):
 			):
 				continue
 
-			ref_details = get_reference_details(
-				d.reference_doctype,
-				d.reference_name,
-				self.party_account_currency,
-				self.party_type,
-				self.party,
-				party_account=self.party_account,
-			)
+			ref_details = self.get_reference_details(d)
 
 			# Only update exchange rate when the reference is Journal Entry
 			if (
@@ -766,6 +759,16 @@ class PaymentEntry(AccountsController):
 				d.db_set(values)
 			else:
 				d.update(values)
+
+	def get_reference_details(self, reference):
+		return get_reference_details(
+			reference.reference_doctype,
+			reference.reference_name,
+			self.party_account_currency,
+			self.party_type,
+			self.party,
+			party_account=self.party_account,
+		)
 
 	def validate_payment_type(self):
 		if self.payment_type not in ("Receive", "Pay", "Internal Transfer"):

@@ -15,12 +15,7 @@ frappe.setup.on("before_load", function () {
 		return;
 	}
 
-	let slides = erpnext.setup.slides_settings;
-	// HR trials get the HRMS persona step instead
-	if (frappe.boot.hr_only_setup) {
-		slides = slides.filter((slide) => slide.name !== "persona");
-	}
-	slides.map(frappe.setup.add_slide);
+	erpnext.setup.slides_settings.map(frappe.setup.add_slide);
 });
 
 erpnext.setup.slides_settings = [
@@ -146,6 +141,13 @@ erpnext.setup.slides_settings = [
 			},
 			{ fieldname: "view_coa", label: __("View Chart of Accounts"), fieldtype: "Button" },
 			{ fieldname: "fy_start_date", label: __("Financial Year Begins On"), fieldtype: "Date", reqd: 1 },
+			{
+				fieldname: "standard_working_hours",
+				label: __("Working Hours in a Day"),
+				fieldtype: "Float",
+				default: 8,
+				description: __("Used in timesheet and project reports. You can change it in HR Settings."),
+			},
 			// end date should be hidden (auto calculated)
 			{ fieldname: "fy_end_date", label: __("End Date"), fieldtype: "Date", reqd: 1, hidden: 1 },
 		],

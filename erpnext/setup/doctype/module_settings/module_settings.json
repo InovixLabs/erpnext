@@ -1,0 +1,207 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "creation": "2026-12-25 17:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "help",
+  "sections",
+  "sales",
+  "purchases",
+  "stock",
+  "accounts",
+  "manufacturing",
+  "sections_column",
+  "employees",
+  "payroll",
+  "projects",
+  "assets",
+  "support",
+  "parts",
+  "crm",
+  "point_of_sale",
+  "subcontracting",
+  "quality",
+  "parts_column",
+  "expenses",
+  "hiring",
+  "performance",
+  "training"
+ ],
+ "fields": [
+  {
+   "fieldname": "help",
+   "fieldtype": "HTML",
+   "options": "<p>Switch off the modules your company does not use. They disappear from the menu and the search bar for everyone, and come back when you switch them on again.</p><p class=\"text-muted\">Nothing is deleted. Switching a module off does not block access: people who have permission can still open its screens by their address. To block access, change the roles of the user.</p>"
+  },
+  {
+   "fieldname": "sections",
+   "fieldtype": "Section Break",
+   "label": "Sections of the Menu"
+  },
+  {
+   "default": "1",
+   "fieldname": "sales",
+   "fieldtype": "Check",
+   "label": "Sales"
+  },
+  {
+   "default": "1",
+   "fieldname": "purchases",
+   "fieldtype": "Check",
+   "label": "Purchases"
+  },
+  {
+   "default": "1",
+   "fieldname": "stock",
+   "fieldtype": "Check",
+   "label": "Stock"
+  },
+  {
+   "default": "1",
+   "fieldname": "accounts",
+   "fieldtype": "Check",
+   "label": "Accounts"
+  },
+  {
+   "default": "1",
+   "fieldname": "manufacturing",
+   "fieldtype": "Check",
+   "label": "Manufacturing"
+  },
+  {
+   "fieldname": "sections_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "employees",
+   "fieldtype": "Check",
+   "label": "Employees"
+  },
+  {
+   "default": "1",
+   "fieldname": "payroll",
+   "fieldtype": "Check",
+   "label": "Payroll"
+  },
+  {
+   "default": "1",
+   "fieldname": "projects",
+   "fieldtype": "Check",
+   "label": "Projects"
+  },
+  {
+   "default": "1",
+   "fieldname": "assets",
+   "fieldtype": "Check",
+   "label": "Assets"
+  },
+  {
+   "default": "1",
+   "fieldname": "support",
+   "fieldtype": "Check",
+   "label": "Support"
+  },
+  {
+   "description": "A part is hidden with its section.",
+   "fieldname": "parts",
+   "fieldtype": "Section Break",
+   "label": "Parts of a Section"
+  },
+  {
+   "default": "1",
+   "description": "Leads, opportunities, campaigns and their reports, inside Sales",
+   "fieldname": "crm",
+   "fieldtype": "Check",
+   "label": "CRM (Leads)",
+   "read_only_depends_on": "eval:!doc.sales"
+  },
+  {
+   "default": "1",
+   "description": "The shop counter screen, inside Sales",
+   "fieldname": "point_of_sale",
+   "fieldtype": "Check",
+   "label": "Point of Sale",
+   "read_only_depends_on": "eval:!doc.sales"
+  },
+  {
+   "default": "1",
+   "description": "Inside Manufacturing",
+   "fieldname": "subcontracting",
+   "fieldtype": "Check",
+   "label": "Subcontracting",
+   "read_only_depends_on": "eval:!doc.manufacturing"
+  },
+  {
+   "default": "1",
+   "description": "Quality goals and reviews, inside Manufacturing. Quality Inspection stays in Stock.",
+   "fieldname": "quality",
+   "fieldtype": "Check",
+   "label": "Quality",
+   "read_only_depends_on": "eval:!doc.manufacturing"
+  },
+  {
+   "fieldname": "parts_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "description": "Inside Employees",
+   "fieldname": "expenses",
+   "fieldtype": "Check",
+   "label": "Expenses & Travel",
+   "read_only_depends_on": "eval:!doc.employees"
+  },
+  {
+   "default": "1",
+   "description": "Inside Employees",
+   "fieldname": "hiring",
+   "fieldtype": "Check",
+   "label": "Hiring",
+   "read_only_depends_on": "eval:!doc.employees"
+  },
+  {
+   "default": "1",
+   "description": "Inside Employees",
+   "fieldname": "performance",
+   "fieldtype": "Check",
+   "label": "Performance",
+   "read_only_depends_on": "eval:!doc.employees"
+  },
+  {
+   "default": "1",
+   "description": "Inside Employees",
+   "fieldname": "training",
+   "fieldtype": "Check",
+   "label": "Training",
+   "read_only_depends_on": "eval:!doc.employees"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-12-25 17:30:00.000000",
+ "modified_by": "Administrator",
+ "module": "Setup",
+ "name": "Module Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

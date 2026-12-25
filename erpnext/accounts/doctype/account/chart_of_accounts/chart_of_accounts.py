@@ -157,7 +157,8 @@ def get_charts_for_country(country: str, with_standard: bool = False):
 			if not os.path.exists(path):
 				continue
 
-			for fname in os.listdir(path):
+			# sorted, so the chart offered first is the same on every server
+			for fname in sorted(os.listdir(path)):
 				fname = frappe.as_unicode(fname)
 				if (fname.startswith(country_code) or fname.startswith(country)) and fname.endswith(".json"):
 					# nosemgrep: frappe-semgrep-rules.rules.security.frappe-security-file-traversal -- path is inside the app

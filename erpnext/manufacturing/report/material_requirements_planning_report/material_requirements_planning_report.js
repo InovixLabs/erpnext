@@ -131,6 +131,7 @@ frappe.query_reports["Material Requirements Planning Report"] = {
 	},
 
 	onload(report) {
+		set_latest_mps(report);
 		report.page.add_inner_button(__("Make Purchase / Work Order"), () => {
 			const indexes = frappe.query_report.datatable.rowmanager.getCheckedRows();
 			const selected_rows = indexes
@@ -149,6 +150,24 @@ frappe.query_reports["Material Requirements Planning Report"] = {
 		});
 	},
 };
+
+// Opens the report on the latest Master Production Schedule and the warehouse it plans for.
+async function set_latest_mps(report) {
+	if (report.get_filter_value("mps")) return;
+
+	const [mps] = await frappe.db.get_list("Master Production Schedule", {
+		filters: { company: report.get_filter_value("company"), docstatus: ["<", 2] },
+		fields: ["name", "parent_warehouse"],
+		order_by: "creation desc",
+		limit: 1,
+	});
+	if (!mps || report.get_filter_value("mps")) return;
+
+	if (mps.parent_warehouse && !report.get_filter_value("warehouse")?.length) {
+		await report.set_filter_value("warehouse", [mps.parent_warehouse]);
+	}
+	report.set_filter_value("mps", mps.name);
+}
 
 function items_missing_bom(selected_rows) {
 	const seen = new Set();

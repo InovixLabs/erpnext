@@ -55,7 +55,7 @@ def get_columns() -> list[dict]:
 			"width": 220,
 		},
 		{
-			"label": _("Vendor Invoice"),
+			"label": _("Supplier Invoice"),
 			"fieldname": "vendor_invoice",
 			"fieldtype": "Link",
 			"options": "Purchase Invoice",

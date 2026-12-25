@@ -35,8 +35,9 @@ const BankReconciliation = () => {
                             <Breadcrumb>
                                 <BreadcrumbList>
                                     <BreadcrumbItem>
-                                        <a href="/desk" className="text-ink-gray-7">
+                                        <a href="/desk/accounts" className="flex items-center gap-1 text-ink-gray-7">
                                             <HomeIcon size={16} />
+                                            {_("Accounts")}
                                         </a>
                                     </BreadcrumbItem>
                                     <BreadcrumbSeparator />

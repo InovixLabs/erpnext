@@ -2313,7 +2313,7 @@ frappe.ui.form.on("Payment Entry Reference", {
 		var row = locals[cdt][cdn];
 		if (row.reference_name && row.reference_doctype) {
 			return frappe.call({
-				method: "erpnext.accounts.doctype.payment_entry.payment_entry.get_reference_details",
+				method: "erpnext.hr_core.overrides.employee_payment_entry.get_payment_reference_details",
 				args: {
 					reference_doctype: row.reference_doctype,
 					reference_name: row.reference_name,

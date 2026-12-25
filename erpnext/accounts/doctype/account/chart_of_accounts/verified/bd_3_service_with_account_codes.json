@@ -1,0 +1,585 @@
+{
+ "country_code": "bd",
+ "name": "Bangladesh - Service (with account codes)",
+ "tree": {
+  "Assets": {
+   "account_number": "1000",
+   "root_type": "Asset",
+   "Current Assets": {
+    "account_number": "1100",
+    "Cash In Hand": {
+     "account_number": "1110",
+     "account_type": "Cash",
+     "account_category": "Cash and Cash Equivalents",
+     "Cash": {
+      "account_number": "1111",
+      "account_type": "Cash",
+      "account_category": "Cash and Cash Equivalents"
+     },
+     "Petty Cash": {
+      "account_number": "1112",
+      "account_type": "Cash",
+      "account_category": "Cash and Cash Equivalents"
+     }
+    },
+    "Bank Accounts": {
+     "account_number": "1120",
+     "account_type": "Bank",
+     "account_category": "Cash and Cash Equivalents",
+     "Main Bank Account": {
+      "account_number": "1121",
+      "account_type": "Bank",
+      "account_category": "Cash and Cash Equivalents"
+     }
+    },
+    "Mobile Financial Services": {
+     "account_number": "1130",
+     "account_category": "Cash and Cash Equivalents",
+     "bKash": {
+      "account_number": "1131",
+      "account_type": "Bank",
+      "account_category": "Cash and Cash Equivalents"
+     },
+     "Nagad": {
+      "account_number": "1132",
+      "account_type": "Bank",
+      "account_category": "Cash and Cash Equivalents"
+     }
+    },
+    "Accounts Receivable": {
+     "account_number": "1200",
+     "Debtors": {
+      "account_number": "1210",
+      "account_type": "Receivable",
+      "account_category": "Trade Receivables"
+     }
+    },
+    "Tax Assets": {
+     "account_number": "1300",
+     "account_category": "Other Current Assets",
+     "Input VAT": {
+      "account_number": "1310",
+      "account_type": "Tax",
+      "account_category": "Other Current Assets"
+     },
+     "VDS Receivable": {
+      "account_number": "1320",
+      "account_type": "Tax",
+      "account_category": "Other Current Assets"
+     },
+     "Advance Income Tax": {
+      "account_number": "1330",
+      "account_type": "Tax",
+      "account_category": "Other Current Assets"
+     },
+     "Advance VAT and Import Tax": {
+      "account_number": "1340",
+      "account_type": "Tax",
+      "account_category": "Other Current Assets"
+     }
+    },
+    "Stock Assets": {
+     "account_number": "1400",
+     "account_type": "Stock",
+     "account_category": "Stock Assets",
+     "Stock In Hand": {
+      "account_number": "1410",
+      "account_type": "Stock",
+      "account_category": "Stock Assets"
+     },
+     "Stock Delivered But Not Billed": {
+      "account_number": "1490",
+      "account_type": "Stock Delivered But Not Billed",
+      "account_category": "Stock Assets"
+     }
+    },
+    "Loans and Advances (Assets)": {
+     "account_number": "1500",
+     "Employee Advances": {
+      "account_number": "1510",
+      "account_type": "Payable",
+      "account_category": "Other Receivables"
+     },
+     "Advances to Suppliers": {
+      "account_number": "1520",
+      "account_category": "Other Current Assets"
+     },
+     "Prepaid Expenses": {
+      "account_number": "1530",
+      "account_category": "Other Current Assets"
+     },
+     "Security Deposits": {
+      "account_number": "1540",
+      "account_category": "Other Current Assets"
+     }
+    },
+    "Short-term Investments": {
+     "account_number": "1560",
+     "account_category": "Short-term Investments"
+    }
+   },
+   "Fixed Assets": {
+    "account_number": "1600",
+    "Land": {
+     "account_number": "1610",
+     "account_type": "Fixed Asset",
+     "account_category": "Tangible Assets"
+    },
+    "Buildings": {
+     "account_number": "1620",
+     "account_type": "Fixed Asset",
+     "account_category": "Tangible Assets"
+    },
+    "Office Equipment": {
+     "account_number": "1640",
+     "account_type": "Fixed Asset",
+     "account_category": "Tangible Assets"
+    },
+    "Computers and Electronics": {
+     "account_number": "1650",
+     "account_type": "Fixed Asset",
+     "account_category": "Tangible Assets"
+    },
+    "Furniture and Fixtures": {
+     "account_number": "1660",
+     "account_type": "Fixed Asset",
+     "account_category": "Tangible Assets"
+    },
+    "Vehicles": {
+     "account_number": "1670",
+     "account_type": "Fixed Asset",
+     "account_category": "Tangible Assets"
+    },
+    "Software": {
+     "account_number": "1680",
+     "account_type": "Fixed Asset",
+     "account_category": "Intangible Assets"
+    },
+    "Accumulated Depreciation": {
+     "account_number": "1690",
+     "account_type": "Accumulated Depreciation",
+     "account_category": "Tangible Assets"
+    },
+    "CWIP Account": {
+     "account_number": "1695",
+     "account_type": "Capital Work in Progress",
+     "account_category": "Tangible Assets"
+    }
+   },
+   "Investments": {
+    "account_number": "1700",
+    "account_category": "Long-term Investments",
+    "is_group": 1
+   },
+   "Temporary Accounts": {
+    "account_number": "1900",
+    "Temporary Opening": {
+     "account_number": "1910",
+     "account_type": "Temporary",
+     "account_category": "Other Non-current Assets"
+    }
+   }
+  },
+  "Liabilities": {
+   "account_number": "2000",
+   "root_type": "Liability",
+   "Current Liabilities": {
+    "account_number": "2050",
+    "Accounts Payable": {
+     "account_number": "2100",
+     "Creditors": {
+      "account_number": "2110",
+      "account_type": "Payable",
+      "account_category": "Trade Payables"
+     },
+     "Payroll Payable": {
+      "account_number": "2120",
+      "account_category": "Other Payables"
+     },
+     "Accrued Expenses": {
+      "account_number": "2130",
+      "account_category": "Other Current Liabilities"
+     },
+     "Customer Advances": {
+      "account_number": "2140",
+      "account_category": "Other Current Liabilities"
+     }
+    },
+    "Stock Liabilities": {
+     "account_number": "2200",
+     "Stock Received But Not Billed": {
+      "account_number": "2210",
+      "account_type": "Stock Received But Not Billed",
+      "account_category": "Trade Payables"
+     },
+     "Asset Received But Not Billed": {
+      "account_number": "2220",
+      "account_type": "Asset Received But Not Billed",
+      "account_category": "Trade Payables"
+     }
+    },
+    "Duties and Taxes": {
+     "account_number": "2300",
+     "account_type": "Tax",
+     "account_category": "Current Tax Liabilities",
+     "Output VAT": {
+      "account_number": "2310",
+      "account_type": "Tax",
+      "account_category": "Current Tax Liabilities"
+     },
+     "VDS Payable": {
+      "account_number": "2320",
+      "account_type": "Tax",
+      "account_category": "Current Tax Liabilities"
+     },
+     "TDS Payable": {
+      "account_number": "2330",
+      "account_type": "Tax",
+      "account_category": "Current Tax Liabilities"
+     },
+     "Supplementary Duty Payable": {
+      "account_number": "2340",
+      "account_type": "Tax",
+      "account_category": "Current Tax Liabilities"
+     },
+     "VAT Current Account": {
+      "account_number": "2350",
+      "account_type": "Tax",
+      "account_category": "Current Tax Liabilities"
+     },
+     "Income Tax Payable": {
+      "account_number": "2360",
+      "account_category": "Current Tax Liabilities"
+     },
+     "Salary Tax Payable": {
+      "account_number": "2370",
+      "account_category": "Current Tax Liabilities"
+     }
+    },
+    "Employee Liabilities": {
+     "account_number": "2400",
+     "Provident Fund Payable": {
+      "account_number": "2410",
+      "account_category": "Other Payables"
+     },
+     "Festival Bonus Payable": {
+      "account_number": "2420",
+      "account_category": "Other Payables"
+     },
+     "Workers Profit Participation Fund": {
+      "account_number": "2430",
+      "account_category": "Other Payables"
+     }
+    },
+    "Loans (Liabilities)": {
+     "account_number": "2500",
+     "Bank Overdraft Account": {
+      "account_number": "2510",
+      "account_category": "Short-term Borrowings"
+     },
+     "Short-term Bank Loans": {
+      "account_number": "2520",
+      "account_category": "Short-term Borrowings"
+     }
+    },
+    "Short-term Provisions": {
+     "account_number": "2600",
+     "account_category": "Short-term Provisions"
+    }
+   },
+   "Non-Current Liabilities": {
+    "account_number": "2700",
+    "Long-term Loans": {
+     "account_number": "2710",
+     "account_category": "Long-term Borrowings"
+    },
+    "Gratuity Provision": {
+     "account_number": "2720",
+     "account_category": "Long-term Provisions"
+    },
+    "Long-term Provisions": {
+     "account_number": "2730",
+     "account_category": "Long-term Provisions"
+    }
+   }
+  },
+  "Equity": {
+   "account_number": "3000",
+   "root_type": "Equity",
+   "Capital Stock": {
+    "account_number": "3100",
+    "account_type": "Equity",
+    "account_category": "Share Capital"
+   },
+   "Retained Earnings": {
+    "account_number": "3200",
+    "account_type": "Equity",
+    "account_category": "Reserves and Surplus"
+   },
+   "Opening Balance Equity": {
+    "account_number": "3300",
+    "account_type": "Equity",
+    "account_category": "Reserves and Surplus"
+   },
+   "Dividends Paid": {
+    "account_number": "3400",
+    "account_type": "Equity",
+    "account_category": "Reserves and Surplus"
+   },
+   "Revaluation Surplus": {
+    "account_number": "3500",
+    "account_type": "Equity",
+    "account_category": "Reserves and Surplus"
+   }
+  },
+  "Income": {
+   "account_number": "4000",
+   "root_type": "Income",
+   "Direct Income": {
+    "account_number": "4100",
+    "Service": {
+     "account_number": "4110",
+     "account_type": "Income Account",
+     "account_category": "Revenue from Operations"
+    },
+    "Export of Services": {
+     "account_number": "4120",
+     "account_type": "Income Account",
+     "account_category": "Revenue from Operations"
+    },
+    "Sales": {
+     "account_number": "4130",
+     "account_type": "Income Account",
+     "account_category": "Revenue from Operations"
+    },
+    "Discounts Allowed": {
+     "account_number": "4190",
+     "account_category": "Revenue from Operations"
+    }
+   },
+   "Indirect Income": {
+    "account_number": "4200",
+    "Interest Income": {
+     "account_number": "4210",
+     "account_category": "Investment Income"
+    },
+    "Exchange Gain": {
+     "account_number": "4220",
+     "account_category": "Other Operating Income"
+    },
+    "Scrap Sales": {
+     "account_number": "4230",
+     "account_category": "Other Operating Income"
+    },
+    "Export Cash Incentive": {
+     "account_number": "4240",
+     "account_category": "Other Operating Income"
+    }
+   }
+  },
+  "Expenses": {
+   "account_number": "5000",
+   "root_type": "Expense",
+   "Direct Expenses": {
+    "account_number": "5050",
+    "Stock Expenses": {
+     "account_number": "5100",
+     "Cost of Goods Sold": {
+      "account_number": "5110",
+      "account_type": "Cost of Goods Sold",
+      "account_category": "Cost of Goods Sold"
+     },
+     "Expenses Included In Asset Valuation": {
+      "account_number": "5120",
+      "account_type": "Expenses Included In Asset Valuation",
+      "account_category": "Other Direct Costs"
+     },
+     "Expenses Included In Valuation": {
+      "account_number": "5130",
+      "account_type": "Expenses Included In Valuation",
+      "account_category": "Other Direct Costs"
+     },
+     "Stock Adjustment": {
+      "account_number": "5140",
+      "account_type": "Stock Adjustment",
+      "account_category": "Other Direct Costs"
+     }
+    },
+    "Service Delivery Costs": {
+     "account_number": "5300",
+     "Subcontractor Fees": {
+      "account_number": "5310",
+      "account_category": "Other Direct Costs"
+     },
+     "Project Travel": {
+      "account_number": "5320",
+      "account_category": "Other Direct Costs"
+     },
+     "Software and Tools": {
+      "account_number": "5330",
+      "account_category": "Other Direct Costs"
+     }
+    }
+   },
+   "Indirect Expenses": {
+    "account_number": "6000",
+    "Employee Costs": {
+     "account_number": "6100",
+     "Salary": {
+      "account_number": "6110",
+      "account_category": "Operating Expenses"
+     },
+     "Festival Bonus": {
+      "account_number": "6120",
+      "account_category": "Operating Expenses"
+     },
+     "Provident Fund Contribution": {
+      "account_number": "6130",
+      "account_category": "Operating Expenses"
+     },
+     "Gratuity Expense": {
+      "account_number": "6140",
+      "account_category": "Operating Expenses"
+     },
+     "Staff Welfare": {
+      "account_number": "6150",
+      "account_category": "Operating Expenses"
+     }
+    },
+    "Office Expenses": {
+     "account_number": "6200",
+     "Office Rent": {
+      "account_number": "6210",
+      "account_category": "Operating Expenses"
+     },
+     "Utility Expenses": {
+      "account_number": "6220",
+      "account_category": "Operating Expenses"
+     },
+     "Telephone and Internet": {
+      "account_number": "6230",
+      "account_category": "Operating Expenses"
+     },
+     "Print and Stationery": {
+      "account_number": "6240",
+      "account_category": "Operating Expenses"
+     },
+     "Office Maintenance Expenses": {
+      "account_number": "6250",
+      "account_category": "Operating Expenses"
+     },
+     "Entertainment Expenses": {
+      "account_number": "6260",
+      "account_category": "Operating Expenses"
+     },
+     "Administrative Expenses": {
+      "account_number": "6270",
+      "account_category": "Operating Expenses"
+     },
+     "Miscellaneous Expenses": {
+      "account_number": "6290",
+      "account_type": "Chargeable",
+      "account_category": "Operating Expenses"
+     }
+    },
+    "Selling Expenses": {
+     "account_number": "6300",
+     "Marketing Expenses": {
+      "account_number": "6310",
+      "account_type": "Chargeable",
+      "account_category": "Operating Expenses"
+     },
+     "Commission on Sales": {
+      "account_number": "6320",
+      "account_category": "Operating Expenses"
+     },
+     "Freight and Forwarding Charges": {
+      "account_number": "6330",
+      "account_type": "Chargeable",
+      "account_category": "Operating Expenses"
+     },
+     "Travel Expenses": {
+      "account_number": "6340",
+      "account_category": "Operating Expenses"
+     },
+     "Expense Claims": {
+      "account_number": "6350",
+      "account_type": "Expense Account",
+      "account_category": "Operating Expenses"
+     }
+    },
+    "Professional and Legal": {
+     "account_number": "6400",
+     "Legal Expenses": {
+      "account_number": "6410",
+      "account_category": "Operating Expenses"
+     },
+     "Audit Fees": {
+      "account_number": "6420",
+      "account_category": "Operating Expenses"
+     },
+     "Licence and Registration Fees": {
+      "account_number": "6430",
+      "account_category": "Operating Expenses"
+     }
+    },
+    "Taxes and Duties": {
+     "account_number": "6500",
+     "VAT Not Claimable": {
+      "account_number": "6510",
+      "account_type": "Tax",
+      "account_category": "Operating Expenses"
+     },
+     "Tax Expense": {
+      "account_number": "6520",
+      "account_category": "Tax Expense"
+     }
+    },
+    "Finance Costs": {
+     "account_number": "6600",
+     "Bank Charges": {
+      "account_number": "6610",
+      "account_category": "Finance Costs"
+     },
+     "Interest Expense": {
+      "account_number": "6620",
+      "account_category": "Finance Costs"
+     }
+    },
+    "Other Charges": {
+     "account_number": "6700",
+     "Depreciation": {
+      "account_number": "6710",
+      "account_type": "Depreciation",
+      "account_category": "Operating Expenses"
+     },
+     "Round Off": {
+      "account_number": "6720",
+      "account_type": "Round Off",
+      "account_category": "Operating Expenses"
+     },
+     "Write Off": {
+      "account_number": "6730",
+      "account_category": "Operating Expenses"
+     },
+     "Exchange Gain/Loss": {
+      "account_number": "6740",
+      "account_category": "Operating Expenses"
+     },
+     "Exchange Loss": {
+      "account_number": "6750",
+      "account_category": "Operating Expenses"
+     },
+     "Gain/Loss on Asset Disposal": {
+      "account_number": "6760",
+      "account_category": "Other Operating Income"
+     },
+     "Impairment": {
+      "account_number": "6770",
+      "account_category": "Operating Expenses"
+     }
+    }
+   }
+  }
+ }
+}

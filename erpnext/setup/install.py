@@ -17,6 +17,7 @@ from frappe.permissions import (
 )
 from frappe.utils import cint
 
+from erpnext.hr_core import setup as hr_setup
 from erpnext.manufacturing.doctype.workstation_type.workstation_type import create_default_workstation_types
 from erpnext.setup.doctype.incoterm.incoterm import create_incoterms
 
@@ -44,6 +45,7 @@ def after_install():
 	create_incoterms()
 	create_default_workstation_types()
 	create_default_role_profiles()
+	create_default_module_profiles()
 	add_company_to_session_defaults()
 	add_standard_navbar_items()
 	add_app_name()
@@ -52,8 +54,30 @@ def after_install():
 	update_pegged_currencies()
 	set_default_print_formats()
 	toggle_hidden_fields()
+	setup_error_guides_and_tracking()
+	hr_setup.after_install()
 	# nosemgrep: frappe-semgrep-rules.rules.frappe-manual-commit -- after_install
 	frappe.db.commit()
+
+
+def setup_error_guides_and_tracking():
+	"""Error help, and change history for the framework's own Address and Contact."""
+	from frappe.custom.doctype.property_setter.property_setter import make_property_setter
+
+	from erpnext.accounts.doctype.error_guide.error_guide import create_standard_guides
+
+	create_standard_guides()
+	for doctype in ("Address", "Contact"):
+		if not frappe.get_meta(doctype).track_changes:
+			make_property_setter(
+				doctype,
+				None,
+				"track_changes",
+				1,
+				"Check",
+				for_doctype=True,
+				validate_fields_for_doctype=False,
+			)
 
 
 def grant_address_read_to_accounts_manager():
@@ -357,6 +381,30 @@ def create_default_role_profiles():
 		role_profile.insert(ignore_permissions=True)
 
 
+def create_default_module_profiles():
+	"""A menu for each default role profile. An administrator picks one in the Module Profile field of a
+	user, who then sees only these sections. Permissions still come from the roles."""
+	from frappe.utils.modules import get_code_only_modules
+
+	hidden_already = get_code_only_modules()
+	sections = [
+		module
+		for module in frappe.get_all("Module Def", filters={"app_name": "erpnext"}, pluck="name")
+		if module not in hidden_already
+	]
+	for profile, modules in DEFAULT_MODULE_PROFILES.items():
+		if frappe.db.exists("Module Profile", profile):
+			continue
+
+		frappe.get_doc(
+			{
+				"doctype": "Module Profile",
+				"module_profile_name": profile,
+				"block_modules": [{"module": module} for module in sections if module not in modules],
+			}
+		).insert(ignore_permissions=True)
+
+
 def update_pegged_currencies():
 	doc = frappe.get_doc("Pegged Currencies", "Pegged Currencies")
 
@@ -475,6 +523,7 @@ DEFAULT_ROLE_PROFILES = {
 
 
 def after_app_install(app_name=None):
+	hr_setup.after_app_install(app_name)
 	if app_name == "crm":
 		from erpnext.crm.frappe_crm_api import remove_allowed_users_on_crm_install
 
@@ -490,11 +539,30 @@ def after_app_uninstall(app_name=None):
 		frappe.db.commit()  # nosemgrep
 
 
+def before_app_uninstall(app_name=None):
+	hr_setup.before_app_uninstall(app_name)
+
+
 def remove_external_docs_links():
 	"""Clear help links to external documentation, including on Frappe's own DocTypes and Reports.
 
 	Runs after every migrate, because syncing Frappe's JSON brings its links back."""
 	for site in ("%docs.frappe.io%", "%erpnext.com%", "%frappeframework.com%"):
-		frappe.db.set_value("DocType", {"documentation": ("like", site)}, "documentation", None, update_modified=False)
-		frappe.db.set_value("Report", {"documentation_url": ("like", site)}, "documentation_url", None, update_modified=False)
+		frappe.db.set_value(
+			"DocType", {"documentation": ("like", site)}, "documentation", None, update_modified=False
+		)
+		frappe.db.set_value(
+			"Report", {"documentation_url": ("like", site)}, "documentation_url", None, update_modified=False
+		)
 	frappe.clear_cache()
+
+
+# The sections each role profile works in, by module. The rest of the menu is hidden.
+DEFAULT_MODULE_PROFILES = {
+	"Accounts": ("Home", "Accounts", "Selling", "Buying", "Assets"),
+	"Sales": ("Home", "Selling", "Stock", "Support"),
+	"Purchase": ("Home", "Buying", "Stock"),
+	"Inventory": ("Home", "Stock"),
+	"Manufacturing": ("Home", "Manufacturing", "Stock"),
+	"HR": ("Home", "HR Setup", "Payroll"),
+}

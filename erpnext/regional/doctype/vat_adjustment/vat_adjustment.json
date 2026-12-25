@@ -1,0 +1,268 @@
+{
+ "actions": [],
+ "autoname": "naming_series:",
+ "creation": "2026-12-25 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "company",
+  "c1",
+  "from_date",
+  "to_date",
+  "get_balances",
+  "s1",
+  "output_vat",
+  "vds_payable",
+  "other_increase",
+  "total_due",
+  "c2",
+  "input_vat",
+  "vds_receivable",
+  "other_decrease",
+  "credit_brought_forward",
+  "total_credit",
+  "s2",
+  "adjustments",
+  "s3",
+  "net_payable",
+  "credit_carried_forward",
+  "c3",
+  "due_date",
+  "journal_entry",
+  "payment_entry",
+  "s4",
+  "warnings",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "default": "VAT-ADJ-.YYYY.-.####",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Series",
+   "options": "VAT-ADJ-.YYYY.-.####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "c1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "from_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "From Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "to_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "To Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "get_balances",
+   "fieldtype": "Button",
+   "label": "Get VAT Balances"
+  },
+  {
+   "fieldname": "s1",
+   "fieldtype": "Section Break",
+   "label": "VAT due"
+  },
+  {
+   "fieldname": "output_vat",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Output VAT",
+   "read_only": 1
+  },
+  {
+   "fieldname": "vds_payable",
+   "fieldtype": "Currency",
+   "label": "VDS deducted from suppliers",
+   "read_only": 1
+  },
+  {
+   "fieldname": "other_increase",
+   "fieldtype": "Currency",
+   "label": "Other increases",
+   "read_only": 1
+  },
+  {
+   "bold": 1,
+   "fieldname": "total_due",
+   "fieldtype": "Currency",
+   "label": "Total due",
+   "read_only": 1
+  },
+  {
+   "fieldname": "c2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "input_vat",
+   "fieldtype": "Currency",
+   "label": "Input VAT",
+   "read_only": 1
+  },
+  {
+   "fieldname": "vds_receivable",
+   "fieldtype": "Currency",
+   "label": "VDS deducted by customers",
+   "read_only": 1
+  },
+  {
+   "fieldname": "other_decrease",
+   "fieldtype": "Currency",
+   "label": "Other reductions",
+   "read_only": 1
+  },
+  {
+   "fieldname": "credit_brought_forward",
+   "fieldtype": "Currency",
+   "label": "Credit brought forward",
+   "read_only": 1
+  },
+  {
+   "bold": 1,
+   "fieldname": "total_credit",
+   "fieldtype": "Currency",
+   "label": "Total credit",
+   "read_only": 1
+  },
+  {
+   "fieldname": "s2",
+   "fieldtype": "Section Break",
+   "label": "Other adjustments"
+  },
+  {
+   "fieldname": "adjustments",
+   "fieldtype": "Table",
+   "label": "Adjustments",
+   "options": "VAT Adjustment Entry"
+  },
+  {
+   "fieldname": "s3",
+   "fieldtype": "Section Break",
+   "label": "Result"
+  },
+  {
+   "bold": 1,
+   "fieldname": "net_payable",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Net VAT payable",
+   "read_only": 1
+  },
+  {
+   "bold": 1,
+   "fieldname": "credit_carried_forward",
+   "fieldtype": "Currency",
+   "label": "Credit carried forward",
+   "read_only": 1
+  },
+  {
+   "fieldname": "c3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "due_date",
+   "fieldtype": "Date",
+   "label": "Due Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "journal_entry",
+   "fieldtype": "Link",
+   "label": "Journal Entry",
+   "no_copy": 1,
+   "options": "Journal Entry",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "payment_entry",
+   "fieldtype": "Link",
+   "label": "Treasury Payment",
+   "no_copy": 1,
+   "options": "Journal Entry",
+   "read_only": 1
+  },
+  {
+   "fieldname": "s4",
+   "fieldtype": "Section Break",
+   "label": "Warnings"
+  },
+  {
+   "fieldname": "warnings",
+   "fieldtype": "HTML"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "VAT Adjustment",
+   "print_hide": 1,
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-12-25 16:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Regional",
+ "name": "VAT Adjustment",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Accounts Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Accounts User",
+   "write": 1
+  },
+  {
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Auditor"
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

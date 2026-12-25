@@ -1,0 +1,235 @@
+{
+ "actions": [],
+ "autoname": "format:IMP-{YYYY}-{#####}",
+ "creation": "2026-12-25 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "import_type",
+  "company",
+  "c1",
+  "status",
+  "posted_on",
+  "s1",
+  "template_html",
+  "import_file",
+  "s2",
+  "summary_html",
+  "record_count",
+  "total_debit",
+  "c2",
+  "error_count",
+  "total_credit",
+  "s3",
+  "issues_html",
+  "issues",
+  "s4",
+  "created_html",
+  "created_records",
+  "checked_hash",
+  "error_log"
+ ],
+ "fields": [
+  {
+   "fieldname": "import_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "What are you importing?",
+   "options": "Journal Entries\nOpening Balances\nSuppliers\nCustomers\nItems\nChart of Accounts\nAccount Codes\nPurchase Invoices\nSales Invoices\nAssets\nEmployees",
+   "reqd": 1,
+   "set_only_once": 0
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "c1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Draft",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "no_copy": 1,
+   "options": "Draft\nChecking\nHas Errors\nReady\nPosting\nPosted\nSaved as Drafts\nFailed",
+   "read_only": 1
+  },
+  {
+   "fieldname": "posted_on",
+   "fieldtype": "Datetime",
+   "label": "Posted On",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "s1",
+   "fieldtype": "Section Break",
+   "label": "1. Download the template, fill it in and attach it"
+  },
+  {
+   "fieldname": "template_html",
+   "fieldtype": "HTML"
+  },
+  {
+   "fieldname": "import_file",
+   "fieldtype": "Attach",
+   "in_list_view": 0,
+   "label": "Filled Excel file"
+  },
+  {
+   "fieldname": "s2",
+   "fieldtype": "Section Break",
+   "label": "2. Check the file"
+  },
+  {
+   "fieldname": "summary_html",
+   "fieldtype": "HTML"
+  },
+  {
+   "fieldname": "record_count",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Records",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_debit",
+   "fieldtype": "Currency",
+   "label": "Total Debit",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "c2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "error_count",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Problems",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_credit",
+   "fieldtype": "Currency",
+   "label": "Total Credit",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.issues && doc.issues.length",
+   "fieldname": "s3",
+   "fieldtype": "Section Break",
+   "label": "Problems to fix"
+  },
+  {
+   "fieldname": "issues_html",
+   "fieldtype": "HTML"
+  },
+  {
+   "fieldname": "issues",
+   "fieldtype": "Table",
+   "no_copy": 1,
+   "options": "Excel Import Issue",
+   "read_only": 1,
+   "hidden": 1
+  },
+  {
+   "depends_on": "eval:doc.created_records",
+   "fieldname": "s4",
+   "fieldtype": "Section Break",
+   "label": "Records saved"
+  },
+  {
+   "fieldname": "created_html",
+   "fieldtype": "HTML"
+  },
+  {
+   "fieldname": "created_records",
+   "fieldtype": "Code",
+   "hidden": 1,
+   "label": "Created Records",
+   "no_copy": 1,
+   "options": "JSON",
+   "read_only": 1
+  },
+  {
+   "fieldname": "checked_hash",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Checked Hash",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "error_log",
+   "fieldtype": "Small Text",
+   "hidden": 1,
+   "label": "Error Log",
+   "no_copy": 1,
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-12-25 16:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Accounts",
+ "name": "Excel Import",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Accounts Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Accounts User",
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

@@ -12,13 +12,14 @@
     "url": "https://github.com/frappe/erpnext/issues"
   },
   "scripts": {
-    "postinstall": "cd banking && yarn install && cd ../islands && yarn install",
+    "postinstall": "cd banking && yarn install && cd ../islands && yarn install && cd ../employee_app && yarn install && cd ../roster && yarn install",
     "dev": "cd banking && yarn dev",
-    "build": "cd banking && yarn build && cd ../islands && yarn build",
+    "build": "cd banking && yarn build && cd ../islands && yarn build && cd ../employee_app && yarn build && cd ../roster && yarn build",
     "test:js": "node --test \"erpnext/tests/js/**/*.test.mjs\""
   },
   "devDependencies": {},
   "dependencies": {
+    "html2canvas": "^1.4.1",
     "occt-import-js": "^0.0.23",
     "onscan.js": "^1.5.2",
     "three": "^0.186.1"

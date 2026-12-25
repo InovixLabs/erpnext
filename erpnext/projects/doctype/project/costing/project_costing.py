@@ -119,15 +119,13 @@ class ProjectCosting:
 
 	@cached_property
 	def monthly_amounts(self) -> dict[str, MonthlyAmounts]:
-		"""Each cost source, then billing, by month. Expense Claims count only with HRMS, which adds
-		them to the Project's gross margin."""
+		"""Each cost source, then billing, by month."""
 		amounts = {
 			"labour": self.queries.labour_cost(by_month=True),
 			"purchases": self.queries.purchase_cost(by_month=True),
 			"materials": self.queries.material_cost(by_month=True),
 		}
-		if has_hrms():
-			amounts["expenses"] = self.queries.expense_claim_cost(by_month=True)
+		amounts["expenses"] = self.queries.expense_claim_cost(by_month=True)
 		amounts["billed"] = self.queries.billed_amount(by_month=True)
 		return amounts
 
@@ -155,16 +153,11 @@ def get_costing_access() -> dict:
 	access["labour"] = can_read_labour_cost()
 	# Materials open as Stock Entries; the list behind them reads stock ledger rows.
 	access["materials"] = can_read("Stock Entry") and can_read("Stock Ledger Entry")
-	access["expenses"] = has_hrms() and can_read("Expense Claim")
+	access["expenses"] = can_read("Expense Claim")
 	# The Accounts view reads the project's ledger entries.
 	access["ledger"] = can_read("GL Entry")
 	access["create"] = {doctype: can_create(doctype) for doctype in NEW_DOCTYPES}
 	return access
-
-
-def has_hrms() -> bool:
-	"""HRMS adds Expense Claims to a project's cost, so the Costing tab counts them only with HRMS."""
-	return "hrms" in frappe.get_installed_apps()
 
 
 def permitted_reports(names: tuple[str, ...]) -> list[str]:

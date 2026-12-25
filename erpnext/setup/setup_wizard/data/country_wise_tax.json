@@ -234,9 +234,8 @@
 	},
 
 	"Bangladesh": {
-		"Bangladesh Tax": {
-			"account_name": "VAT",
-			"tax_rate": 15.00
+		"chart_of_accounts": {
+			"*": {}
 		}
 	},
 
