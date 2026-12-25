@@ -13,7 +13,7 @@
  "is_standard": 1,
  "label": "Time to Fill",
  "method": "erpnext.hr.doctype.job_requisition.job_requisition.get_avg_time_to_fill",
- "modified": "2025-09-17 19:05:34.012311",
+ "modified": "2026-12-25 14:30:00.000000",
  "modified_by": "Administrator",
  "module": "HR",
  "name": "Time to Fill",

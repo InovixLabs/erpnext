@@ -15,15 +15,14 @@ def get_data(
 	chart_name: str | None = None,
 	chart: str | None = None,
 	no_cache: str | None = None,
-	filters: str | None = None,
+	filters: dict | str | None = None,
 	from_date: str | None = None,
 	to_date: str | None = None,
 	timespan: str | None = None,
 	time_interval: str | None = None,
 	heatmap_year: str | None = None,
 ) -> dict[str, list]:
-	if filters:
-		filters = frappe.parse_json(filters)
+	filters = frappe.parse_json(filters) or {}
 
 	employees = frappe.db.get_list(
 		"Employee",

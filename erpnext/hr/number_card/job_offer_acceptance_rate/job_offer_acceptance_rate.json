@@ -13,7 +13,7 @@
  "is_standard": 1,
  "label": "Job Offer Acceptance Rate",
  "method": "erpnext.hr.doctype.job_offer.job_offer.get_offer_acceptance_rate",
- "modified": "2025-09-17 19:04:19.372554",
+ "modified": "2026-12-25 14:30:00.000000",
  "modified_by": "Administrator",
  "module": "HR",
  "name": "Job Offer Acceptance Rate",

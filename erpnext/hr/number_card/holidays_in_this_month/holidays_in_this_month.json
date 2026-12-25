@@ -11,7 +11,7 @@
  "is_standard": 1,
  "label": "Holidays in this month",
  "method": "erpnext.hr_core.utils.custom_method_for_charts.get_upcoming_holidays",
- "modified": "2026-01-15 15:31:22.114881",
+ "modified": "2026-12-25 14:30:00.000000",
  "modified_by": "Administrator",
  "module": "HR",
  "name": "Holidays in this month",

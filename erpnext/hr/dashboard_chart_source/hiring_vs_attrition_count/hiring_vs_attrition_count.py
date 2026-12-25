@@ -9,6 +9,8 @@ from frappe.utils import getdate
 from frappe.utils.dashboard import cache_source
 from frappe.utils.dateutils import get_period
 
+from erpnext.accounts.utils import get_fiscal_year
+
 
 @frappe.whitelist()
 @cache_source
@@ -16,21 +18,22 @@ def get_data(
 	chart_name: str | None = None,
 	chart: str | None = None,
 	no_cache: str | None = None,
-	filters: str | None = None,
+	filters: dict | str | None = None,
 	from_date: str | None = None,
 	to_date: str | None = None,
 	timespan: str | None = None,
 	time_interval: str | None = None,
 	heatmap_year: str | None = None,
 ) -> dict[str, list]:
-	if filters:
-		filters = frappe.parse_json(filters)
+	filters = frappe.parse_json(filters) or {}
 
 	from_date = filters.get("from_date")
 	to_date = filters.get("to_date")
 
 	if not to_date:
 		to_date = getdate()
+	if not from_date:
+		from_date = get_fiscal_year(to_date, company=filters.get("company"), as_dict=True).year_start_date
 
 	permitted_fields = frappe.model.get_permitted_fields("Employee", user=frappe.session.user)
 
