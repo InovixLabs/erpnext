@@ -905,7 +905,9 @@ class Company(NestedSet):
 			return
 
 		account = frappe.db.get_value(
-			"Account", {"account_type": account_type, "is_group": 0, "company": self.name}
+			"Account",
+			{"account_type": account_type, "is_group": 0, "company": self.name},
+			order_by="lft asc",  # the first one in the chart, where a chart has several
 		)
 
 		if account:

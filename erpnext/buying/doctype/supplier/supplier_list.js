@@ -11,4 +11,7 @@ frappe.listview_settings["Supplier"] = {
 			return [__("Active"), "green", "disabled,=,0|on_hold,=,0|is_frozen,=,0"];
 		}
 	},
+	onload(listview) {
+		erpnext.accounts.add_excel_import_button(listview, "Vendors");
+	},
 };

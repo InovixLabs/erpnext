@@ -1,0 +1,71 @@
+{
+ "actions": [],
+ "creation": "2026-12-25 12:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "template_for",
+  "title",
+  "vat_rate",
+  "treatment",
+  "supplementary_duty_rate",
+  "is_default"
+ ],
+ "fields": [
+  {
+   "fieldname": "template_for",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Template For",
+   "options": "Sales\nPurchase",
+   "reqd": 1
+  },
+  {
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Title",
+   "reqd": 1
+  },
+  {
+   "fieldname": "vat_rate",
+   "fieldtype": "Percent",
+   "in_list_view": 1,
+   "label": "Vat Rate"
+  },
+  {
+   "default": "Claimable",
+   "description": "Not Claimable adds the VAT to cost instead of Input VAT",
+   "fieldname": "treatment",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Treatment",
+   "options": "Claimable\nNot Claimable"
+  },
+  {
+   "fieldname": "supplementary_duty_rate",
+   "fieldtype": "Percent",
+   "label": "SD Rate"
+  },
+  {
+   "fieldname": "is_default",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Default"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-25 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Regional",
+ "name": "Business Tax Profile Template",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

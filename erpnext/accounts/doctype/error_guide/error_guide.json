@@ -1,0 +1,171 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "field:title",
+ "creation": "2026-12-25 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "title",
+  "enabled",
+  "priority",
+  "c1",
+  "match_type",
+  "pattern",
+  "s1",
+  "cause",
+  "solution",
+  "s2",
+  "cause_bn",
+  "solution_bn",
+  "s3",
+  "action_label",
+  "c2",
+  "action_route",
+  "is_standard"
+ ],
+ "fields": [
+  {
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Title",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Enabled"
+  },
+  {
+   "default": "10",
+   "description": "Lower numbers are tried first",
+   "fieldname": "priority",
+   "fieldtype": "Int",
+   "label": "Priority"
+  },
+  {
+   "fieldname": "c1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Contains",
+   "fieldname": "match_type",
+   "fieldtype": "Select",
+   "label": "Match Type",
+   "options": "Contains\nRegular Expression",
+   "reqd": 1
+  },
+  {
+   "fieldname": "pattern",
+   "fieldtype": "Small Text",
+   "label": "Error text to look for",
+   "reqd": 1
+  },
+  {
+   "fieldname": "s1",
+   "fieldtype": "Section Break",
+   "label": "English"
+  },
+  {
+   "fieldname": "cause",
+   "fieldtype": "Small Text",
+   "label": "Why it happened",
+   "reqd": 1
+  },
+  {
+   "fieldname": "solution",
+   "fieldtype": "Small Text",
+   "label": "How to fix it",
+   "reqd": 1
+  },
+  {
+   "fieldname": "s2",
+   "fieldtype": "Section Break",
+   "label": "Bangla"
+  },
+  {
+   "fieldname": "cause_bn",
+   "fieldtype": "Small Text",
+   "label": "Why it happened (Bangla)"
+  },
+  {
+   "fieldname": "solution_bn",
+   "fieldtype": "Small Text",
+   "label": "How to fix it (Bangla)"
+  },
+  {
+   "fieldname": "s3",
+   "fieldtype": "Section Break",
+   "label": "Shortcut button"
+  },
+  {
+   "fieldname": "action_label",
+   "fieldtype": "Data",
+   "label": "Action Label"
+  },
+  {
+   "fieldname": "c2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "For example: List/Fiscal Year or Form/Accounts Settings",
+   "fieldname": "action_route",
+   "fieldtype": "Data",
+   "label": "Opens"
+  },
+  {
+   "fieldname": "is_standard",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Is Standard",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-12-25 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Accounts",
+ "name": "Error Guide",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Accounts Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Desk User"
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

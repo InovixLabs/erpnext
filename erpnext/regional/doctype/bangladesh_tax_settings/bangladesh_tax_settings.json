@@ -1,0 +1,326 @@
+{
+ "actions": [],
+ "autoname": "field:company",
+ "creation": "2026-12-25 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "company",
+  "cb0",
+  "business_tax_profile",
+  "acc_vat",
+  "input_vat_account",
+  "output_vat_account",
+  "sd_payable_account",
+  "cb1",
+  "vat_current_account",
+  "non_claimable_vat_account",
+  "acc_src",
+  "vds_payable_account",
+  "vds_receivable_account",
+  "cb2",
+  "tds_payable_account",
+  "advance_income_tax_account",
+  "vds_s",
+  "deduct_vds",
+  "settle_vds_through_return",
+  "cb3",
+  "certificate_days",
+  "tds_s",
+  "use_psr_rule",
+  "psr_missing_surcharge",
+  "cb4",
+  "psr_available_group",
+  "psr_missing_group",
+  "ret",
+  "vat_return_frequency",
+  "vat_return_due_days",
+  "cb5",
+  "input_vat_claim_months",
+  "bank_payment_threshold",
+  "num",
+  "tin_length",
+  "cb6",
+  "bin_length"
+ ],
+ "fields": [
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "cb0",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "business_tax_profile",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Business Tax Profile",
+   "options": "Business Tax Profile"
+  },
+  {
+   "fieldname": "acc_vat",
+   "fieldtype": "Section Break",
+   "label": "VAT accounts"
+  },
+  {
+   "description": "",
+   "fieldname": "input_vat_account",
+   "fieldtype": "Link",
+   "ignore_user_permissions": 1,
+   "label": "Input VAT",
+   "options": "Account"
+  },
+  {
+   "description": "",
+   "fieldname": "output_vat_account",
+   "fieldtype": "Link",
+   "ignore_user_permissions": 1,
+   "label": "Output VAT",
+   "options": "Account"
+  },
+  {
+   "description": "",
+   "fieldname": "sd_payable_account",
+   "fieldtype": "Link",
+   "ignore_user_permissions": 1,
+   "label": "Supplementary Duty Payable",
+   "options": "Account"
+  },
+  {
+   "fieldname": "cb1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Net VAT due to the treasury, or credit carried forward",
+   "fieldname": "vat_current_account",
+   "fieldtype": "Link",
+   "ignore_user_permissions": 1,
+   "label": "VAT Current Account",
+   "options": "Account"
+  },
+  {
+   "description": "",
+   "fieldname": "non_claimable_vat_account",
+   "fieldtype": "Link",
+   "ignore_user_permissions": 1,
+   "label": "VAT Not Claimable (expense)",
+   "options": "Account"
+  },
+  {
+   "fieldname": "acc_src",
+   "fieldtype": "Section Break",
+   "label": "Deduction at source accounts"
+  },
+  {
+   "description": "",
+   "fieldname": "vds_payable_account",
+   "fieldtype": "Link",
+   "ignore_user_permissions": 1,
+   "label": "VDS Payable",
+   "options": "Account"
+  },
+  {
+   "description": "",
+   "fieldname": "vds_receivable_account",
+   "fieldtype": "Link",
+   "ignore_user_permissions": 1,
+   "label": "VDS Receivable",
+   "options": "Account"
+  },
+  {
+   "fieldname": "cb2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "",
+   "fieldname": "tds_payable_account",
+   "fieldtype": "Link",
+   "ignore_user_permissions": 1,
+   "label": "TDS Payable",
+   "options": "Account"
+  },
+  {
+   "description": "",
+   "fieldname": "advance_income_tax_account",
+   "fieldtype": "Link",
+   "ignore_user_permissions": 1,
+   "label": "Advance Income Tax",
+   "options": "Account"
+  },
+  {
+   "fieldname": "vds_s",
+   "fieldtype": "Section Break",
+   "label": "VAT deducted at source (VDS)"
+  },
+  {
+   "default": "1",
+   "fieldname": "deduct_vds",
+   "fieldtype": "Check",
+   "label": "This company deducts VDS"
+  },
+  {
+   "default": "1",
+   "fieldname": "settle_vds_through_return",
+   "fieldtype": "Check",
+   "label": "Settle VDS Payable through the VAT return"
+  },
+  {
+   "fieldname": "cb3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "3",
+   "fieldname": "certificate_days",
+   "fieldtype": "Int",
+   "label": "Days to issue Mushak 6.6"
+  },
+  {
+   "fieldname": "tds_s",
+   "fieldtype": "Section Break",
+   "label": "Income tax deducted at source (TDS)"
+  },
+  {
+   "default": "1",
+   "fieldname": "use_psr_rule",
+   "fieldtype": "Check",
+   "label": "Choose the TDS rate from the vendor's PSR"
+  },
+  {
+   "default": "50",
+   "description": "50 means a 5% rate becomes 7.5%",
+   "fieldname": "psr_missing_surcharge",
+   "fieldtype": "Percent",
+   "label": "Extra when PSR is missing (%)"
+  },
+  {
+   "fieldname": "cb4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "psr_available_group",
+   "fieldtype": "Link",
+   "label": "PSR Available Group",
+   "options": "Tax Withholding Group"
+  },
+  {
+   "fieldname": "psr_missing_group",
+   "fieldtype": "Link",
+   "label": "PSR Missing Group",
+   "options": "Tax Withholding Group"
+  },
+  {
+   "fieldname": "ret",
+   "fieldtype": "Section Break",
+   "label": "VAT return"
+  },
+  {
+   "default": "Monthly",
+   "fieldname": "vat_return_frequency",
+   "fieldtype": "Select",
+   "label": "VAT Return Frequency",
+   "options": "Monthly\nQuarterly"
+  },
+  {
+   "default": "15",
+   "fieldname": "vat_return_due_days",
+   "fieldtype": "Int",
+   "label": "Return due after period end (days)"
+  },
+  {
+   "fieldname": "cb5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "6",
+   "fieldname": "input_vat_claim_months",
+   "fieldtype": "Int",
+   "label": "Input VAT can be claimed for (months)"
+  },
+  {
+   "default": "100000",
+   "description": "Input VAT on larger bills needs payment through a bank",
+   "fieldname": "bank_payment_threshold",
+   "fieldtype": "Currency",
+   "label": "Bank payment needed above"
+  },
+  {
+   "fieldname": "num",
+   "fieldtype": "Section Break",
+   "label": "Number checks"
+  },
+  {
+   "default": "12",
+   "fieldname": "tin_length",
+   "fieldtype": "Int",
+   "label": "Digits in a TIN"
+  },
+  {
+   "fieldname": "cb6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "13",
+   "description": "Set 0 to turn a check off",
+   "fieldname": "bin_length",
+   "fieldtype": "Int",
+   "label": "Digits in a BIN"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-12-25 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Regional",
+ "name": "Bangladesh Tax Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Accounts Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "report": 1,
+   "role": "Accounts User"
+  },
+  {
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Auditor"
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

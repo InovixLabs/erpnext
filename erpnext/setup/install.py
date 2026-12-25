@@ -52,8 +52,29 @@ def after_install():
 	update_pegged_currencies()
 	set_default_print_formats()
 	toggle_hidden_fields()
+	setup_error_guides_and_tracking()
 	# nosemgrep: frappe-semgrep-rules.rules.frappe-manual-commit -- after_install
 	frappe.db.commit()
+
+
+def setup_error_guides_and_tracking():
+	"""Error help, and change history for the framework's own Address and Contact."""
+	from frappe.custom.doctype.property_setter.property_setter import make_property_setter
+
+	from erpnext.accounts.doctype.error_guide.error_guide import create_standard_guides
+
+	create_standard_guides()
+	for doctype in ("Address", "Contact"):
+		if not frappe.get_meta(doctype).track_changes:
+			make_property_setter(
+				doctype,
+				None,
+				"track_changes",
+				1,
+				"Check",
+				for_doctype=True,
+				validate_fields_for_doctype=False,
+			)
 
 
 def grant_address_read_to_accounts_manager():
@@ -495,6 +516,10 @@ def remove_external_docs_links():
 
 	Runs after every migrate, because syncing Frappe's JSON brings its links back."""
 	for site in ("%docs.frappe.io%", "%erpnext.com%", "%frappeframework.com%"):
-		frappe.db.set_value("DocType", {"documentation": ("like", site)}, "documentation", None, update_modified=False)
-		frappe.db.set_value("Report", {"documentation_url": ("like", site)}, "documentation_url", None, update_modified=False)
+		frappe.db.set_value(
+			"DocType", {"documentation": ("like", site)}, "documentation", None, update_modified=False
+		)
+		frappe.db.set_value(
+			"Report", {"documentation_url": ("like", site)}, "documentation_url", None, update_modified=False
+		)
 	frappe.clear_cache()

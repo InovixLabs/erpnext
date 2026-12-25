@@ -1,0 +1,32 @@
+{
+ "period": {"name": "2026-27", "start_date": "2026-07-01", "end_date": "2027-06-30"},
+ "components": [
+  {"salary_component": "Basic Salary", "salary_component_abbr": "BASIC", "type": "Earning", "is_tax_applicable": 1, "account": "Salary"},
+  {"salary_component": "House Rent Allowance", "salary_component_abbr": "HR", "type": "Earning", "is_tax_applicable": 1, "account": "Salary"},
+  {"salary_component": "Medical Allowance", "salary_component_abbr": "MED", "type": "Earning", "is_tax_applicable": 1, "account": "Salary"},
+  {"salary_component": "Conveyance Allowance", "salary_component_abbr": "CONV", "type": "Earning", "is_tax_applicable": 1, "account": "Salary"},
+  {"salary_component": "Festival Bonus", "salary_component_abbr": "FB", "type": "Earning", "is_tax_applicable": 1, "depends_on_payment_days": 0, "account": "Festival Bonus"},
+  {"salary_component": "Provident Fund (Employee)", "salary_component_abbr": "PFE", "type": "Deduction", "depends_on_payment_days": 0, "account": "Provident Fund Payable"},
+  {"salary_component": "Salary Tax", "salary_component_abbr": "STAX", "type": "Deduction", "depends_on_payment_days": 0, "variable_based_on_taxable_salary": 1, "is_income_tax_component": 1, "account": "Salary Tax Payable"},
+  {"salary_component": "Provident Fund (Employer)", "salary_component_abbr": "PFC", "type": "Employer Contribution", "depends_on_payment_days": 0, "account": "Provident Fund Contribution"}
+ ],
+ "tax_free_limits": {
+  "Salary Tax - General": 400000,
+  "Salary Tax - Women and 65 plus": 450000,
+  "Salary Tax - Disabled and Third Gender": 525000,
+  "Salary Tax - War-Wounded Freedom Fighter": 550000
+ },
+ "tax_bands": [[300000, 10], [400000, 15], [500000, 20], [2000000, 25], [0, 30]],
+ "salary_exemption": {"salary_exemption_percent": 33.3333, "salary_exemption_limit": 500000, "minimum_tax": 5000},
+ "structure": {
+  "name": "Bangladesh Monthly Salary",
+  "earnings": {
+   "Basic Salary": "base * 0.60",
+   "House Rent Allowance": "base * 0.30",
+   "Medical Allowance": "base * 0.06",
+   "Conveyance Allowance": "base * 0.04"
+  },
+  "deductions": {"Provident Fund (Employee)": "BASIC * 0.10", "Salary Tax": null},
+  "employer_contributions": {"Provident Fund (Employer)": "BASIC * 0.10"}
+ }
+}

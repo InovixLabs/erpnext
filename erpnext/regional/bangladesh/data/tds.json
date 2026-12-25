@@ -1,0 +1,61 @@
+{
+ "from_date": "2026-07-01",
+ "to_date": "2027-06-30",
+ "categories": [
+  {
+   "name": "TDS - Supply of Goods",
+   "label": "Supply of Goods",
+   "rate": 5
+  },
+  {
+   "name": "TDS - Industrial Raw Materials",
+   "label": "Industrial Raw Materials",
+   "rate": 3
+  },
+  {
+   "name": "TDS - Contractor and Manufacturing",
+   "label": "Contractor and Manufacturing",
+   "rate": 5
+  },
+  {
+   "name": "TDS - Professional Fees - Individual",
+   "label": "Professional Fees - Individual",
+   "rate": 15
+  },
+  {
+   "name": "TDS - Professional Fees - Firm",
+   "label": "Professional Fees - Firm",
+   "rate": 7.5
+  },
+  {
+   "name": "TDS - Technical Service - Individual",
+   "label": "Technical Service - Individual",
+   "rate": 15
+  },
+  {
+   "name": "TDS - Technical Service - Company",
+   "label": "Technical Service - Company",
+   "rate": 10
+  },
+  {
+   "name": "TDS - Office and House Rent",
+   "label": "Office and House Rent",
+   "rate": 10
+  },
+  {
+   "name": "TDS - Meeting, Training and Honorarium",
+   "label": "Meeting, Training and Honorarium",
+   "rate": 20
+  },
+  {
+   "name": "TDS - Internet Service",
+   "label": "Internet Service",
+   "rate": 5
+  },
+  {
+   "name": "TDS - Other Services",
+   "label": "Other Services",
+   "rate": 10
+  }
+ ]
+}

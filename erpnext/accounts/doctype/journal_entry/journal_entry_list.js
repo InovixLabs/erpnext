@@ -8,4 +8,17 @@ frappe.listview_settings["Journal Entry"] = {
 			return [__(doc.voucher_type), "blue", `voucher_type,=,${doc.voucher_type}`];
 		}
 	},
+	onload(listview) {
+		if (frappe.model.can_create("Journal Entry")) {
+			listview.page.add_inner_button(__("Quick Journal"), () =>
+				erpnext.accounts.quick_journal(() => listview.refresh())
+			);
+		}
+		erpnext.accounts.add_excel_import_button(listview, "Journal Entries");
+		if (frappe.model.can_read("Journal Posting Tool")) {
+			listview.page.add_inner_button(__("Post Journals"), () =>
+				frappe.set_route("Form", "Journal Posting Tool")
+			);
+		}
+	},
 };

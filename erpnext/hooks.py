@@ -147,6 +147,8 @@ demo_master_doctypes = [
 jinja = {
 	"methods": [
 		"erpnext.stock.serial_batch_bundle.get_serial_or_batch_nos",
+		"erpnext.regional.bangladesh.print_helpers.bd_mushak_63",
+		"erpnext.regional.bangladesh.print_helpers.bd_mushak_66",
 	],
 }
 
@@ -464,6 +466,15 @@ doc_events = {
 	"Event": {
 		"after_insert": "erpnext.crm.utils.link_events_with_prospect",
 	},
+	("Supplier", "Customer"): {
+		"validate": "erpnext.regional.bangladesh.utils.validate_party",
+	},
+	("Purchase Invoice", "Payment Entry", "Journal Entry"): {
+		"before_validate": "erpnext.regional.bangladesh.utils.set_withholding_group",
+	},
+	("Purchase Invoice", "Sales Invoice"): {
+		"before_cancel": "erpnext.regional.bangladesh.utils.validate_certified_invoice",
+	},
 	"Contact Us Settings": {
 		"on_update": "erpnext.crm.utils.disable_opportunity_creation_on_contact_us_disabled",
 	},
@@ -708,6 +719,10 @@ get_entries_for_bank_clearance_summary = "erpnext.accounts.report.bank_clearance
 get_entries_for_bank_reconciliation_statement = "erpnext.accounts.report.bank_reconciliation_statement.bank_reconciliation_statement.get_entries_for_bank_reconciliation_statement"
 
 regional_overrides = {
+	"Bangladesh": {
+		"erpnext.controllers.accounts_controller.validate_regional": "erpnext.regional.bangladesh.utils.apply_vds",
+		"hrms.payroll.doctype.income_tax_slab.income_tax_slab.apply_surcharge_with_marginal_relief": "erpnext.regional.bangladesh.payroll.apply_salary_exemption",
+	},
 	"France": {"erpnext.tests.test_regional.test_method": "erpnext.regional.france.utils.test_method"},
 	"United Arab Emirates": {
 		"erpnext.controllers.taxes_and_totals.update_itemised_tax_data": "erpnext.regional.united_arab_emirates.utils.update_itemised_tax_data",

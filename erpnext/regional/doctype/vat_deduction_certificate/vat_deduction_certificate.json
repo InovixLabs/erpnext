@@ -1,0 +1,264 @@
+{
+ "actions": [],
+ "autoname": "naming_series:",
+ "creation": "2026-12-25 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "certificate_type",
+  "company",
+  "c1",
+  "posting_date",
+  "certificate_no",
+  "s1",
+  "supplier",
+  "customer",
+  "c2",
+  "party_name",
+  "party_bin",
+  "party_address",
+  "s2",
+  "from_date",
+  "c3",
+  "to_date",
+  "s3",
+  "get_invoices",
+  "items",
+  "total_vds",
+  "s4",
+  "challan_no",
+  "c4",
+  "challan_date",
+  "s5",
+  "journal_entry",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "default": "MUSHAK-6.6-.YYYY.-.#####",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Series",
+   "options": "MUSHAK-6.6-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "default": "Issued to Vendor",
+   "fieldname": "certificate_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Certificate Type",
+   "options": "Issued to Vendor\nReceived from Customer",
+   "reqd": 1
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "c1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Today",
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Certificate Date",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.certificate_type=='Received from Customer'",
+   "fieldname": "certificate_no",
+   "fieldtype": "Data",
+   "label": "Customer's Certificate No",
+   "mandatory_depends_on": "eval:doc.certificate_type=='Received from Customer'"
+  },
+  {
+   "fieldname": "s1",
+   "fieldtype": "Section Break",
+   "label": "Party"
+  },
+  {
+   "depends_on": "eval:doc.certificate_type=='Issued to Vendor'",
+   "fieldname": "supplier",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Supplier",
+   "mandatory_depends_on": "eval:doc.certificate_type=='Issued to Vendor'",
+   "options": "Supplier"
+  },
+  {
+   "depends_on": "eval:doc.certificate_type=='Received from Customer'",
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Customer",
+   "mandatory_depends_on": "eval:doc.certificate_type=='Received from Customer'",
+   "options": "Customer"
+  },
+  {
+   "fieldname": "c2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "party_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Party Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "party_bin",
+   "fieldtype": "Data",
+   "label": "BIN",
+   "read_only": 1
+  },
+  {
+   "fieldname": "party_address",
+   "fieldtype": "Small Text",
+   "label": "Party Address",
+   "read_only": 1
+  },
+  {
+   "fieldname": "s2",
+   "fieldtype": "Section Break",
+   "label": "Invoices"
+  },
+  {
+   "fieldname": "from_date",
+   "fieldtype": "Date",
+   "label": "From Date"
+  },
+  {
+   "fieldname": "c3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "to_date",
+   "fieldtype": "Date",
+   "label": "To Date"
+  },
+  {
+   "fieldname": "s3",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "get_invoices",
+   "fieldtype": "Button",
+   "label": "Get Invoices"
+  },
+  {
+   "fieldname": "items",
+   "fieldtype": "Table",
+   "label": "Invoices",
+   "options": "VAT Deduction Certificate Item",
+   "reqd": 1
+  },
+  {
+   "fieldname": "total_vds",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Total VDS",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.certificate_type=='Issued to Vendor'",
+   "fieldname": "s4",
+   "fieldtype": "Section Break",
+   "label": "Treasury deposit"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "challan_no",
+   "fieldtype": "Data",
+   "label": "Challan No"
+  },
+  {
+   "fieldname": "c4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "challan_date",
+   "fieldtype": "Date",
+   "label": "Challan Date"
+  },
+  {
+   "fieldname": "s5",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "journal_entry",
+   "fieldtype": "Link",
+   "label": "Journal Entry",
+   "no_copy": 1,
+   "options": "Journal Entry",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "VAT Deduction Certificate",
+   "print_hide": 1,
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-12-25 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Regional",
+ "name": "VAT Deduction Certificate",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Accounts Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Accounts User",
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Auditor"
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "party_name",
+ "track_changes": 1
+}
