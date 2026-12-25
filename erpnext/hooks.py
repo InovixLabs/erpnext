@@ -134,9 +134,14 @@ override_doctype_dashboards = {
 	"Bank Account": "erpnext.hr_core.overrides.dashboard_overrides.get_dashboard_for_bank_account",
 }
 
-extend_doctype_class = {"Address": "erpnext.accounts.custom.address.ERPNextAddress"}
+extend_doctype_class = {
+	"Address": "erpnext.accounts.custom.address.ERPNextAddress",
+	# modules that are off in Module Settings are hidden from every user
+	"User": "erpnext.setup.module_switches.ModuleSwitchUser",
+}
 
 override_whitelisted_methods = {
+	"frappe.desk.desktop.get_desktop_page": "erpnext.setup.module_switches.get_desktop_page",
 	"frappe.www.contact.send_message": "erpnext.templates.utils.send_message",
 	"erpnext.accounts.doctype.accounting_dimension.accounting_dimension.get_dimensions": "erpnext.accounts.doctype.accounting_dimension.accounting_dimension.get_dimensions_for_user",
 }
@@ -972,6 +977,7 @@ awesomebar_search = ["erpnext.utilities.search_words.search"]
 extend_bootinfo = [
 	"erpnext.support.doctype.service_level_agreement.service_level_agreement.add_sla_doctypes",
 	"erpnext.startup.boot.bootinfo",
+	"erpnext.setup.module_switches.add_to_boot",
 ]
 
 

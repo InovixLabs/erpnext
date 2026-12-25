@@ -44,6 +44,7 @@ import "./utils/demo.js";
 import "./utils/quick_journal.js";
 import "./utils/error_help.js";
 import "./utils/old_addresses.js";
+import "./utils/module_switches.js";
 import "./financial_statements.js";
 import "./sales_trends_filters.js";
 import "./purchase_trends_filters.js";

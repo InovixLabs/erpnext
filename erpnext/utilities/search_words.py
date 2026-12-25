@@ -7,6 +7,8 @@ people use for one screen; the search shows that screen when what they typed beg
 import frappe
 from frappe import _
 
+from erpnext.setup.module_switches import is_hidden
+
 # (what it opens, its name, the words, the label when it differs, the filters of the list)
 SEARCH_WORDS = (
 	# sales
@@ -60,6 +62,7 @@ SEARCH_WORDS = (
 	# other sections
 	("DocType", "Issue", ("ticket", "complaint", "helpdesk")),
 	("DocType", "Asset", ("machinery", "equipment", "fixed asset")),
+	("DocType", "Module Settings", ("disable module", "enable module", "hide module", "turn off module")),
 	("DocType", "BOM", ("recipe", "bill of materials", "formula")),
 )
 
@@ -105,6 +108,8 @@ def match(typed: str, words: tuple) -> str | None:
 
 
 def is_allowed(kind: str, name: str) -> bool:
+	if is_hidden(kind, name):
+		return False
 	if kind == "Report":
 		report = frappe.db.get_value("Report", name, ["ref_doctype", "disabled"], as_dict=True, cache=True)
 		return bool(
