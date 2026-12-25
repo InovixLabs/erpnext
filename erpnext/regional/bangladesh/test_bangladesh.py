@@ -223,12 +223,27 @@ class TestVendor(BangladeshTestCase):
 		with self.assertRaisesRegex(frappe.ValidationError, "BIN is required"):
 			self.make_vendor(vat_status="VAT Registered")
 
-	def test_psr_decides_the_group(self):
-		vendor = self.make_vendor(psr_available="Yes", psr_valid_till="2099-01-01")
-		self.assertEqual(vendor.tax_withholding_group, "PSR Available")
+	def test_psr_decides_the_group_of_the_bill(self):
+		vendor = self.make_vendor(
+			psr_available="Yes",
+			psr_valid_till="2099-01-01",
+			tax_withholding_category="TDS - Supply of Goods",
+		)
+		self.assertFalse(vendor.tax_withholding_group)  # vendors are shared with other companies
+		self.assertEqual(self.make_purchase(vendor, apply_tds=1).tax_withholding_group, "PSR Available")
 		vendor.psr_valid_till = "2020-01-01"
 		vendor.save()
-		self.assertEqual(vendor.tax_withholding_group, "PSR Missing")
+		self.assertEqual(self.make_purchase(vendor, apply_tds=1).tax_withholding_group, "PSR Missing")
+
+	def test_category_without_psr_rates_still_works(self):
+		category = frappe.get_doc("Tax Withholding Category", "TDS - Supply of Goods")
+		category.rates = [d for d in category.rates if not d.tax_withholding_group]
+		category.save()
+		vendor = self.make_vendor(tax_withholding_category=category.name)
+		invoice = self.make_purchase(vendor, apply_tds=1)
+		self.assertFalse(invoice.tax_withholding_group)
+		tds = [d.tax_amount for d in invoice.taxes if d.account_head == self.settings.tds_payable_account]
+		self.assertEqual(tds, [500])
 
 	def test_compliance_report_lists_what_is_missing(self):
 		vendor = self.make_vendor()
@@ -244,6 +259,87 @@ class TestDeductions(BangladeshTestCase):
 		self.assertEqual(invoice.total_vds, 10000 * rate / 100)
 		self.assertEqual(invoice.grand_total, 11500 - invoice.total_vds)
 		self.assertEqual(self.balance(self.settings.vds_payable_account), -invoice.total_vds)
+
+	def test_vds_changes_the_payment_schedule_of_a_draft(self):
+		invoice = self.make_purchase(self.make_vendor(), vds_service="Security Service", submit=False)
+		self.assertEqual(sum(d.payment_amount for d in invoice.payment_schedule), invoice.grand_total)
+
+	def test_vds_on_a_bill_paid_at_once(self):
+		cash = self.account("Petty Cash")
+		invoice = self.make_purchase(
+			self.make_vendor(),
+			vds_service="Security Service",
+			is_paid=1,
+			cash_bank_account=cash,
+			paid_amount=10000,
+		)
+		self.assertEqual(invoice.outstanding_amount, 0)
+		self.assertEqual(self.balance(cash), -10000)
+
+	def test_return_reverses_vds_at_the_original_rate(self):
+		from erpnext.controllers.sales_and_purchase_return import make_return_doc
+
+		invoice = self.make_purchase(self.make_vendor(), vds_service="Security Service")
+		service = frappe.get_doc("VDS Service", "Security Service")
+		service.rates[0].rate = 5
+		service.save()
+		credit = make_return_doc("Purchase Invoice", invoice.name)
+		credit.posting_date = DATE
+		credit.set_posting_time = 1
+		credit.insert().submit()
+		self.assertEqual(credit.total_vds, -invoice.total_vds)
+		self.assertEqual(self.balance(self.settings.vds_payable_account), 0)
+		self.assertEqual(self.balance(self.settings.input_vat_account), 0)
+
+	def test_return_reverses_tds(self):
+		from erpnext.controllers.sales_and_purchase_return import make_return_doc
+
+		vendor = self.make_vendor(tax_withholding_category="TDS - Supply of Goods")
+		invoice = self.make_purchase(vendor, apply_tds=1)
+		self.assertLess(self.balance(self.settings.tds_payable_account), 0)
+		credit = make_return_doc("Purchase Invoice", invoice.name)
+		credit.posting_date = DATE
+		credit.set_posting_time = 1
+		credit.insert().submit()
+		self.assertEqual(credit.grand_total, -invoice.grand_total)
+		self.assertEqual(self.balance(self.settings.tds_payable_account), 0)
+
+	def test_reports_warn_about_tax_on_other_accounts(self):
+		period = {"company": COMPANY, "from_date": DATE, "to_date": DATE}
+		self.make_purchase(self.make_vendor())
+		self.assertFalse(purchase_register(period)[2])
+		tax = frappe.copy_doc(frappe.get_doc("Account", self.settings.input_vat_account))
+		tax.update({"account_name": "Old VAT", "account_number": None})
+		tax.insert()
+		self.make_purchase(
+			self.make_vendor("_Test BD Vendor 2"),
+			taxes=[
+				{"charge_type": "On Net Total", "account_head": tax.name, "rate": 15, "description": "VAT"}
+			],
+		)
+		self.assertIn("Old VAT", purchase_register(period)[2])
+		self.assertIn("Old VAT", return_summary(period)[2])
+
+	def test_old_numbers_do_not_block_a_vendor(self):
+		vendor = self.make_vendor()
+		frappe.db.set_value("Supplier", vendor.name, {"tax_id": "OLD-1", "bin_no": "22"})
+		vendor.reload()
+		vendor.supplier_details = "Changed"
+		vendor.save()
+		vendor.tax_id = "OLD-2"
+		self.assertRaises(frappe.ValidationError, vendor.save)
+
+	def test_settings_follow_a_renamed_company_and_go_with_a_deleted_one(self):
+		from erpnext.setup.doctype.transaction_deletion_record.transaction_deletion_record import (
+			get_doctypes_to_be_ignored,
+		)
+
+		self.assertIn("Bangladesh Tax Settings", get_doctypes_to_be_ignored())
+		company = make_company(name="_Test BD Rename", abbr="_TBR")
+		frappe.rename_doc("Company", company.name, "_Test BD Renamed", force=True)
+		self.assertEqual(get_settings("_Test BD Renamed").company, "_Test BD Renamed")
+		frappe.delete_doc("Company", "_Test BD Renamed")
+		self.assertFalse(frappe.db.exists("Bangladesh Tax Settings", "_Test BD Renamed"))
 
 	def test_vds_row_is_not_repeated_on_save(self):
 		invoice = self.make_purchase(self.make_vendor(), vds_service="Security Service", submit=False)

@@ -221,7 +221,8 @@ def create_tds_categories(settings):
 			doc.name = row["name"]
 			doc.category_name = row["label"]
 			doc.tax_deduction_basis = "Net Total"
-			doc.disable_cumulative_threshold = 1
+			# with no cumulative threshold, every bill is taxed and a return gives the tax back
+			doc.disable_cumulative_threshold = 0
 			doc.disable_transaction_threshold = 1
 			add_rates(doc, row["rate"], data["from_date"], data["to_date"], settings)
 

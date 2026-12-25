@@ -7,6 +7,7 @@ from frappe.utils import add_days, flt, getdate
 
 from erpnext.regional.bangladesh.vat import (
 	get_invoices,
+	get_other_tax_warning,
 	get_required_settings,
 	get_value_by_rate,
 	validate_period,
@@ -156,9 +157,11 @@ def get_adjustments(filters, settings, purchases):
 
 
 def get_message(filters, settings):
-	return _(
+	message = _(
 		"These are the figures for Mushak 9.1, taken from submitted invoices, certificates and adjustments dated {0} to {1}. Check them against the form before you file."
 	).format(frappe.format(filters.from_date, "Date"), frappe.format(filters.to_date, "Date"))
+	warning = get_other_tax_warning(filters, settings)
+	return f"{message}<br>{warning}" if warning else message
 
 
 def get_summary(net):

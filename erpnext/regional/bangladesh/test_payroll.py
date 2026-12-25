@@ -6,7 +6,7 @@ import unittest
 import frappe
 
 from erpnext.regional.bangladesh.payroll import apply_salary_exemption, is_payroll_installed, setup_payroll
-from erpnext.regional.bangladesh.test_bangladesh import COMPANY, BangladeshTestCase
+from erpnext.regional.bangladesh.test_bangladesh import COMPANY, BangladeshTestCase, make_company
 
 
 @unittest.skipUnless(is_payroll_installed(), "The HR app is not installed")
@@ -23,3 +23,14 @@ class TestPayroll(BangladeshTestCase):
 		# without the exemption the tax of the slabs is kept, apart from the minimum
 		slab.salary_exemption_percent = 0
 		self.assertEqual(apply_salary_exemption(7000, 1200000, slab, {}, {}), (7000, 0))
+
+	def test_setup_completes_an_older_chart(self):
+		company = make_company("Standard", name="_Test BD Old Chart", abbr="_TOC").name
+		setup_payroll(company)
+		for component in ("Basic Salary", "Festival Bonus", "Provident Fund (Employee)", "Salary Tax"):
+			self.assertTrue(
+				frappe.db.exists("Salary Component Account", {"parent": component, "company": company}),
+				component,
+			)
+		employer = {"parent": "Provident Fund (Employer)", "company": company}
+		self.assertTrue(frappe.db.get_value("Salary Component Account", employer, "liability_account"))

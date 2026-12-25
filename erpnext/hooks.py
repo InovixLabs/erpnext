@@ -498,6 +498,7 @@ doc_events = {
 	},
 	"Company": {
 		"after_rename": "erpnext.regional.rename_vat_settings",
+		"on_trash": "erpnext.regional.bangladesh.utils.delete_settings",
 	},
 	"Address": {
 		"validate": [
@@ -717,6 +718,9 @@ get_payment_entries_for_bank_clearance = (
 get_entries_for_bank_clearance_summary = "erpnext.accounts.report.bank_clearance_summary.bank_clearance_summary.get_entries_for_bank_clearance_summary"
 
 get_entries_for_bank_reconciliation_statement = "erpnext.accounts.report.bank_reconciliation_statement.bank_reconciliation_statement.get_entries_for_bank_reconciliation_statement"
+
+# settings that stay when a company's transactions are deleted
+company_data_to_be_ignored = ["Bangladesh Tax Settings"]
 
 regional_overrides = {
 	"Bangladesh": {

@@ -69,8 +69,8 @@ class VATAdjustment(Document):
 			self.input_vat + self.vds_receivable + self.other_decrease + self.credit_brought_forward, 2
 		)
 		net = flt(self.total_due - self.total_credit, 2)
-		self.net_payable = max(net, 0)
-		self.credit_carried_forward = max(-net, 0)
+		self.net_payable = max(0, net)
+		self.credit_carried_forward = max(0, -net)
 		self.due_date = add_days(self.to_date, settings.vat_return_due_days or 0)
 		self.set_onload("warnings", self.get_warnings(settings, unpaid))
 

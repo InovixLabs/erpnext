@@ -3,13 +3,22 @@
 
 from frappe import _
 
-from erpnext.regional.bangladesh.vat import get_invoices, get_required_settings, validate_period
+from erpnext.regional.bangladesh.vat import (
+	get_invoices,
+	get_other_tax_warning,
+	get_required_settings,
+	validate_period,
+)
 
 
 def execute(filters=None):
 	filters = validate_period(filters)
 	settings = get_required_settings(filters.company)
-	return get_columns(), get_data(filters, settings)
+	return (
+		get_columns(),
+		get_data(filters, settings),
+		get_other_tax_warning(filters, settings, ("Sales Invoice",)),
+	)
 
 
 def get_data(filters, settings):

@@ -17,7 +17,8 @@ frappe.ui.form.on("Bangladesh Tax Settings", {
 					"Choose the company and press Set Up Taxes. It creates the missing accounts, VAT templates and TDS categories. Nothing that exists is changed."
 				)
 			);
-			frm.page.set_primary_action(__("Set Up Taxes"), () => first_setup(frm));
+			// a custom button, because Save takes the main place as soon as a field is filled in
+			frm.add_custom_button(__("Set Up Taxes"), () => first_setup(frm)).addClass("btn-primary");
 			return;
 		}
 		frm.set_intro(

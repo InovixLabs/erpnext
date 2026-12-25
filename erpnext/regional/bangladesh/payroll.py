@@ -43,10 +43,12 @@ def setup_payroll(company):
 	set_payroll_account(company)
 	data = load("payroll")
 	return [
+		*create_accounts(company, data["components"]),
 		*create_components(company, data["components"]),
 		*create_payroll_period(company, data["period"]),
 		*create_tax_slabs(company, data),
 		*create_salary_structure(company, data),
+		*assign_holiday_list(company),
 	]
 
 
@@ -99,6 +101,65 @@ def make_payroll_fields():
 		},
 		ignore_validate=True,
 	)
+
+
+def create_accounts(company, components):
+	"""Add the payroll accounts that the company's chart does not have, as charts made earlier lack them."""
+	needed = {}
+	for row in components:
+		root_type = "Liability" if row["type"] == "Deduction" else "Expense"
+		needed.setdefault(row["account"], root_type)
+		if row.get("liability_account"):
+			needed.setdefault(row["liability_account"], "Liability")
+
+	created = []
+	for account_name, root_type in needed.items():
+		if frappe.db.exists("Account", {"company": company, "account_name": account_name, "is_group": 0}):
+			continue
+		doc = frappe.get_doc(
+			{
+				"doctype": "Account",
+				"company": company,
+				"account_name": account_name,
+				"parent_account": get_parent_account(company, root_type),
+			}
+		).insert(ignore_permissions=True)
+		created.append(("Account", doc.name))
+	return created
+
+
+def get_parent_account(company, root_type):
+	names = (
+		("Employee Costs", "Indirect Expenses")
+		if root_type == "Expense"
+		else ("Current Liabilities", "Accounts Payable")
+	)
+	group = {"company": company, "root_type": root_type, "is_group": 1}
+	for name in names:
+		if parent := frappe.db.get_value("Account", {**group, "account_name": name}):
+			return parent
+	return frappe.db.get_value("Account", group, order_by="lft asc")
+
+
+def assign_holiday_list(company):
+	"""The HR app ignores the company's default holiday list until it is assigned."""
+	holiday_list = frappe.db.get_value("Company", company, "default_holiday_list")
+	if not holiday_list or not frappe.db.exists("DocType", "Holiday List Assignment"):
+		return []
+	if frappe.db.exists("Holiday List Assignment", {"assigned_to": company, "docstatus": 1}):
+		return []
+	doc = frappe.get_doc(
+		{
+			"doctype": "Holiday List Assignment",
+			"applicable_for": "Company",
+			"assigned_to": company,
+			"holiday_list": holiday_list,
+			"from_date": frappe.db.get_value("Holiday List", holiday_list, "from_date"),
+		}
+	)
+	doc.flags.ignore_permissions = True
+	doc.submit()
+	return [("Holiday List Assignment", doc.name)]
 
 
 def create_components(company, components):

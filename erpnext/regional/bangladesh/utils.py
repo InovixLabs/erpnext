@@ -31,23 +31,31 @@ def validate_party(doc, method=None):
 	if not settings:
 		return
 
+	# check only what changed, so that a record saved before these rules can still be used
 	doc.bin_no = clean_number(doc.bin_no)
-	check_length(_("BIN"), doc.bin_no, settings.bin_length)
+	if doc.has_value_changed("bin_no"):
+		check_length(_("BIN"), doc.bin_no, settings.bin_length)
 
 	# a foreign party's tax ID does not follow the TIN format
 	country = doc.get("country")
-	if doc.tax_id and (not country or country == "Bangladesh") and doc.vat_status != "Foreign Vendor":
+	if (
+		doc.tax_id
+		and doc.has_value_changed("tax_id")
+		and (not country or country == "Bangladesh")
+		and doc.vat_status != "Foreign Vendor"
+	):
 		check_length(_("TIN"), clean_number(doc.tax_id), settings.tin_length)
 
-	if doc.vat_status and not doc.bin_no:
+	if (
+		doc.vat_status
+		and not doc.bin_no
+		and (doc.has_value_changed("vat_status") or doc.has_value_changed("bin_no"))
+	):
 		if frappe.get_cached_value("VAT Registration Status", doc.vat_status, "requires_bin"):
 			frappe.throw(
 				_("BIN is required because the Tax Status is {0}.").format(frappe.bold(doc.vat_status)),
 				title=_("BIN Missing"),
 			)
-
-	if doc.doctype == "Supplier" and settings.use_psr_rule:
-		set_psr_group(doc, settings)
 
 
 def get_party_settings():
@@ -55,8 +63,8 @@ def get_party_settings():
 	company = frappe.defaults.get_user_default("Company") or frappe.db.get_single_value(
 		"Global Defaults", "default_company"
 	)
-	if settings := get_settings(company):
-		return settings
+	if company:
+		return get_settings(company)
 	if name := frappe.db.get_value(SETTINGS, {}, "name", order_by="creation asc"):
 		return frappe.get_cached_doc(SETTINGS, name)
 
@@ -84,13 +92,42 @@ def has_valid_psr(party, on_date=None):
 	return not valid_till or getdate(valid_till) >= getdate(on_date)
 
 
-def set_psr_group(doc, settings, party=None, on_date=None):
-	"""Pick the withholding group from the PSR, leaving any other group the user chose."""
+def set_psr_group(doc, settings, party):
+	"""Pick the withholding group from the PSR, leaving any other group the user chose.
+
+	The group is set on each bill and not on the vendor: vendors are shared with companies that do not
+	use this rule, and a category without a rate for the group could not be used at all."""
 	automatic = {None, "", settings.psr_available_group, settings.psr_missing_group}
 	if doc.get("tax_withholding_group") not in automatic:
 		return
-	doc.tax_withholding_group = (
-		settings.psr_available_group if has_valid_psr(party or doc, on_date) else settings.psr_missing_group
+
+	valid = has_valid_psr(party, doc.posting_date)
+	group = settings.psr_available_group if valid else settings.psr_missing_group
+	without = [c for c in get_categories(doc, party) if not has_group_rate(c, group, doc.posting_date)]
+	doc.tax_withholding_group = None if without else group
+	if without and not valid:
+		frappe.msgprint(
+			_("{0} has no TDS rate for the group {1}, so the normal rate is used for this vendor.").format(
+				frappe.bold(", ".join(without)), frappe.bold(group)
+			),
+			indicator="orange",
+			alert=True,
+		)
+
+
+def get_categories(doc, party):
+	if doc.doctype == "Purchase Invoice":
+		categories = {d.tax_withholding_category or party.tax_withholding_category for d in doc.items}
+	else:
+		categories = {doc.get("tax_withholding_category") or party.tax_withholding_category}
+	return sorted(filter(None, categories))
+
+
+def has_group_rate(category, group, on_date):
+	return any(
+		row.tax_withholding_group == group
+		and getdate(row.from_date) <= getdate(on_date) <= getdate(row.to_date)
+		for row in frappe.get_cached_doc("Tax Withholding Category", category).rates
 	)
 
 
@@ -115,9 +152,12 @@ def set_withholding_group(doc, method=None):
 
 	if supplier:
 		party = frappe.db.get_value(
-			"Supplier", supplier, ["psr_available", "psr_valid_till", "tax_withholding_group"], as_dict=True
+			"Supplier",
+			supplier,
+			["psr_available", "psr_valid_till", "tax_withholding_category"],
+			as_dict=True,
 		)
-		set_psr_group(doc, settings, party, doc.posting_date)
+		set_psr_group(doc, settings, party)
 
 
 def get_vds_rate(service, on_date, amount=None):
@@ -148,7 +188,23 @@ def apply_vds(doc):
 
 	doc.total_vds = flt(total, doc.precision("total_vds"))
 	if update_vds_row(doc, settings.vds_payable_account):
+		payable = doc.grand_total
 		doc.calculate_taxes_and_totals()
+		if flt(payable - doc.grand_total, doc.precision("grand_total")):
+			update_amounts_due(doc)
+
+
+def update_amounts_due(doc):
+	"""Advances, payment schedule and paid amount were worked out before VDS changed the total."""
+	from erpnext.accounts.services.payment_schedule import PaymentScheduleService
+
+	if doc.is_return:
+		return
+	if doc.allocate_advances_automatically and not doc.is_paid:
+		doc.set_advances()
+		doc.calculate_taxes_and_totals()
+	PaymentScheduleService(doc).validate_all_documents_schedule()
+	doc.calculate_paid_amount()
 
 
 def clear_line_vds(item):
@@ -169,7 +225,8 @@ def set_line_vds(doc, item, usual_service):
 		return 0
 
 	service = frappe.get_cached_doc("VDS Service", item.vds_service)
-	if not doc.edit_vds_rates:
+	# a return reverses the VDS at the rate of the original invoice
+	if not doc.edit_vds_rates and not (doc.is_return and doc.return_against):
 		if service.skip_when_mushak_63 and doc.mushak_63_no:
 			item.vds_rate = 0
 			item.vds_note = _("No VDS: Mushak 6.3 received")
@@ -221,6 +278,12 @@ def update_vds_row(doc, account):
 def reset_idx(doc):
 	for idx, row in enumerate(doc.taxes, 1):
 		row.idx = idx
+
+
+def delete_settings(doc, method=None):
+	"""on_trash of Company: the settings belong to the company and would block deleting it."""
+	if frappe.db.exists(SETTINGS, doc.name):
+		frappe.delete_doc(SETTINGS, doc.name, ignore_permissions=True, force=True)
 
 
 def validate_certified_invoice(doc, method=None):

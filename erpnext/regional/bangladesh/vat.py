@@ -86,6 +86,37 @@ def get_invoices(doctype, filters):
 	return invoices
 
 
+def get_other_tax_warning(filters, settings, doctypes=("Sales Invoice", "Purchase Invoice")):
+	"""Tax booked on accounts the settings do not know, such as those of an older tax template."""
+	known = {settings.get(df.fieldname) for df in settings.meta.get("fields", {"options": "Account"})}
+	known.update(
+		frappe.get_all(
+			"Tax Withholding Account",
+			filters={"company": filters.company, "parenttype": "Tax Withholding Category"},
+			pluck="account",
+		)
+	)
+	found = {
+		account
+		for doctype in doctypes
+		for invoice in get_invoices(doctype, filters)
+		for account, amount in invoice.taxes.items()
+		if flt(amount, 2) and account not in known
+	}
+	if found:
+		found = frappe.get_all(
+			"Account",
+			filters={"name": ("in", list(found)), "account_type": "Tax"},
+			pluck="name",
+			order_by="name",
+		)
+	if not found:
+		return None
+	return _(
+		"Not included: tax on {0}. If this is VAT, use the new tax templates from now on, and move the balance to the VAT accounts in Bangladesh Tax Settings with a journal."
+	).format(frappe.bold(", ".join(frappe.utils.escape_html(d) for d in found)))
+
+
 def get_value_by_rate(doctype, invoices, accounts):
 	"""{(account, rate): [value, vat]} from the item lines. Lines without VAT are under (None, None)."""
 	if not invoices:
