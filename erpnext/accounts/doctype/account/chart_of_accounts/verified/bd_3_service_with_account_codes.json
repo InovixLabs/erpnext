@@ -501,6 +501,11 @@
      "Travel Expenses": {
       "account_number": "6340",
       "account_category": "Operating Expenses"
+     },
+     "Expense Claims": {
+      "account_number": "6350",
+      "account_type": "Expense Account",
+      "account_category": "Operating Expenses"
      }
     },
     "Professional and Legal": {

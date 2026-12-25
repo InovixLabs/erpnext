@@ -47,10 +47,20 @@ skip_namespaces = [
 [tool.bench.frappe-dependencies]
 frappe = ">=17.0.0-dev,<18.0.0"
 
-[tool.bench.assets]
+[[tool.bench.assets]]
 build_dir = "./banking"
 out_dir = "../erpnext/public/banking"
 index_html_path = "../erpnext/www/banking.html"
+
+[[tool.bench.assets]]
+build_dir = "./employee_app"
+out_dir = "../erpnext/public/employee_app"
+index_html_path = "../erpnext/www/employee_app.html"
+
+[[tool.bench.assets]]
+build_dir = "./roster"
+out_dir = "../erpnext/public/roster"
+index_html_path = "../erpnext/www/roster.html"
 
 [tool.ruff]
 line-length = 110

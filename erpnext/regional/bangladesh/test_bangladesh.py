@@ -61,7 +61,13 @@ class BangladeshTestCase(ERPNextTestSuite):
 
 	def make_vendor(self, name="_Test BD Vendor", **values):
 		return frappe.get_doc(
-			{"doctype": "Supplier", "supplier_name": name, "supplier_group": "_Test Supplier Group", **values}
+			{
+				"doctype": "Supplier",
+				"supplier_name": name,
+				"supplier_group": "_Test Supplier Group",
+				"country": "Bangladesh",
+				**values,
+			}
 		).insert()
 
 	def make_customer(self, name="_Test BD Customer"):

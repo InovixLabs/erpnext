@@ -136,7 +136,7 @@ class HeadlineNumbers {
 	}
 
 	sources() {
-		return this.view.hrms
+		return this.view.expenses
 			? __("Timesheets + purchases + materials + expense claims")
 			: __("Timesheets + purchases + materials");
 	}

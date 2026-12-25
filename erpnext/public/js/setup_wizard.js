@@ -15,12 +15,7 @@ frappe.setup.on("before_load", function () {
 		return;
 	}
 
-	let slides = erpnext.setup.slides_settings;
-	// HR trials get the HRMS persona step instead
-	if (frappe.boot.hr_only_setup) {
-		slides = slides.filter((slide) => slide.name !== "persona");
-	}
-	slides.map(frappe.setup.add_slide);
+	erpnext.setup.slides_settings.map(frappe.setup.add_slide);
 });
 
 erpnext.setup.slides_settings = [

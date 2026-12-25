@@ -90,7 +90,7 @@ export function toView(payload, doc) {
 		closed: phase === "completed" || phase === "cancelled",
 		has_estimate: summary.estimate != null,
 		has_contract: summary.contract != null,
-		hrms: "expenses" in summary.sources,
+		expenses: "expenses" in summary.sources,
 		rate: summary.hours ? labour_cost / summary.hours : 0,
 		sources: sources_of(summary),
 		months: payload.monthly || [],

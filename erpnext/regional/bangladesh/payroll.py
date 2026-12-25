@@ -1,25 +1,20 @@
 # Copyright (c) 2026, ClickNBalance and contributors
 # For license information, please see license.txt
 
-"""Bangladesh payroll, used only when the HR app is installed. All amounts are starting values from
+"""Bangladesh payroll. All amounts are starting values from
 data/payroll.json; the salary structure and the tax slabs are created as drafts, to be reviewed and submitted."""
 
 import frappe
-from frappe import _
 from frappe.custom.doctype.custom_field.custom_field import create_custom_fields
 from frappe.utils import flt
 
-
-def is_payroll_installed():
-	return "hrms" in frappe.get_installed_apps()
+from erpnext.payroll.doctype.income_tax_slab.income_tax_slab import calculate_base_tax_from_tax_slabs
 
 
 def apply_salary_exemption(tax_amount, annual_taxable_earning, tax_slab, eval_globals, eval_locals):
-	"""Overrides hrms' surcharge step: part of the salary is exempt, and there can be a minimum tax."""
+	"""Overrides the surcharge step: part of the salary is exempt, and there can be a minimum tax."""
 	percent = flt(tax_slab.get("salary_exemption_percent"))
 	if percent:
-		from hrms.payroll.doctype.income_tax_slab.income_tax_slab import calculate_base_tax_from_tax_slabs
-
 		exempt = annual_taxable_earning * percent / 100
 		if limit := flt(tax_slab.get("salary_exemption_limit")):
 			exempt = min(exempt, limit)
@@ -35,9 +30,6 @@ def apply_salary_exemption(tax_amount, annual_taxable_earning, tax_slab, eval_gl
 def setup_payroll(company):
 	"""Create what is missing and return [(doctype, name)]. Existing records are not changed."""
 	from erpnext.regional.bangladesh.setup import load
-
-	if not is_payroll_installed():
-		frappe.throw(_("Install the HR and payroll app first."))
 
 	make_payroll_fields()
 	set_payroll_account(company)
@@ -142,7 +134,7 @@ def get_parent_account(company, root_type):
 
 
 def assign_holiday_list(company):
-	"""The HR app ignores the company's default holiday list until it is assigned."""
+	"""Payroll ignores the company's default holiday list until it is assigned."""
 	holiday_list = frappe.db.get_value("Company", company, "default_holiday_list")
 	if not holiday_list or not frappe.db.exists("DocType", "Holiday List Assignment"):
 		return []

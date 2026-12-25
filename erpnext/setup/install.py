@@ -17,6 +17,7 @@ from frappe.permissions import (
 )
 from frappe.utils import cint
 
+from erpnext.hr_core import setup as hr_setup
 from erpnext.manufacturing.doctype.workstation_type.workstation_type import create_default_workstation_types
 from erpnext.setup.doctype.incoterm.incoterm import create_incoterms
 
@@ -53,6 +54,7 @@ def after_install():
 	set_default_print_formats()
 	toggle_hidden_fields()
 	setup_error_guides_and_tracking()
+	hr_setup.after_install()
 	# nosemgrep: frappe-semgrep-rules.rules.frappe-manual-commit -- after_install
 	frappe.db.commit()
 
@@ -496,6 +498,7 @@ DEFAULT_ROLE_PROFILES = {
 
 
 def after_app_install(app_name=None):
+	hr_setup.after_app_install(app_name)
 	if app_name == "crm":
 		from erpnext.crm.frappe_crm_api import remove_allowed_users_on_crm_install
 
@@ -509,6 +512,10 @@ def after_app_uninstall(app_name=None):
 		disable_frappe_crm_data_synchronization_on_crm_uninstall()
 
 		frappe.db.commit()  # nosemgrep
+
+
+def before_app_uninstall(app_name=None):
+	hr_setup.before_app_uninstall(app_name)
 
 
 def remove_external_docs_links():

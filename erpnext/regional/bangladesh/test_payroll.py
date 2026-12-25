@@ -1,15 +1,12 @@
 # Copyright (c) 2026, ClickNBalance and contributors
 # For license information, please see license.txt
 
-import unittest
-
 import frappe
 
-from erpnext.regional.bangladesh.payroll import apply_salary_exemption, is_payroll_installed, setup_payroll
+from erpnext.regional.bangladesh.payroll import apply_salary_exemption, setup_payroll
 from erpnext.regional.bangladesh.test_bangladesh import COMPANY, BangladeshTestCase, make_company
 
 
-@unittest.skipUnless(is_payroll_installed(), "The HR app is not installed")
 class TestPayroll(BangladeshTestCase):
 	def test_setup_and_tax(self):
 		created = setup_payroll(COMPANY)

@@ -23,3 +23,7 @@ node_modules/
 # Banking SPA
 erpnext/public/banking
 erpnext/www/banking.html
+erpnext/public/employee_app
+erpnext/www/employee_app.html
+erpnext/public/roster
+erpnext/www/roster.html

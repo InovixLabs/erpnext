@@ -1,0 +1,8 @@
+{
+	"name": "ClickNBalance",
+	"integrations": {},
+	"type": "vue",
+	"server": {
+		"url": "http://localhost:8080/"
+	}
+}

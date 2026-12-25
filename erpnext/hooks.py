@@ -43,18 +43,21 @@ code_only_modules = {
 	# Maintenance schedules and visits are after-sales upkeep of what was sold, so they live in a
 	# Maintenance section of the Quality sidebar.
 	"Maintenance": ["Quality Management"],
+	# HR holds the records; its pages are split over the sidebars of the other HR modules.
+	"HR": ["HR Setup"],
 }
 
 develop_version = "17.x.x-develop"
 
-app_include_js = "erpnext.bundle.js"
-app_include_css = "erpnext.bundle.css"
+app_include_js = ["erpnext.bundle.js", "hr.bundle.js"]
+app_include_css = ["erpnext.bundle.css", "hr.bundle.css"]
 web_include_css = "erpnext-web.bundle.css"
 email_css = "email_erpnext.bundle.css"
 
 app_include_icons = [
 	"/assets/erpnext/icons/pos-icons.svg",
 	"/assets/erpnext/icons/module-icons.svg",
+	"/assets/erpnext/hr/icons/module-icons.svg",
 ]
 
 web_include_icons = [
@@ -78,6 +81,17 @@ doctype_js = {
 	"Event": "public/js/event.js",
 	"Newsletter": "public/js/newsletter.js",
 	"Contact": "public/js/contact.js",
+	"Employee": [
+		"public/hr/js/erpnext/employee.js",
+		"public/hr/js/erpnext/employee_overview.js",
+	],
+	"Company": "public/hr/js/erpnext/company.js",
+	"Department": "public/hr/js/erpnext/department.js",
+	"Timesheet": "public/hr/js/erpnext/timesheet.js",
+	"Payment Entry": "public/hr/js/erpnext/payment_entry.js",
+	"Journal Entry": "public/hr/js/erpnext/journal_entry.js",
+	"Delivery Trip": "public/hr/js/erpnext/delivery_trip.js",
+	"Bank Transaction": "public/hr/js/erpnext/bank_transaction.js",
 }
 doctype_list_js = {
 	"Code List": [
@@ -90,6 +104,23 @@ doctype_list_js = {
 
 page_js = {"print": "public/js/print.js"}
 
+# HR and Payroll add to these doctypes
+override_doctype_class = {
+	"Employee": "erpnext.hr_core.overrides.employee_master.EmployeeMaster",
+	"Timesheet": "erpnext.hr_core.overrides.employee_timesheet.EmployeeTimesheet",
+	"Payment Entry": "erpnext.hr_core.overrides.employee_payment_entry.EmployeePaymentEntry",
+	"Project": "erpnext.hr_core.overrides.employee_project.EmployeeProject",
+}
+
+override_doctype_dashboards = {
+	"Employee": "erpnext.hr_core.overrides.dashboard_overrides.get_dashboard_for_employee",
+	"Holiday List": "erpnext.hr_core.overrides.dashboard_overrides.get_dashboard_for_holiday_list",
+	"Task": "erpnext.hr_core.overrides.dashboard_overrides.get_dashboard_for_project",
+	"Project": "erpnext.hr_core.overrides.dashboard_overrides.get_dashboard_for_project",
+	"Timesheet": "erpnext.hr_core.overrides.dashboard_overrides.get_dashboard_for_timesheet",
+	"Bank Account": "erpnext.hr_core.overrides.dashboard_overrides.get_dashboard_for_bank_account",
+}
+
 extend_doctype_class = {"Address": "erpnext.accounts.custom.address.ERPNextAddress"}
 
 override_whitelisted_methods = {
@@ -101,13 +132,20 @@ welcome_email = "erpnext.setup.utils.welcome_email"
 
 # setup wizard
 setup_wizard_requires = "assets/erpnext/js/setup_wizard.js"
-setup_wizard_stages = "erpnext.setup.setup_wizard.setup_wizard.get_setup_stages"
+setup_wizard_stages = [
+	"erpnext.setup.setup_wizard.setup_wizard.get_setup_stages",
+	"erpnext.hr_core.setup_wizard.get_setup_stages",
+]
 
 after_install = "erpnext.setup.install.after_install"
-after_migrate = "erpnext.setup.install.remove_external_docs_links"
+after_migrate = [
+	"erpnext.setup.install.remove_external_docs_links",
+	"erpnext.hr_core.setup.update_select_perm_after_install",
+]
 
 after_app_install = "erpnext.setup.install.after_app_install"
 after_app_uninstall = "erpnext.setup.install.after_app_uninstall"
+before_app_uninstall = "erpnext.setup.install.before_app_uninstall"
 
 # patches that must stop the migration when they fail, even with `bench migrate --skip-failing`
 never_skip_patches = [
@@ -155,9 +193,9 @@ jinja = {
 # website
 webform_list_context = "erpnext.controllers.website_list_for_contact.get_webform_list_context"
 
-calendars = ["Task", "Work Order", "Sales Order", "Holiday List", "ToDo"]
+calendars = ["Task", "Work Order", "Sales Order", "Holiday List", "ToDo", "Leave Application"]
 
-website_generators = ["BOM", "Sales Partner"]
+website_generators = ["BOM", "Sales Partner", "Job Opening"]
 
 website_context = {
 	"favicon": "/assets/erpnext/images/clicknbalance-icon.svg",
@@ -263,6 +301,9 @@ website_route_rules = [
 	{"from_route": "/project", "to_route": "Project"},
 	{"from_route": "/tasks", "to_route": "Task"},
 	{"from_route": "/banking/<path:app_path>", "to_route": "banking"},
+	{"from_route": "/employee-app", "to_route": "employee_app"},
+	{"from_route": "/employee-app/<path:app_path>", "to_route": "employee_app"},
+	{"from_route": "/hr/<path:app_path>", "to_route": "roster"},
 ]
 
 standard_navbar_items = [
@@ -429,6 +470,7 @@ period_closing_doctypes = [
 	"Purchase Receipt",
 	"Stock Reconciliation",
 	"Subcontracting Receipt",
+	"Payroll Entry",
 ]
 
 sqlite_search = ["erpnext.stock.doctype.item.item_search.ItemSearch"]
@@ -449,7 +491,10 @@ doc_events = {
 	},
 	"User": {
 		"after_insert": "frappe.contacts.doctype.contact.contact.update_contact",
-		"validate": "erpnext.setup.doctype.employee.employee.validate_employee_role",
+		"validate": [
+			"erpnext.setup.doctype.employee.employee.validate_employee_role",
+			"erpnext.hr_core.overrides.employee_master.update_approver_user_roles",
+		],
 		"on_update": "erpnext.portal.utils.set_default_role",
 	},
 	"Communication": {
@@ -495,10 +540,22 @@ doc_events = {
 	},
 	"Payment Entry": {
 		"on_trash": "erpnext.regional.check_deletion_permission",
+		"on_submit": "erpnext.hr.doctype.expense_claim.expense_claim.update_payment_for_expense_claim",
+		"on_cancel": "erpnext.hr.doctype.expense_claim.expense_claim.update_payment_for_expense_claim",
+		"on_update_after_submit": "erpnext.hr.doctype.expense_claim.expense_claim.update_payment_for_expense_claim",
 	},
 	"Company": {
 		"after_rename": "erpnext.regional.rename_vat_settings",
-		"on_trash": "erpnext.regional.bangladesh.utils.delete_settings",
+		"on_trash": [
+			"erpnext.regional.bangladesh.utils.delete_settings",
+			"erpnext.hr_core.overrides.company.handle_linked_docs",
+		],
+		"validate": "erpnext.hr_core.overrides.company.validate_default_accounts",
+		"on_update": [
+			"erpnext.hr_core.overrides.company.make_company_fixtures",
+			"erpnext.hr_core.overrides.company.set_default_hr_accounts",
+			"erpnext.hr_core.overrides.company.set_expense_claim_type_accounts",
+		],
 	},
 	"Address": {
 		"validate": [
@@ -518,6 +575,52 @@ doc_events = {
 	},
 	"Integration Request": {
 		"validate": "erpnext.accounts.doctype.payment_request.payment_request.validate_payment"
+	},
+	"Holiday List": {
+		"on_update": "erpnext.hr_core.utils.holiday_list.invalidate_cache",
+		"on_trash": "erpnext.hr_core.utils.holiday_list.invalidate_cache",
+	},
+	"Timesheet": {
+		"validate": "erpnext.hr.utils.validate_active_employee",
+	},
+	"Unreconcile Payment": {
+		"on_submit": "erpnext.hr.doctype.expense_claim.expense_claim.update_payment_for_expense_claim",
+	},
+	"Journal Entry": {
+		"validate": "erpnext.hr.doctype.expense_claim.expense_claim.validate_expense_claim_in_jv",
+		"on_submit": [
+			"erpnext.hr.doctype.expense_claim.expense_claim.update_payment_for_expense_claim",
+			"erpnext.hr.doctype.full_and_final_statement.full_and_final_statement.update_full_and_final_statement_status",
+			"erpnext.payroll.doctype.salary_withholding.salary_withholding.update_salary_withholding_payment_status",
+		],
+		"on_update_after_submit": "erpnext.hr.doctype.expense_claim.expense_claim.update_payment_for_expense_claim",
+		"on_cancel": [
+			"erpnext.hr.doctype.expense_claim.expense_claim.update_payment_for_expense_claim",
+			"erpnext.payroll.doctype.salary_slip.salary_slip.unlink_ref_doc_from_salary_slip",
+			"erpnext.hr.doctype.full_and_final_statement.full_and_final_statement.update_full_and_final_statement_status",
+			"erpnext.payroll.doctype.salary_withholding.salary_withholding.update_salary_withholding_payment_status",
+		],
+	},
+	"Loan": {
+		"validate": "erpnext.hr.utils.validate_loan_repay_from_salary",
+	},
+	"Employee": {
+		"validate": "erpnext.hr_core.overrides.employee_master.validate_onboarding_process",
+		"on_update": [
+			"erpnext.hr_core.overrides.employee_master.update_approver_role",
+			"erpnext.hr_core.overrides.employee_master.publish_update",
+		],
+		"after_insert": [
+			"erpnext.hr_core.overrides.employee_master.update_job_applicant_and_offer",
+		],
+		"on_trash": "erpnext.hr_core.overrides.employee_master.update_employee_transfer",
+		"after_delete": "erpnext.hr_core.overrides.employee_master.publish_update",
+	},
+	"Project": {
+		"validate": "erpnext.hr_core.controllers.employee_boarding_controller.update_employee_boarding_status",
+	},
+	"Task": {
+		"on_update": "erpnext.hr_core.controllers.employee_boarding_controller.update_task",
 	},
 }
 
@@ -560,7 +663,11 @@ scheduler_events = {
 		"erpnext.projects.doctype.project.project.hourly_reminder",
 		"erpnext.support.doctype.service_level_agreement.service_level_agreement.fail_overdue_agreements",
 	],
-	"hourly_long": [],
+	"hourly_long": [
+		"erpnext.hr.doctype.shift_type.shift_type.update_last_sync_of_checkin",
+		"erpnext.hr.doctype.shift_type.shift_type.process_auto_attendance_for_all_shifts",
+		"erpnext.hr.doctype.shift_schedule_assignment.shift_schedule_assignment.process_auto_shift_creation",
+	],
 	"hourly_maintenance": [
 		"erpnext.crm.doctype.appointment.appointment.handle_expired_unverified_appointments",
 		"erpnext.stock.doctype.repost_item_valuation.repost_item_valuation.repost_entries",
@@ -571,8 +678,18 @@ scheduler_events = {
 		"erpnext.utilities.doctype.video.video.update_youtube_data",
 		"erpnext.accounts.doctype.bank_transaction_rule.bank_transaction_rule.scheduler_run_rule_evaluation",
 	],
-	"daily": [],
-	"daily_long": [],
+	"daily": [
+		"erpnext.hr_core.controllers.employee_reminders.send_birthday_reminders",
+		"erpnext.hr_core.controllers.employee_reminders.send_work_anniversary_reminders",
+		"erpnext.hr.doctype.interview.interview.send_daily_feedback_reminder",
+		"erpnext.hr.doctype.shift_assignment.shift_assignment.mark_expired_shift_assignments_as_inactive",
+		"erpnext.hr.doctype.job_opening.job_opening.close_expired_job_openings",
+	],
+	"daily_long": [
+		"erpnext.hr.doctype.leave_ledger_entry.leave_ledger_entry.process_expired_allocation",
+		"erpnext.hr.utils.generate_leave_encashment",
+		"erpnext.hr.utils.allocate_earned_leaves",
+	],
 	"daily_maintenance": [
 		"erpnext.support.doctype.issue.issue.auto_close_tickets",
 		"erpnext.crm.doctype.opportunity.opportunity.auto_close_opportunity",
@@ -607,10 +724,17 @@ scheduler_events = {
 	"weekly": [
 		"erpnext.accounts.utils.auto_create_exchange_rate_revaluation_weekly",
 		"erpnext.stock.stock_ledger_audit.audit_stock_ledger_entries",
+		"erpnext.hr_core.controllers.employee_reminders.send_reminders_in_advance_weekly",
 	],
 	"monthly_long": [
 		"erpnext.accounts.deferred_revenue.process_deferred_accounting",
 		"erpnext.accounts.utils.auto_create_exchange_rate_revaluation_monthly",
+	],
+	"all": [
+		"erpnext.hr.doctype.interview.interview.send_interview_reminder",
+	],
+	"monthly": [
+		"erpnext.hr_core.controllers.employee_reminders.send_reminders_in_advance_monthly",
 	],
 }
 
@@ -635,15 +759,16 @@ payment_gateway_enabled = "erpnext.accounts.utils.create_payment_gateway_account
 communication_doctypes = ["Customer", "Supplier"]
 
 advance_payment_receivable_doctypes = ["Sales Order"]
-advance_payment_payable_doctypes = ["Purchase Order"]
+advance_payment_payable_doctypes = ["Purchase Order", "Leave Encashment", "Gratuity", "Employee Advance"]
 
-invoice_doctypes = ["Sales Invoice", "Purchase Invoice"]
+invoice_doctypes = ["Sales Invoice", "Purchase Invoice", "Expense Claim"]
 
 bank_reconciliation_doctypes = [
 	"Payment Entry",
 	"Journal Entry",
 	"Purchase Invoice",
 	"Sales Invoice",
+	"Expense Claim",
 ]
 
 accounting_dimension_doctypes = [
@@ -701,13 +826,19 @@ accounting_dimension_doctypes = [
 	"Asset Movement Item",
 	"Asset Depreciation Schedule",
 	"Advance Taxes and Charges",
+	"Expense Claim",
+	"Expense Claim Detail",
+	"Expense Taxes and Charges",
+	"Payroll Entry",
+	"Leave Encashment",
 ]
 
 subscription_doctypes = ["Sales Invoice", "Purchase Invoice", "Payment Request", "POS Invoice"]
 
-get_matching_queries = (
-	"erpnext.accounts.doctype.bank_reconciliation_tool.bank_reconciliation_tool.get_matching_queries"
-)
+get_matching_queries = [
+	"erpnext.accounts.doctype.bank_reconciliation_tool.bank_reconciliation_tool.get_matching_queries",
+	"erpnext.hr.utils.get_matching_queries",
+]
 
 get_amounts_not_reflected_in_system_for_bank_reconciliation_statement = "erpnext.accounts.report.bank_reconciliation_statement.bank_reconciliation_statement.get_amounts_not_reflected_in_system_for_bank_reconciliation_statement"
 
@@ -720,12 +851,24 @@ get_entries_for_bank_clearance_summary = "erpnext.accounts.report.bank_clearance
 get_entries_for_bank_reconciliation_statement = "erpnext.accounts.report.bank_reconciliation_statement.bank_reconciliation_statement.get_entries_for_bank_reconciliation_statement"
 
 # settings that stay when a company's transactions are deleted
-company_data_to_be_ignored = ["Bangladesh Tax Settings"]
+company_data_to_be_ignored = [
+	"Bangladesh Tax Settings",
+	"Salary Component Account",
+	"Expense Claim Account",
+	"Salary Structure",
+	"Salary Structure Assignment",
+	"Payroll Period",
+	"Income Tax Slab",
+	"Leave Period",
+	"Leave Policy Assignment",
+	"Employee Onboarding Template",
+	"Employee Separation Template",
+]
 
 regional_overrides = {
 	"Bangladesh": {
 		"erpnext.controllers.accounts_controller.validate_regional": "erpnext.regional.bangladesh.utils.apply_vds",
-		"hrms.payroll.doctype.income_tax_slab.income_tax_slab.apply_surcharge_with_marginal_relief": "erpnext.regional.bangladesh.payroll.apply_salary_exemption",
+		"erpnext.payroll.doctype.income_tax_slab.income_tax_slab.apply_surcharge_with_marginal_relief": "erpnext.regional.bangladesh.payroll.apply_salary_exemption",
 	},
 	"France": {"erpnext.tests.test_regional.test_method": "erpnext.regional.france.utils.test_method"},
 	"United Arab Emirates": {
@@ -738,6 +881,11 @@ regional_overrides = {
 	"Italy": {
 		"erpnext.controllers.taxes_and_totals.update_itemised_tax_data": "erpnext.regional.italy.utils.update_itemised_tax_data",
 		"erpnext.controllers.accounts_controller.validate_regional": "erpnext.regional.italy.utils.sales_invoice_validate",
+	},
+	"India": {
+		"erpnext.hr.utils.calculate_annual_eligible_hra_exemption": "erpnext.hr_core.regional.india.utils.calculate_annual_eligible_hra_exemption",
+		"erpnext.hr.utils.calculate_hra_exemption_for_period": "erpnext.hr_core.regional.india.utils.calculate_hra_exemption_for_period",
+		"erpnext.hr.utils.calculate_tax_with_marginal_relief": "erpnext.hr_core.regional.india.utils.calculate_tax_with_marginal_relief",
 	},
 }
 user_data_fields = [
@@ -783,12 +931,22 @@ global_search_doctypes = {
 		{"doctype": "Serial No", "index": 23},
 		{"doctype": "Batch", "index": 24},
 		{"doctype": "Employee", "index": 25},
+		{"doctype": "Salary Slip", "index": 26},
+		{"doctype": "Leave Application", "index": 27},
+		{"doctype": "Expense Claim", "index": 28},
+		{"doctype": "Employee Grade", "index": 29},
+		{"doctype": "Job Opening", "index": 30},
+		{"doctype": "Job Applicant", "index": 31},
+		{"doctype": "Job Offer", "index": 32},
+		{"doctype": "Salary Structure Assignment", "index": 33},
+		{"doctype": "Appraisal", "index": 34},
 	],
 }
 
 ignore_links_on_delete = [
 	"Asset Activity",
 	"Tax Withholding Entry",
+	"PWA Notification",
 ]
 
 additional_timeline_content = {"*": ["erpnext.telephony.doctype.call_log.call_log.get_linked_call_logs"]}
@@ -824,6 +982,7 @@ repost_allowed_doctypes = [
 	"Journal Entry",
 	"Payment Entry",
 	"Purchase Receipt",
+	"Expense Claim",
 ]
 
 
@@ -838,3 +997,13 @@ data_import_providers = {
 # Expose method source code through the API discovery endpoints. Safe for open
 # source apps and helps API clients understand what a method does.
 expose_discovery_source = True
+
+audit_trail_doctypes = [
+	"Expense Claim",
+	"Payroll Entry",
+	"Salary Slip",
+	"Leave Encashment",
+	"Gratuity",
+]
+
+employee_holiday_list = ["erpnext.hr_core.utils.holiday_list.get_holiday_list_for_employee"]

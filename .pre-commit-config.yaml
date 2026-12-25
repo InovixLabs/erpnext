@@ -28,6 +28,9 @@ repos:
         # Ignore any files that might contain jinja / bundles
         exclude: |
             (?x)^(
+                employee_app/.*|
+                roster/.*|
+                erpnext/hr/doctype/employee_(promotion|transfer)/.*.js|
                 erpnext/public/dist/.*|
                 cypress/.*|
                 .*node_modules.*|
@@ -44,6 +47,9 @@ repos:
         # Ignore any files that might contain jinja / bundles
         exclude: |
             (?x)^(
+                employee_app/.*|
+                roster/.*|
+                erpnext/hr/doctype/employee_(promotion|transfer)/.*.js|
                 erpnext/public/dist/.*|
                 cypress/.*|
                 .*node_modules.*|
