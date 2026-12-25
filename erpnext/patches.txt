@@ -266,6 +266,7 @@ erpnext.patches.v16_0.convert_hide_currency_symbol_to_check
 erpnext.patches.v16_0.deduplicate_bank_account_balances
 
 erpnext.patches.v17_0.adopt_hr_modules
+erpnext.patches.v17_0.reorganise_menu
 
 [post_model_sync]
 erpnext.patches.v15_0.rename_gross_purchase_amount_to_net_purchase_amount
@@ -598,3 +599,4 @@ erpnext.patches.v16_0.drop_warehouse_serial_no_index_from_serial_and_batch_entry
 erpnext.patches.v17_0.apply_clicknbalance_branding
 erpnext.patches.v17_0.setup_error_guides_and_bangladesh
 erpnext.patches.v17_0.add_hr_and_payroll
+erpnext.patches.v17_0.finish_menu_reorganisation

@@ -24,7 +24,7 @@ add_to_apps_screen = [
 
 # Modules that are only accessible via code and not via the UI. These modules are not shown in the sidebar or in the modules list.
 code_only_modules = {
-	# Integrations and Utilities are a handful of settings and tools each, so they sit in the Setup
+	# Integrations and Utilities are a handful of settings and tools each, so they sit in the Settings
 	# sidebar with the rest of the configuration rather than taking two places in the dock.
 	"ClickNBalance Integrations": ["Setup"],
 	"Utilities": ["Setup"],
@@ -40,11 +40,24 @@ code_only_modules = {
 	# Its records are country-specific tax settings and returns, so they sit with the rest of the
 	# tax setup and reports in Accounts.
 	"Regional": ["Accounts"],
-	# Maintenance schedules and visits are after-sales upkeep of what was sold, so they live in a
-	# Maintenance section of the Quality sidebar.
-	"Maintenance": ["Quality Management"],
-	# HR holds the records; its pages are split over the sidebars of the other HR modules.
-	"HR": ["HR Setup"],
+	# Maintenance schedules and visits are after-sales upkeep of what was sold, so they sit with the
+	# issues and warranty claims in Support.
+	"Maintenance": ["Support"],
+	# Leads and opportunities are the start of a sale, so they are a folder of the Sales sidebar.
+	"CRM": ["Selling"],
+	# Inspections and quality goals are a folder of the Manufacturing sidebar.
+	"Quality Management": ["Manufacturing"],
+	"Portal": ["Setup"],
+	# HR holds the records. Everything about people is one sidebar, Employees, and everything about
+	# pay is another, Payroll.
+	"HR": ["HR Setup", "Payroll"],
+	"Shift and Attendance": ["HR Setup"],
+	"Leaves": ["HR Setup"],
+	"Expenses": ["HR Setup"],
+	"Recruitment": ["HR Setup"],
+	"Performance": ["HR Setup"],
+	"Tenure": ["HR Setup"],
+	"Tax and Benefits": ["Payroll"],
 }
 
 develop_version = "17.x.x-develop"
@@ -490,6 +503,7 @@ doc_events = {
 		"validate": "erpnext.stock.doctype.company_restriction.company_restriction.validate_allowed_companies",
 	},
 	"User": {
+		"before_validate": "erpnext.setup.default_menu.set_menu_of_role_profile",
 		"after_insert": "frappe.contacts.doctype.contact.contact.update_contact",
 		"validate": [
 			"erpnext.setup.doctype.employee.employee.validate_employee_role",
@@ -951,6 +965,9 @@ ignore_links_on_delete = [
 
 additional_timeline_content = {"*": ["erpnext.telephony.doctype.call_log.call_log.get_linked_call_logs"]}
 
+
+# everyday words, such as payslip or challan, that open the right screen from the search bar
+awesomebar_search = ["erpnext.utilities.search_words.search"]
 
 extend_bootinfo = [
 	"erpnext.support.doctype.service_level_agreement.service_level_agreement.add_sla_doctypes",

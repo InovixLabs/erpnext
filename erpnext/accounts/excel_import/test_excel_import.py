@@ -76,9 +76,9 @@ class TestExcelImport(BangladeshTestCase):
 				self.assertEqual(len(created), count)
 
 	def test_vendor_file_updates_and_keeps_empty_cells(self):
-		vendor = self.make_vendor("_Test BD Excel Vendor", bin_no="1234567890123", tax_id="123456789012")
-		handler = get_handler("Vendors", COMPANY)
-		row = frappe._dict(_row=2, party_name="_Test BD Excel Vendor", psr_available="Yes")
+		vendor = self.make_vendor("_Test BD Excel Supplier", bin_no="1234567890123", tax_id="123456789012")
+		handler = get_handler("Suppliers", COMPANY)
+		row = frappe._dict(_row=2, party_name="_Test BD Excel Supplier", psr_available="Yes")
 		created, issues, _count = handler.run([row], False)
 		self.assertEqual((created, issues), ([("Supplier", vendor.name)], []))
 		vendor.reload()
@@ -138,7 +138,7 @@ class TestExcelImport(BangladeshTestCase):
 		frappe.db.commit()  # nosemgrep
 
 	def test_wrong_template_is_refused(self):
-		handler = get_handler("Vendors", COMPANY)
+		handler = get_handler("Suppliers", COMPANY)
 		content = build_template(get_handler("Journal Entries", COMPANY))
 		self.assertRaisesRegex(frappe.ValidationError, "columns are missing", read_file, content, handler)
 
@@ -182,7 +182,7 @@ class TestErrorGuide(BangladeshTestCase):
 			"Date <b>01-01-1990</b> is not in any active Fiscal Year": "Date is outside every fiscal year",
 			"No Tax Withholding data found for the current posting date.": "TDS rate missing for the date",
 			"Mandatory fields required in Journal Entry": "Required field is empty",
-			"Vendor Abc does not exist.": "Value does not exist",
+			"Supplier Abc does not exist.": "Value does not exist",
 		}.items():
 			self.assertEqual(getattr(find_guide(message), "name", None), title)
 		self.assertEqual(find_solution("Something nobody has seen"), "")

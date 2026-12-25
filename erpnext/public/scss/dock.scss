@@ -1,0 +1,42 @@
+// The dock with the name of each section under its icon, so nobody has to learn the icons or wait for
+// a tooltip. The framework draws the label and hides it; this makes the room for it.
+:root {
+	--dock-width: 88px;
+}
+
+.dock .dock-items .dock-item {
+	flex-direction: column;
+	gap: 3px;
+	width: 80px;
+	height: auto;
+	min-height: 44px;
+	padding: 5px 2px;
+
+	.dock-item-icon {
+		display: flex;
+		line-height: 1;
+	}
+
+	.dock-item-label {
+		display: block;
+		max-width: 100%;
+		overflow: hidden;
+		font-size: 11px;
+		line-height: 13px;
+		text-align: center;
+		text-overflow: ellipsis;
+		white-space: nowrap;
+	}
+}
+
+// a laptop screen has to fit every section without scrolling
+@media (max-height: 800px) {
+	.dock .dock-items {
+		gap: 0;
+
+		.dock-item {
+			min-height: 40px;
+			padding-block: 3px;
+		}
+	}
+}

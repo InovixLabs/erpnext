@@ -67,8 +67,9 @@ frappe.query_reports["Employee CTC Break-up"] = {
 	onload: async function (report) {
 		if (report.get_filter_value("employee")) return;
 
-		const employee = await erpnext.hr.get_current_employee();
-		if (!employee) return;
+		const employee =
+			(await erpnext.hr.get_current_employee()) || (await get_last_assigned_employee(report));
+		if (!employee || report.get_filter_value("employee")) return;
 		report.set_filter_value("employee", employee);
 	},
 	formatter: function (value, row, column, data, default_formatter) {
@@ -81,3 +82,14 @@ frappe.query_reports["Employee CTC Break-up"] = {
 		return value;
 	},
 };
+
+// Someone in HR who is not an employee sees the last salary that was assigned.
+async function get_last_assigned_employee(report) {
+	const assignments = await frappe.db.get_list("Salary Structure Assignment", {
+		filters: { company: report.get_filter_value("company"), docstatus: 1 },
+		fields: ["employee"],
+		order_by: "from_date desc",
+		limit: 1,
+	});
+	return assignments[0]?.employee;
+}

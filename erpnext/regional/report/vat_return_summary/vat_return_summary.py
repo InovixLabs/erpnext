@@ -108,7 +108,7 @@ def get_adjustments(filters, settings, purchases):
 	if settings.settle_vds_through_return:
 		increases.append(
 			(
-				_("VDS deducted from vendors"),
+				_("VDS deducted from suppliers"),
 				-sum(flt(d.taxes.get(settings.vds_payable_account)) for d in purchases),
 			)
 		)

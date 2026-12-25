@@ -12,7 +12,7 @@
  "doctype": "Module Onboarding",
  "idx": 0,
  "is_complete": 0,
- "modified": "2026-10-05 12:00:00.000000",
+ "modified": "2026-12-25 16:00:00.000000",
  "modified_by": "Administrator",
  "module": "HR Setup",
  "name": "HR Onboarding",
@@ -21,6 +21,10 @@
   {
    "is_optional": 0,
    "step": "Create Employee"
+  },
+  {
+   "is_optional": 0,
+   "step": "Set Working Hours"
   },
   {
    "is_optional": 0,

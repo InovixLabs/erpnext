@@ -14,6 +14,9 @@ frappe.ui.form.on("Journal Posting Tool", {
 
 	refresh(frm) {
 		frm.disable_save();
+		// the name this screen has in the menu
+		frm.page.set_title(__("Post Journals"));
+		frappe.utils.set_title(__("Post Journals"));
 		frm.selected = new Set();
 		frm.results = {};
 		frm.trigger("load_journals");

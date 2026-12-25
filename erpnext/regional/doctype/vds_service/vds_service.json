@@ -46,7 +46,7 @@
   {
    "fieldname": "skip_when_mushak_63",
    "fieldtype": "Check",
-   "label": "No VDS when the vendor gives a Mushak 6.3 invoice"
+   "label": "No VDS when the supplier gives a Mushak 6.3 invoice"
   },
   {
    "fieldname": "legal_reference",
@@ -78,7 +78,7 @@
  ],
  "index_web_pages_for_search": 0,
  "links": [],
- "modified": "2026-12-25 12:00:00.000000",
+ "modified": "2026-12-25 16:00:00.000000",
  "modified_by": "Administrator",
  "module": "Regional",
  "name": "VDS Service",

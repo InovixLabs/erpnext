@@ -17,6 +17,7 @@ frappe.query_reports["Employee Analytics"] = {
 			label: __("Parameter"),
 			fieldtype: "Select",
 			options: ["Branch", "Grade", "Department", "Designation", "Employment Type"],
+			default: "Department",
 			reqd: 1,
 		},
 	],

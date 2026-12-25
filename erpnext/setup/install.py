@@ -45,6 +45,7 @@ def after_install():
 	create_incoterms()
 	create_default_workstation_types()
 	create_default_role_profiles()
+	create_default_module_profiles()
 	add_company_to_session_defaults()
 	add_standard_navbar_items()
 	add_app_name()
@@ -380,6 +381,30 @@ def create_default_role_profiles():
 		role_profile.insert(ignore_permissions=True)
 
 
+def create_default_module_profiles():
+	"""A menu for each default role profile. An administrator picks one in the Module Profile field of a
+	user, who then sees only these sections. Permissions still come from the roles."""
+	from frappe.utils.modules import get_code_only_modules
+
+	hidden_already = get_code_only_modules()
+	sections = [
+		module
+		for module in frappe.get_all("Module Def", filters={"app_name": "erpnext"}, pluck="name")
+		if module not in hidden_already
+	]
+	for profile, modules in DEFAULT_MODULE_PROFILES.items():
+		if frappe.db.exists("Module Profile", profile):
+			continue
+
+		frappe.get_doc(
+			{
+				"doctype": "Module Profile",
+				"module_profile_name": profile,
+				"block_modules": [{"module": module} for module in sections if module not in modules],
+			}
+		).insert(ignore_permissions=True)
+
+
 def update_pegged_currencies():
 	doc = frappe.get_doc("Pegged Currencies", "Pegged Currencies")
 
@@ -530,3 +555,14 @@ def remove_external_docs_links():
 			"Report", {"documentation_url": ("like", site)}, "documentation_url", None, update_modified=False
 		)
 	frappe.clear_cache()
+
+
+# The sections each role profile works in, by module. The rest of the menu is hidden.
+DEFAULT_MODULE_PROFILES = {
+	"Accounts": ("Home", "Accounts", "Selling", "Buying", "Assets"),
+	"Sales": ("Home", "Selling", "Stock", "Support"),
+	"Purchase": ("Home", "Buying", "Stock"),
+	"Inventory": ("Home", "Stock"),
+	"Manufacturing": ("Home", "Manufacturing", "Stock"),
+	"HR": ("Home", "HR Setup", "Payroll"),
+}

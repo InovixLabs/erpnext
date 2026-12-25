@@ -25,6 +25,6 @@ frappe.query_reports["Purchase VAT Register"] = {
 			default: frappe.datetime.month_end(),
 			reqd: 1,
 		},
-		{ fieldname: "supplier", label: __("Vendor"), fieldtype: "Link", options: "Supplier" },
+		{ fieldname: "supplier", label: __("Supplier"), fieldtype: "Link", options: "Supplier" },
 	],
 };

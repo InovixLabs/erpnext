@@ -277,6 +277,8 @@ def read_file(content, handler):
 	for column in handler.columns:
 		for label in (column.label, _(column.label)):
 			by_label[normalise(label)] = column.fieldname
+			# templates downloaded before "Vendor" became "Supplier"
+			by_label.setdefault(normalise(label).replace("supplier", "vendor"), column.fieldname)
 
 	header, rows, unknown = None, [], []
 	for number, values in enumerate(sheet.iter_rows(values_only=True), 1):

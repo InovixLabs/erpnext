@@ -265,7 +265,7 @@ def set_tin_label():
 
 def make_custom_fields():
 	def party_fields(is_supplier):
-		label = "Vendor" if is_supplier else "Customer"
+		label = "Supplier" if is_supplier else "Customer"
 		# A section placed after a standard field moves past the end of the Tax tab,
 		# so the sections here follow a custom field.
 		fields = [
@@ -365,7 +365,7 @@ def make_custom_fields():
 			"Purchase Invoice": [
 				dict(
 					fieldname="mushak_63_no",
-					label="Vendor's Mushak 6.3 No",
+					label="Supplier's Mushak 6.3 No",
 					fieldtype="Data",
 					insert_after="bill_no",
 				),

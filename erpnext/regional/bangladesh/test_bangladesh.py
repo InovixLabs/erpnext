@@ -8,8 +8,8 @@ from erpnext.regional.bangladesh.print_helpers import bd_mushak_63
 from erpnext.regional.bangladesh.utils import get_settings, get_vds_rate
 from erpnext.regional.report.purchase_vat_register.purchase_vat_register import execute as purchase_register
 from erpnext.regional.report.sales_vat_register.sales_vat_register import execute as sales_register
+from erpnext.regional.report.supplier_tax_compliance.supplier_tax_compliance import execute as compliance
 from erpnext.regional.report.vat_return_summary.vat_return_summary import execute as return_summary
-from erpnext.regional.report.vendor_tax_compliance.vendor_tax_compliance import execute as compliance
 from erpnext.tests.utils import ERPNextTestSuite
 
 COMPANY = "_Test Bangladesh Ltd"
@@ -59,7 +59,7 @@ class BangladeshTestCase(ERPNextTestSuite):
 	def template(self, doctype, title):
 		return frappe.db.get_value(doctype, {"company": COMPANY, "title": title})
 
-	def make_vendor(self, name="_Test BD Vendor", **values):
+	def make_vendor(self, name="_Test BD Supplier", **values):
 		return frappe.get_doc(
 			{
 				"doctype": "Supplier",
@@ -216,7 +216,7 @@ class TestBangladeshSetup(BangladeshTestCase):
 		self.assertEqual(get_vds_rate("Security Service", "2027-07-01"), 12)
 
 
-class TestVendor(BangladeshTestCase):
+class TestSupplier(BangladeshTestCase):
 	def test_number_lengths_follow_the_settings(self):
 		with self.assertRaisesRegex(frappe.ValidationError, "BIN must have"):
 			self.make_vendor("_Test BD Short BIN", bin_no="123")
@@ -235,7 +235,7 @@ class TestVendor(BangladeshTestCase):
 			psr_valid_till="2099-01-01",
 			tax_withholding_category="TDS - Supply of Goods",
 		)
-		self.assertFalse(vendor.tax_withholding_group)  # vendors are shared with other companies
+		self.assertFalse(vendor.tax_withholding_group)  # suppliers are shared with other companies
 		self.assertEqual(self.make_purchase(vendor, apply_tds=1).tax_withholding_group, "PSR Available")
 		vendor.psr_valid_till = "2020-01-01"
 		vendor.save()
@@ -318,7 +318,7 @@ class TestDeductions(BangladeshTestCase):
 		tax.update({"account_name": "Old VAT", "account_number": None})
 		tax.insert()
 		self.make_purchase(
-			self.make_vendor("_Test BD Vendor 2"),
+			self.make_vendor("_Test BD Supplier 2"),
 			taxes=[
 				{"charge_type": "On Net Total", "account_head": tax.name, "rate": 15, "description": "VAT"}
 			],
@@ -420,7 +420,7 @@ class TestDeductions(BangladeshTestCase):
 
 class TestVATReturn(BangladeshTestCase):
 	def certificate(self, kind, party, **values):
-		field = "supplier" if kind == "Issued to Vendor" else "customer"
+		field = "supplier" if kind == "Issued to Supplier" else "customer"
 		doc = frappe.new_doc("VAT Deduction Certificate")
 		doc.update(
 			{"certificate_type": kind, "company": COMPANY, "posting_date": DATE, field: party.name, **values}
@@ -436,7 +436,7 @@ class TestVATReturn(BangladeshTestCase):
 	def test_issued_certificate(self):
 		vendor = self.make_vendor()
 		invoice = self.make_purchase(vendor, vds_service="Security Service")
-		certificate = self.certificate("Issued to Vendor", vendor)
+		certificate = self.certificate("Issued to Supplier", vendor)
 		certificate.insert().submit()
 		self.assertEqual(certificate.total_vds, invoice.total_vds)
 		self.assertEqual(certificate.items[0].vat_amount, 1500)

@@ -14,7 +14,7 @@
    "fieldname": "vendor_invoice",
    "fieldtype": "Link",
    "in_list_view": 1,
-   "label": "Vendor Invoice",
+   "label": "Supplier Invoice",
    "options": "Purchase Invoice",
    "search_index": 1
   },
@@ -31,7 +31,7 @@
  "index_web_pages_for_search": 1,
  "istable": 1,
  "links": [],
- "modified": "2025-07-30 23:15:43.737772",
+ "modified": "2026-12-25 16:00:00.000000",
  "modified_by": "Administrator",
  "module": "Stock",
  "name": "Landed Cost Vendor Invoice",

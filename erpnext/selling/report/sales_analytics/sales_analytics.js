@@ -65,7 +65,8 @@ frappe.query_reports["Sales Analytics"] = {
 				"Sales Invoice (due)",
 				"Payment Entry",
 			],
-			default: "Sales Invoice",
+			// sales people without access to the accounts see their orders
+			default: frappe.model.can_read("Sales Invoice") ? "Sales Invoice" : "Sales Order",
 			reqd: 1,
 			on_change: function () {
 				frappe.query_reports["Sales Analytics"].reset_entity_filter();

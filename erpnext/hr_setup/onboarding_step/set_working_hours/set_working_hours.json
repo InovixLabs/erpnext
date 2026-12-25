@@ -1,0 +1,23 @@
+{
+ "action": "Update Settings",
+ "action_label": "Set working hours",
+ "creation": "2026-12-25 16:00:00.000000",
+ "description": "How many hours a normal working day has. Timesheet and project reports need it.",
+ "docstatus": 0,
+ "doctype": "Onboarding Step",
+ "field": "standard_working_hours",
+ "idx": 0,
+ "is_complete": 0,
+ "is_single": 1,
+ "is_skipped": 0,
+ "modified": "2026-12-25 16:00:00.000000",
+ "modified_by": "Administrator",
+ "name": "Set Working Hours",
+ "owner": "Administrator",
+ "reference_document": "HR Settings",
+ "show_form_tour": 0,
+ "show_full_form": 1,
+ "title": "Set the working hours of a day",
+ "validate_action": 1,
+ "value_to_validate": "%"
+}

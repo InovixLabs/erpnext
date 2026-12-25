@@ -20,7 +20,7 @@ def is_bangladesh_site():
 	return bool(frappe.db.count(SETTINGS))
 
 
-# ---------------------------------------------------------------- vendors and customers
+# ---------------------------------------------------------------- suppliers and customers
 
 
 def validate_party(doc, method=None):
@@ -42,7 +42,7 @@ def validate_party(doc, method=None):
 		doc.tax_id
 		and doc.has_value_changed("tax_id")
 		and (not country or country == "Bangladesh")
-		and doc.vat_status != "Foreign Vendor"
+		and doc.vat_status != "Foreign Supplier"
 	):
 		check_length(_("TIN"), clean_number(doc.tax_id), settings.tin_length)
 
@@ -59,7 +59,7 @@ def validate_party(doc, method=None):
 
 
 def get_party_settings():
-	"""Vendors are shared by companies, so the default company's settings decide the checks."""
+	"""Suppliers are shared by companies, so the default company's settings decide the checks."""
 	company = frappe.defaults.get_user_default("Company") or frappe.db.get_single_value(
 		"Global Defaults", "default_company"
 	)
@@ -95,7 +95,7 @@ def has_valid_psr(party, on_date=None):
 def set_psr_group(doc, settings, party):
 	"""Pick the withholding group from the PSR, leaving any other group the user chose.
 
-	The group is set on each bill and not on the vendor: vendors are shared with companies that do not
+	The group is set on each bill and not on the supplier: suppliers are shared with companies that do not
 	use this rule, and a category without a rate for the group could not be used at all."""
 	automatic = {None, "", settings.psr_available_group, settings.psr_missing_group}
 	if doc.get("tax_withholding_group") not in automatic:
@@ -107,7 +107,7 @@ def set_psr_group(doc, settings, party):
 	doc.tax_withholding_group = None if without else group
 	if without and not valid:
 		frappe.msgprint(
-			_("{0} has no TDS rate for the group {1}, so the normal rate is used for this vendor.").format(
+			_("{0} has no TDS rate for the group {1}, so the normal rate is used for this supplier.").format(
 				frappe.bold(", ".join(without)), frappe.bold(group)
 			),
 			indicator="orange",

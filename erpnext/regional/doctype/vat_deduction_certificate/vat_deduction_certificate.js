@@ -52,4 +52,4 @@ frappe.ui.form.on("VAT Deduction Certificate Item", {
 	},
 });
 
-const is_issued = (frm) => frm.doc.certificate_type === "Issued to Vendor";
+const is_issued = (frm) => frm.doc.certificate_type === "Issued to Supplier";

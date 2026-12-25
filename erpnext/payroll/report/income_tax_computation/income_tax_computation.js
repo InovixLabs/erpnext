@@ -3,6 +3,7 @@
 /* eslint-disable */
 
 frappe.query_reports["Income Tax Computation"] = {
+	onload: (report) => erpnext.hr.set_current_payroll_period(report),
 	filters: [
 		{
 			fieldname: "company",

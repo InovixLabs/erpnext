@@ -17,7 +17,7 @@
  "generate_csv": 0,
  "idx": 3,
  "is_standard": "Yes",
- "modified": "2026-07-01 13:37:41.185347",
+ "modified": "2026-12-25 17:00:00.000000",
  "modified_by": "Administrator",
  "module": "Accounts",
  "name": "Accounts Payable",
@@ -29,9 +29,6 @@
  "roles": [
   {
    "role": "Accounts User"
-  },
-  {
-   "role": "Purchase User"
   },
   {
    "role": "Accounts Manager"

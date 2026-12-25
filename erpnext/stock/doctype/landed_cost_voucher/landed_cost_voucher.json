@@ -146,13 +146,13 @@
   {
    "fieldname": "vendor_invoices",
    "fieldtype": "Table",
-   "label": "Vendor Invoices",
+   "label": "Supplier Invoices",
    "options": "Landed Cost Vendor Invoice"
   },
   {
    "fieldname": "total_vendor_invoices_cost",
    "fieldtype": "Currency",
-   "label": "Total Vendor Invoices Cost (Company Currency)",
+   "label": "Total Supplier Invoices Cost (Company Currency)",
    "options": "Company:company:default_currency",
    "no_copy": 1,
    "print_hide": 1,
@@ -164,7 +164,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2026-12-09 22:07:49.000000",
+ "modified": "2026-12-25 16:00:00.000000",
  "modified_by": "Administrator",
  "module": "Stock",
  "name": "Landed Cost Voucher",

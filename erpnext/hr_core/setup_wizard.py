@@ -1,6 +1,6 @@
 import frappe
 from frappe import _
-from frappe.utils import getdate
+from frappe.utils import flt, getdate
 
 
 def get_setup_stages(wizard_args=None):
@@ -15,10 +15,27 @@ def get_setup_stages(wizard_args=None):
 					"fail_msg": _("Failed to create your holiday list"),
 				}
 			],
-		}
+		},
+		{
+			"status": _("Setting your working hours"),
+			"fail_msg": _("Failed to set your working hours"),
+			"tasks": [
+				{
+					"fn": set_standard_working_hours,
+					"args": wizard_args,
+					"fail_msg": _("Failed to set your working hours"),
+				}
+			],
+		},
 	]
 
 	return stages
+
+
+def set_standard_working_hours(wizard_args: dict | None):
+	hours = flt((wizard_args or {}).get("standard_working_hours"))
+	if hours > 0:
+		frappe.db.set_single_value("HR Settings", "standard_working_hours", hours)
 
 
 WEEKLY_OFFS_BY_COUNTRY = {

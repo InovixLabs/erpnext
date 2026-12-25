@@ -517,7 +517,7 @@ class LandedCostVoucher(Document):
 			)
 			if flt(amount, 2) > flt(unclaimed_amount, 2):
 				frappe.throw(
-					_("Claimed amount {0} for Vendor Invoice {1} exceeds its unclaimed amount {2}").format(
+					_("Claimed amount {0} for Supplier Invoice {1} exceeds its unclaimed amount {2}").format(
 						frappe.bold(amount), frappe.bold(vendor_invoice), frappe.bold(unclaimed_amount)
 					)
 				)

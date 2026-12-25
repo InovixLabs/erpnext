@@ -44,7 +44,7 @@ class JournalEntries(ImportHandler):
 			options="Customer\nSupplier\nEmployee",
 			width=14,
 		),
-		Column("Party", "party", help="Customer, vendor or employee name or ID.", width=28),
+		Column("Party", "party", help="Customer, supplier or employee name or ID.", width=28),
 		Column("Cost Center", "cost_center", type="Link", options="Cost Center", width=20),
 		Column("Note", "remark", width=36),
 		Column("Reference No", "reference_no", help="Cheque or bill number.", width=18),
@@ -203,7 +203,7 @@ class OpeningBalances(JournalEntries):
 		if c.fieldname in ("posting_date", "account", "debit", "credit", "party_type", "party", "remark")
 	)
 	instructions = (
-		"Write one row for each account. For customers and vendors, write one row for each party.",
+		"Write one row for each account. For customers and suppliers, write one row for each party.",
 		"The whole file becomes one opening journal. Any difference goes to Temporary Opening, so check it afterwards.",
 		"Use the date before your first day of work in the system.",
 	)
@@ -254,7 +254,7 @@ class OpeningBalances(JournalEntries):
 
 
 class PartyHandler(ImportHandler):
-	"""Vendors and customers: create new ones, or update those that match by ID, BIN, TIN or name."""
+	"""Suppliers and customers: create new ones, or update those that match by ID, BIN, TIN or name."""
 
 	name_field: str
 	address_columns = (
@@ -392,16 +392,16 @@ class PartyHandler(ImportHandler):
 		contact.save()
 
 
-class Vendors(PartyHandler):
-	label = "Vendors"
+class Suppliers(PartyHandler):
+	label = "Suppliers"
 	doctype = "Supplier"
 	name_field = "supplier_name"
 	columns = (
-		Column("ID", "record_id", help="Only to update a vendor that already exists.", width=16),
-		Column("Vendor Name", "party_name", True, width=32),
-		Column("Vendor Group", "party_group", type="Link", options="Supplier Group", width=18),
+		Column("ID", "record_id", help="Only to update a supplier that already exists.", width=16),
+		Column("Supplier Name", "party_name", True, width=32),
+		Column("Supplier Group", "party_group", type="Link", options="Supplier Group", width=18),
 		Column(
-			"Vendor Type", "party_type", type="Select", options="Company\nIndividual\nPartnership", width=14
+			"Supplier Type", "party_type", type="Select", options="Company\nIndividual\nPartnership", width=14
 		),
 		Column("TIN", "tax_id", help="12 digits.", width=18),
 		Column("BIN", "bin_no", help="13 digits.", width=18),
@@ -859,8 +859,8 @@ class PurchaseInvoices(InvoiceHandler):
 	party_field = "supplier"
 	template_doctype = "Purchase Taxes and Charges Template"
 	columns = (
-		Column("Vendor Bill No", "invoice_no", True, width=18),
-		Column("Vendor", "supplier", True, type="Link", options="Supplier", width=30),
+		Column("Supplier Bill No", "invoice_no", True, width=18),
+		Column("Supplier", "supplier", True, type="Link", options="Supplier", width=30),
 		Column("Posting Date", "posting_date", True, type="Date", width=14),
 		Column("Bill Date", "bill_date", type="Date", width=14),
 		Column("Due Date", "due_date", type="Date", width=14),
@@ -1063,7 +1063,7 @@ HANDLERS = {
 	for handler in (
 		JournalEntries,
 		OpeningBalances,
-		Vendors,
+		Suppliers,
 		Customers,
 		Items,
 		ChartOfAccounts,

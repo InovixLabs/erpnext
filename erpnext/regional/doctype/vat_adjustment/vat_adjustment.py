@@ -131,7 +131,7 @@ class VATAdjustment(Document):
 			if late:
 				warnings.append(
 					_(
-						"{0} vendor bills are older than {1} months, so their input VAT may no longer be claimable: {2}"
+						"{0} supplier bills are older than {1} months, so their input VAT may no longer be claimable: {2}"
 					).format(len(late), settings.input_vat_claim_months, list_names(late))
 				)
 

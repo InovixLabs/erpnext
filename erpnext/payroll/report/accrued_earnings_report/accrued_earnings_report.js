@@ -2,6 +2,7 @@
 // For license information, please see license.txt
 
 frappe.query_reports["Accrued Earnings Report"] = {
+	onload: (report) => erpnext.hr.set_current_payroll_period(report),
 	filters: [
 		{
 			fieldname: "company",

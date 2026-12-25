@@ -46,7 +46,7 @@ def setup_payroll(company):
 
 def set_payroll_account(company):
 	"""Payroll needs a default account of type Payable. The charts leave the type empty, so that it is not
-	picked as the vendors' default account."""
+	picked as the suppliers' default account."""
 	account = frappe.db.get_value("Company", company, "default_payroll_payable_account")
 	if not account:
 		account = frappe.db.get_value(

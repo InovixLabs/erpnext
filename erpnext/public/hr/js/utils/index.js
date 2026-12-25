@@ -25,6 +25,23 @@ $.extend(erpnext.hr, {
 		return employee;
 	},
 
+	// Opens a report on the payroll period of today, or the latest one before it.
+	set_current_payroll_period: async (report) => {
+		if (report.get_filter_value("payroll_period")) return;
+
+		const periods = await frappe.db.get_list("Payroll Period", {
+			filters: {
+				company: report.get_filter_value("company"),
+				start_date: ["<=", frappe.datetime.get_today()],
+			},
+			order_by: "start_date desc",
+			limit: 1,
+		});
+		if (periods.length && !report.get_filter_value("payroll_period")) {
+			report.set_filter_value("payroll_period", periods[0].name);
+		}
+	},
+
 	validate_mandatory_fields: (frm, selected_rows, items = "Employees") => {
 		const missing_fields = [];
 		for (const d in frm.fields_dict) {

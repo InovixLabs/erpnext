@@ -10,7 +10,7 @@
  "filters": [],
  "idx": 2,
  "is_standard": "Yes",
- "modified": "2026-05-22 14:35:19.179799",
+ "modified": "2026-12-25 17:00:00.000000",
  "modified_by": "Administrator",
  "module": "Accounts",
  "name": "Accounts Payable Summary",
@@ -22,9 +22,6 @@
  "roles": [
   {
    "role": "Accounts User"
-  },
-  {
-   "role": "Purchase User"
   },
   {
    "role": "Accounts Manager"

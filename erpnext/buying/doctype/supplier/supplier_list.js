@@ -12,6 +12,6 @@ frappe.listview_settings["Supplier"] = {
 		}
 	},
 	onload(listview) {
-		erpnext.accounts.add_excel_import_button(listview, "Vendors");
+		erpnext.accounts.add_excel_import_button(listview, "Suppliers");
 	},
 };

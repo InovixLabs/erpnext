@@ -9,11 +9,11 @@ from frappe.utils import flt
 
 from erpnext.regional.bangladesh.utils import get_settings
 
-ISSUED = "Issued to Vendor"
+ISSUED = "Issued to Supplier"
 
 
 class VATDeductionCertificate(Document):
-	"""Mushak 6.6: issued to a vendor whose VAT we deducted, or received from a customer who deducted ours."""
+	"""Mushak 6.6: issued to a supplier whose VAT we deducted, or received from a customer who deducted ours."""
 
 	@property
 	def is_issued(self):

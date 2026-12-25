@@ -36,7 +36,7 @@
    "in_list_view": 1,
    "in_standard_filter": 1,
    "label": "What are you importing?",
-   "options": "Journal Entries\nOpening Balances\nVendors\nCustomers\nItems\nChart of Accounts\nAccount Codes\nPurchase Invoices\nSales Invoices\nAssets\nEmployees",
+   "options": "Journal Entries\nOpening Balances\nSuppliers\nCustomers\nItems\nChart of Accounts\nAccount Codes\nPurchase Invoices\nSales Invoices\nAssets\nEmployees",
    "reqd": 1,
    "set_only_once": 0
   },
@@ -184,7 +184,7 @@
  ],
  "index_web_pages_for_search": 0,
  "links": [],
- "modified": "2026-12-25 14:00:00.000000",
+ "modified": "2026-12-25 16:00:00.000000",
  "modified_by": "Administrator",
  "module": "Accounts",
  "name": "Excel Import",

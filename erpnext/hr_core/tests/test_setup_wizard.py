@@ -7,6 +7,7 @@ from erpnext.hr_core.setup_wizard import (
 	create_default_holiday_list,
 	get_setup_stages,
 	holiday_list_from_wizard_args,
+	set_standard_working_hours,
 )
 from erpnext.hr_core.tests.utils import HRTestSuite
 
@@ -120,7 +121,16 @@ class TestDefaultHolidayList(HRTestSuite):
 		stages = get_setup_stages(wizard_args)
 
 		task = stages[0]["tasks"][0]
-		self.assertEqual(len(stages), 1)
-		self.assertIs(task["fn"], create_default_holiday_list)
+		self.assertEqual(
+			[task["fn"] for stage in stages for task in stage["tasks"]],
+			[create_default_holiday_list, set_standard_working_hours],
+		)
 		self.assertEqual(task["args"], holiday_list_from_wizard_args(wizard_args))
 		self.assertNotIn("email", task["args"])
+
+	def test_working_hours_are_saved_only_when_given(self):
+		frappe.db.set_single_value("HR Settings", "standard_working_hours", 0)
+		for given, saved in ((None, 0), ("", 0), (-1, 0), (7.5, 7.5), ("8", 8), (None, 8)):
+			with self.subTest(given=given):
+				set_standard_working_hours({"standard_working_hours": given})
+				self.assertEqual(frappe.db.get_single_value("HR Settings", "standard_working_hours"), saved)

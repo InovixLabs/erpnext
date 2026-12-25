@@ -79,8 +79,13 @@ frappe.query_reports["Employee Leave Balance"] = {
 			},
 			freeze: true,
 			callback: (data) => {
-				frappe.query_report.set_filter_value("from_date", data.message[0].from_date);
-				frappe.query_report.set_filter_value("to_date", data.message[0].to_date);
+				// without a leave period, the fiscal year
+				const fiscal_year = erpnext.utils.get_fiscal_year(today, true);
+				const period = data.message?.[0] || {
+					from_date: fiscal_year[1],
+					to_date: fiscal_year[2],
+				};
+				frappe.query_report.set_filter_value(period);
 			},
 		});
 
