@@ -273,7 +273,7 @@
   {
    "profile_name": "Trading",
    "chart_of_accounts": "Bangladesh - Trading (with account codes)",
-   "description": "Edit the list, then use Create Tax Templates in Bangladesh Tax Settings.",
+   "description": "Edit the list, then use Add Missing Templates in Bangladesh Tax Settings.",
    "templates": [
     {
      "template_for": "Sales",
@@ -336,7 +336,7 @@
   {
    "profile_name": "Manufacturing",
    "chart_of_accounts": "Bangladesh - Manufacturing (with account codes)",
-   "description": "Edit the list, then use Create Tax Templates in Bangladesh Tax Settings.",
+   "description": "Edit the list, then use Add Missing Templates in Bangladesh Tax Settings.",
    "templates": [
     {
      "template_for": "Sales",
@@ -406,7 +406,7 @@
   {
    "profile_name": "Service",
    "chart_of_accounts": "Bangladesh - Service (with account codes)",
-   "description": "Edit the list, then use Create Tax Templates in Bangladesh Tax Settings.",
+   "description": "Edit the list, then use Add Missing Templates in Bangladesh Tax Settings.",
    "templates": [
     {
      "template_for": "Sales",
@@ -483,7 +483,7 @@
   {
    "profile_name": "Importer",
    "chart_of_accounts": "",
-   "description": "Edit the list, then use Create Tax Templates in Bangladesh Tax Settings.",
+   "description": "Edit the list, then use Add Missing Templates in Bangladesh Tax Settings.",
    "templates": [
     {
      "template_for": "Sales",
@@ -539,7 +539,7 @@
   {
    "profile_name": "Exporter",
    "chart_of_accounts": "",
-   "description": "Edit the list, then use Create Tax Templates in Bangladesh Tax Settings.",
+   "description": "Edit the list, then use Add Missing Templates in Bangladesh Tax Settings.",
    "templates": [
     {
      "template_for": "Sales",
@@ -595,7 +595,7 @@
   {
    "profile_name": "Turnover Tax",
    "chart_of_accounts": "",
-   "description": "Edit the list, then use Create Tax Templates in Bangladesh Tax Settings.",
+   "description": "Edit the list, then use Add Missing Templates in Bangladesh Tax Settings.",
    "templates": [
     {
      "template_for": "Sales",
@@ -603,13 +603,6 @@
      "vat_rate": 0,
      "treatment": "Claimable",
      "is_default": 1
-    },
-    {
-     "template_for": "Purchase",
-     "title": "Purchase VAT 15% - claimable",
-     "vat_rate": 15,
-     "treatment": "Claimable",
-     "is_default": 0
     },
     {
      "template_for": "Purchase",

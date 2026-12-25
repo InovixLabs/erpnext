@@ -28,7 +28,7 @@ frappe.query_reports["VAT Return Summary"] = {
 	],
 	formatter(value, row, column, data, default_formatter) {
 		value = default_formatter(value, row, column, data);
-		if (data?.is_heading && column.fieldtype === "Currency") return "";
+		if (column.fieldtype === "Currency" && data?.[column.fieldname] == null) return "";
 		return data?.is_heading || data?.is_total ? `<b>${value}</b>` : value;
 	},
 };

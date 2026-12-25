@@ -418,5 +418,17 @@
   "action_label": "",
   "action_route": "",
   "priority": 60
+ },
+ {
+  "title": "Account codes cannot change during entry",
+  "pattern": "not allowed while system is actively being used",
+  "match_type": "Contains",
+  "cause": "An account was changed or renamed while people were still posting entries.",
+  "solution": "Wait five minutes after the last entry, ask others to stop posting, and try again.",
+  "cause_bn": "অন্যরা এন্ট্রি পোস্ট করার সময় হিসাবের কোড বা নাম বদলানো হচ্ছিল।",
+  "solution_bn": "শেষ এন্ট্রির পর পাঁচ মিনিট অপেক্ষা করুন, অন্যদের পোস্ট করা বন্ধ রাখতে বলুন, তারপর আবার চেষ্টা করুন।",
+  "action_label": "",
+  "action_route": "",
+  "priority": 10
  }
 ]

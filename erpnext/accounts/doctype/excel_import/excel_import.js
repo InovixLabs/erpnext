@@ -17,10 +17,9 @@ frappe.ui.form.on("Excel Import", {
 		["import_type", "company", "import_file"].forEach((field) =>
 			frm.set_df_property(field, "read_only", finished || RUNNING.includes(frm.doc.status) ? 1 : 0)
 		);
-		frm.set_df_property("issues", "cannot_add_rows", true);
-		frm.set_df_property("issues", "cannot_delete_rows", true);
 		frm.trigger("show_template");
 		show_summary(frm);
+		show_issues(frm);
 		show_created(frm);
 		add_buttons(frm);
 	},
@@ -131,12 +130,35 @@ function show_summary(frm) {
 		],
 	}[frm.doc.status || "Draft"];
 	frm.get_field("summary_html").$wrapper.html(
-		`<p><span class="indicator-pill ${color}">${text}</span></p>`
+		`<p class="bold text-${{ red: "danger", green: "success" }[color] || "muted"}">${text}</p>`
 	);
 
 	const amounts = ["Journal Entries", "Opening Balances"].includes(frm.doc.import_type);
 	frm.toggle_display(["total_debit", "total_credit"], amounts && frm.doc.record_count);
 	frm.toggle_display(["record_count", "error_count"], (frm.doc.status || "Draft") !== "Draft");
+}
+
+function show_issues(frm) {
+	const esc = (text) => frappe.utils.escape_html(text || "").replace(/\n/g, "<br>");
+	const rows = (frm.doc.issues || [])
+		.map(
+			(d) => `<tr>
+				<td class="text-nowrap">${esc(d.row_no)}</td>
+				<td>${esc(d.record)}</td>
+				<td>${esc(d.column_name)}</td>
+				<td>${esc(d.problem)}</td>
+				<td>${esc(d.solution)}</td>
+			</tr>`
+		)
+		.join("");
+	frm.get_field("issues_html").$wrapper.html(`
+		<div class="table-responsive"><table class="table table-bordered">
+			<thead><tr>
+				<th>${__("Excel Row")}</th><th>${__("Record")}</th><th>${__("Column")}</th>
+				<th style="width: 35%">${__("Problem")}</th><th style="width: 35%">${__("How to fix it")}</th>
+			</tr></thead>
+			<tbody>${rows}</tbody>
+		</table></div>`);
 }
 
 function show_created(frm) {

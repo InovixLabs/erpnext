@@ -22,7 +22,7 @@ def execute(filters=None):
 
 def get_columns():
 	return [
-		{"fieldname": "changed_on", "label": _("Date and Time"), "fieldtype": "Datetime", "width": 170},
+		{"fieldname": "changed_on", "label": _("Date and Time"), "fieldtype": "Datetime", "width": 190},
 		{"fieldname": "user", "label": _("Changed By"), "fieldtype": "Link", "options": "User", "width": 190},
 		{"fieldname": "action", "label": _("Action"), "fieldtype": "Data", "width": 110},
 		{
@@ -40,8 +40,20 @@ def get_columns():
 			"width": 200,
 		},
 		{"fieldname": "field", "label": _("Field"), "fieldtype": "Data", "width": 190},
-		{"fieldname": "old_value", "label": _("Old Value"), "fieldtype": "Data", "width": 210},
-		{"fieldname": "new_value", "label": _("New Value"), "fieldtype": "Data", "width": 210},
+		{
+			"fieldname": "old_value",
+			"label": _("Old Value"),
+			"fieldtype": "Data",
+			"width": 210,
+			"align": "left",
+		},
+		{
+			"fieldname": "new_value",
+			"label": _("New Value"),
+			"fieldtype": "Data",
+			"width": 210,
+			"align": "left",
+		},
 	]
 
 

@@ -10,6 +10,7 @@ import os
 import frappe
 from frappe import _
 from frappe.custom.doctype.custom_field.custom_field import create_custom_fields
+from frappe.custom.doctype.property_setter.property_setter import make_property_setter
 from frappe.utils import flt
 
 from erpnext.setup.setup_wizard.operations.taxes_setup import get_or_create_tax_group
@@ -32,6 +33,7 @@ ACCOUNTS = {
 
 def setup(company=None, patch=True):
 	make_custom_fields()
+	set_tin_label()
 	create_masters()
 	# off for other countries
 	if frappe.db.exists("Print Format", "Mushak 6.3"):
@@ -248,21 +250,29 @@ def add_rates(category, rate, from_date, to_date, settings):
 		)
 
 
+def set_tin_label():
+	"""Tax ID is the TIN in Bangladesh. A label the user has set is kept."""
+	for doctype in ("Supplier", "Customer", "Company"):
+		for prop, value in (("label", "TIN"), ("description", "Taxpayer's Identification Number")):
+			if not frappe.db.exists(
+				"Property Setter", {"doc_type": doctype, "field_name": "tax_id", "property": prop}
+			):
+				make_property_setter(
+					doctype, "tax_id", prop, value, "Data", validate_fields_for_doctype=False
+				)
+
+
 def make_custom_fields():
 	def party_fields(is_supplier):
 		label = "Vendor" if is_supplier else "Customer"
+		# A section placed after a standard field moves past the end of the Tax tab,
+		# so the sections here follow a custom field.
 		fields = [
-			dict(
-				fieldname="bd_tax_section",
-				label="Bangladesh Tax Information",
-				fieldtype="Section Break",
-				insert_after="tax_withholding_group",
-			),
 			dict(
 				fieldname="bin_no",
 				label="BIN",
 				fieldtype="Data",
-				insert_after="bd_tax_section",
+				insert_after="tax_id",
 				in_standard_filter=1,
 				description="Business Identification Number for VAT",
 			),
@@ -271,10 +281,9 @@ def make_custom_fields():
 				label="Tax Status",
 				fieldtype="Link",
 				options="VAT Registration Status",
-				insert_after="bin_no",
+				insert_after="bin_no" if is_supplier else "tax_withholding_category",
 				in_standard_filter=1,
 			),
-			dict(fieldname="bd_tax_column", fieldtype="Column Break", insert_after="vat_status"),
 		]
 		if is_supplier:
 			fields += [
@@ -283,8 +292,14 @@ def make_custom_fields():
 					label="Usual VDS Service",
 					fieldtype="Link",
 					options="VDS Service",
-					insert_after="vat_status",
+					insert_after="tax_withholding_group",
 					description="Used on purchase invoices when the item has no VDS service",
+				),
+				dict(
+					fieldname="bd_tax_section",
+					label="Proof of Submission of Return (PSR)",
+					fieldtype="Section Break",
+					insert_after="vds_service",
 				),
 				dict(
 					fieldname="psr_available",
@@ -292,15 +307,16 @@ def make_custom_fields():
 					fieldtype="Select",
 					options="No\nYes",
 					default="No",
-					insert_after="bd_tax_column",
+					insert_after="bd_tax_section",
 					in_standard_filter=1,
-					description="Proof of Submission of Return",
+					description="Decides which TDS rate is used",
 				),
+				dict(fieldname="bd_tax_column", fieldtype="Column Break", insert_after="psr_available"),
 				dict(
 					fieldname="psr_tax_year",
 					label="PSR Tax Year",
 					fieldtype="Data",
-					insert_after="psr_available",
+					insert_after="bd_tax_column",
 					depends_on="eval:doc.psr_available=='Yes'",
 				),
 				dict(
@@ -317,7 +333,7 @@ def make_custom_fields():
 				fieldname="tax_documents_section",
 				label=f"{label} Tax Documents",
 				fieldtype="Section Break",
-				insert_after="psr_valid_till" if is_supplier else "bd_tax_column",
+				insert_after="psr_valid_till" if is_supplier else "vat_status",
 			),
 			dict(
 				fieldname="tax_documents",

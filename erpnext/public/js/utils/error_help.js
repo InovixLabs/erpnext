@@ -6,24 +6,29 @@
 const original = frappe.msgprint;
 
 frappe.msgprint = function (msg, ...rest) {
-	const dialog = original.call(this, msg, ...rest);
+	// read before the call, which fills in a default indicator
 	const data = parse(msg);
-	if (dialog && data?.message && (data.raise_exception || data.indicator === "red")) {
-		show_help(dialog, data.message);
+	const message = data?.message;
+	// many errors arrive without an exception flag, so only skip what is marked as good news
+	const may_be_error = data?.raise_exception || !["green", "blue"].includes(data?.indicator);
+	const dialog = original.call(this, msg, ...rest);
+	if (dialog && message && may_be_error) {
+		show_help(dialog, message);
 	}
 	return dialog;
 };
 window.msgprint = frappe.msgprint;
 
 function parse(msg) {
-	if (typeof msg === "string" && msg.startsWith("{")) {
+	if (typeof msg === "string") {
+		if (!msg.startsWith("{")) return { message: msg };
 		try {
 			return JSON.parse(msg);
 		} catch {
 			return null;
 		}
 	}
-	return $.isPlainObject(msg) && typeof msg.message === "string" ? msg : null;
+	return $.isPlainObject(msg) && typeof msg.message === "string" ? { ...msg } : null;
 }
 
 async function show_help(dialog, message) {
@@ -39,7 +44,8 @@ async function show_help(dialog, message) {
 	} catch {
 		return; // help is extra: never raise a second error about it
 	}
-	if (!guide || !place.closest("body").length) return;
+	// the area is emptied when the message is closed. A new dialog may not be in the page yet.
+	if (!guide || !$.contains(dialog.msg_area[0], place[0])) return;
 	render(place, guide, frappe.boot.lang === "bn" && guide.solution_bn ? "bn" : "en");
 }
 

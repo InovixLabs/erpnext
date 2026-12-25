@@ -58,13 +58,11 @@ function render(frm) {
 			}
 			return `<tr>
 				<td><input type="checkbox" data-name="${esc(d.name)}" ${frm.selected.has(d.name) ? "checked" : ""}></td>
-				<td>${frappe.utils.get_form_link("Journal Entry", d.name, true)}</td>
-				<td>${frappe.datetime.str_to_user(d.posting_date)}</td>
-				<td>${__(d.voucher_type)}</td>
+				<td class="text-nowrap">${frappe.utils.get_form_link("Journal Entry", d.name, true)}</td>
+				<td class="text-nowrap">${frappe.datetime.str_to_user(d.posting_date)}</td>
 				<td>${esc(d.user_remark || d.title || "")}</td>
 				<td>${esc(frappe.user.full_name(d.owner))}</td>
-				<td class="text-right">${format_currency(d.total_debit, currency)}</td>
-				<td class="text-right">${format_currency(d.total_credit, currency)}</td>
+				<td class="text-right text-nowrap">${format_currency(d.total_debit, currency)}</td>
 				<td style="min-width: 220px">${status}</td>
 			</tr>`;
 		})
@@ -75,9 +73,9 @@ function render(frm) {
 		<div class="table-responsive"><table class="table table-bordered">
 			<thead><tr>
 				<th><input type="checkbox" class="select-all" aria-label="${__("Select all")}"></th>
-				<th>${__("Journal")}</th><th>${__("Date")}</th><th>${__("Type")}</th><th>${__("Note")}</th>
-				<th>${__("Created By")}</th><th class="text-right">${__("Debit")}</th>
-				<th class="text-right">${__("Credit")}</th><th>${__("Check")}</th>
+				<th>${__("Journal")}</th><th>${__("Date")}</th><th>${__("Note")}</th>
+				<th>${__("Created By")}</th><th class="text-right">${__("Amount")}</th>
+				<th>${__("Check")}</th>
 			</tr></thead>
 			<tbody>${rows}</tbody>
 		</table></div>`);

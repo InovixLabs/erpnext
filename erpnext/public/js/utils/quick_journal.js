@@ -99,14 +99,17 @@ erpnext.accounts.quick_journal = function (on_done) {
 		const debit = rows.reduce((sum, d) => sum + flt(d.debit), 0);
 		const credit = rows.reduce((sum, d) => sum + flt(d.credit), 0);
 		const difference = flt(debit - credit, 2);
+		let status = "";
+		if (difference) {
+			const text = __("Difference {0}", [format_currency(difference)]);
+			status = `<span class="indicator-pill red">${text}</span>`;
+		} else if (debit) {
+			status = `<span class="indicator-pill green">${__("Balanced")}</span>`;
+		}
 		dialog.fields_dict.difference.$wrapper.html(
 			`<p class="text-right">${__("Debit")} <b>${format_currency(debit)}</b> &nbsp; ${__(
 				"Credit"
-			)} <b>${format_currency(credit)}</b> &nbsp; <span class="indicator-pill ${
-				difference ? "red" : "green"
-			}">${
-				difference ? __("Difference {0}", [format_currency(difference)]) : __("Balanced")
-			}</span></p>`
+			)} <b>${format_currency(credit)}</b> &nbsp; ${status}</p>`
 		);
 		return difference;
 	}

@@ -102,13 +102,17 @@ def make_payroll_fields():
 
 
 def create_components(company, components):
+	def find_account(account_name):
+		if account_name:
+			return frappe.db.get_value(
+				"Account", {"company": company, "account_name": account_name, "is_group": 0}
+			)
+
 	created = []
 	for row in components:
 		row = dict(row)
-		account_name = row.pop("account")
-		account = frappe.db.get_value(
-			"Account", {"company": company, "account_name": account_name, "is_group": 0}
-		)
+		account = find_account(row.pop("account"))
+		liability = find_account(row.pop("liability_account", None))
 		name = row["salary_component"]
 		if frappe.db.exists("Salary Component", name):
 			doc = frappe.get_doc("Salary Component", name)
@@ -117,7 +121,7 @@ def create_components(company, components):
 		else:
 			doc = frappe.get_doc({"doctype": "Salary Component", **row})
 		if account:
-			doc.append("accounts", {"company": company, "account": account})
+			doc.append("accounts", {"company": company, "account": account, "liability_account": liability})
 		doc.save(ignore_permissions=True)
 		created.append(("Salary Component", doc.name))
 	return created

@@ -34,19 +34,31 @@ def get_data(filters, settings):
 def get_columns():
 	currency = {"fieldtype": "Currency", "options": "Company:company:default_currency", "width": 130}
 	return [
-		{"fieldname": "posting_date", "label": _("Date"), "fieldtype": "Date", "width": 105},
+		{"fieldname": "posting_date", "label": _("Date"), "fieldtype": "Date", "width": 125},
 		{
 			"fieldname": "name",
 			"label": _("Invoice"),
 			"fieldtype": "Link",
 			"options": "Purchase Invoice",
-			"width": 170,
+			"width": 200,
 		},
-		{"fieldname": "bill_no", "label": _("Vendor Bill No"), "fieldtype": "Data", "width": 120},
-		{"fieldname": "mushak_63_no", "label": _("Mushak 6.3 No"), "fieldtype": "Data", "width": 120},
-		{"fieldname": "mushak_63_date", "label": _("Mushak 6.3 Date"), "fieldtype": "Date", "width": 115},
+		{
+			"fieldname": "bill_no",
+			"label": _("Vendor Bill No"),
+			"fieldtype": "Data",
+			"width": 135,
+			"align": "left",
+		},
+		{
+			"fieldname": "mushak_63_no",
+			"label": _("Mushak 6.3 No"),
+			"fieldtype": "Data",
+			"width": 135,
+			"align": "left",
+		},
+		{"fieldname": "mushak_63_date", "label": _("Mushak 6.3 Date"), "fieldtype": "Date", "width": 145},
 		{"fieldname": "party_name", "label": _("Vendor"), "fieldtype": "Data", "width": 190},
-		{"fieldname": "bin_no", "label": _("BIN"), "fieldtype": "Data", "width": 130},
+		{"fieldname": "bin_no", "label": _("BIN"), "fieldtype": "Data", "width": 145, "align": "left"},
 		{"fieldname": "base_net_total", "label": _("Value before VAT"), **currency},
 		{"fieldname": "claimable_vat", "label": _("VAT Claimable"), **currency},
 		{"fieldname": "non_claimable_vat", "label": _("VAT and SD Not Claimable"), **currency},

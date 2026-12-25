@@ -1,7 +1,7 @@
 {
  "align_labels_right": 0,
- "creation": "2026-12-25 12:00:00.000000",
- "css": "\n.mushak { font-size: 11px; color: #000; line-height: 1.5; }\n.mushak .head { text-align: center; position: relative; margin-bottom: 14px; }\n.mushak .head b { font-size: 14px; }\n.mushak .form-no { position: absolute; right: 0; top: 0; border: 1px solid #000; padding: 2px 10px; font-weight: bold; }\n.mushak .info { width: 100%; margin-bottom: 12px; }\n.mushak .info td { padding: 1px 4px 1px 0; vertical-align: top; }\n.mushak table.lines { width: 100%; border-collapse: collapse; }\n.mushak table.lines th, .mushak table.lines td { border: 1px solid #000; padding: 4px; vertical-align: top; }\n.mushak table.lines th { text-align: center; font-weight: bold; font-size: 10px; }\n.mushak .num { text-align: right; white-space: nowrap; }\n.mushak .sign { margin-top: 60px; }\n",
+ "creation": "2026-12-25 13:00:00.000000",
+ "css": "\n.mushak { font-size: 11px; color: #000; line-height: 1.5; }\n.mushak .head { text-align: center; position: relative; margin-bottom: 14px; }\n.mushak .head b { font-size: 14px; }\n.mushak .form-no { position: absolute; right: 0; top: 0; border: 1px solid #000; padding: 2px 10px; font-weight: bold; }\n.mushak .info { width: 100%; margin-bottom: 12px; }\n.mushak .info td { padding: 1px 4px 1px 0; vertical-align: top; }\n.mushak table.lines { width: 100%; border-collapse: collapse; }\n.mushak table.lines th, .mushak table.lines td { border: 1px solid #000; padding: 4px; vertical-align: top; }\n.mushak table.lines th { text-align: center; color: #000 !important; font-weight: bold; font-size: 10px; }\n.mushak .num { text-align: right; white-space: nowrap; }\n.mushak .sign { margin-top: 60px; }\n",
  "custom_format": 1,
  "default_print_language": null,
  "disabled": 0,
@@ -15,7 +15,7 @@
  "margin_left": 12.0,
  "margin_right": 12.0,
  "margin_top": 12.0,
- "modified": "2026-12-25 12:00:00.000000",
+ "modified": "2026-12-25 13:00:00.000000",
  "modified_by": "Administrator",
  "module": "Regional",
  "name": "Mushak 6.6",

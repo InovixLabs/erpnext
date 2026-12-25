@@ -8,7 +8,7 @@
   {"salary_component": "Festival Bonus", "salary_component_abbr": "FB", "type": "Earning", "is_tax_applicable": 1, "depends_on_payment_days": 0, "account": "Festival Bonus"},
   {"salary_component": "Provident Fund (Employee)", "salary_component_abbr": "PFE", "type": "Deduction", "depends_on_payment_days": 0, "account": "Provident Fund Payable"},
   {"salary_component": "Salary Tax", "salary_component_abbr": "STAX", "type": "Deduction", "depends_on_payment_days": 0, "variable_based_on_taxable_salary": 1, "is_income_tax_component": 1, "account": "Salary Tax Payable"},
-  {"salary_component": "Provident Fund (Employer)", "salary_component_abbr": "PFC", "type": "Employer Contribution", "depends_on_payment_days": 0, "account": "Provident Fund Contribution"}
+  {"salary_component": "Provident Fund (Employer)", "salary_component_abbr": "PFC", "type": "Employer Contribution", "depends_on_payment_days": 0, "account": "Provident Fund Contribution", "liability_account": "Provident Fund Payable"}
  ],
  "tax_free_limits": {
   "Salary Tax - General": 400000,

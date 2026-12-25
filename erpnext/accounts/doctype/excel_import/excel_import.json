@@ -1,6 +1,6 @@
 {
  "actions": [],
- "autoname": "hash",
+ "autoname": "format:IMP-{YYYY}-{#####}",
  "creation": "2026-12-25 12:00:00.000000",
  "doctype": "DocType",
  "engine": "InnoDB",
@@ -21,6 +21,7 @@
   "error_count",
   "total_credit",
   "s3",
+  "issues_html",
   "issues",
   "s4",
   "created_html",
@@ -134,17 +135,22 @@
    "label": "Problems to fix"
   },
   {
+   "fieldname": "issues_html",
+   "fieldtype": "HTML"
+  },
+  {
    "fieldname": "issues",
    "fieldtype": "Table",
    "no_copy": 1,
    "options": "Excel Import Issue",
-   "read_only": 1
+   "read_only": 1,
+   "hidden": 1
   },
   {
    "depends_on": "eval:doc.created_records",
    "fieldname": "s4",
    "fieldtype": "Section Break",
-   "label": "Records created"
+   "label": "Records saved"
   },
   {
    "fieldname": "created_html",
@@ -178,11 +184,11 @@
  ],
  "index_web_pages_for_search": 0,
  "links": [],
- "modified": "2026-12-25 12:00:00.000000",
+ "modified": "2026-12-25 14:00:00.000000",
  "modified_by": "Administrator",
  "module": "Accounts",
  "name": "Excel Import",
- "naming_rule": "Random",
+ "naming_rule": "Expression",
  "owner": "Administrator",
  "permissions": [
   {

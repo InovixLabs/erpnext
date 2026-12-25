@@ -30,16 +30,16 @@ def get_data(filters, settings):
 def get_columns():
 	currency = {"fieldtype": "Currency", "options": "Company:company:default_currency", "width": 130}
 	return [
-		{"fieldname": "posting_date", "label": _("Date"), "fieldtype": "Date", "width": 105},
+		{"fieldname": "posting_date", "label": _("Date"), "fieldtype": "Date", "width": 125},
 		{
 			"fieldname": "name",
 			"label": _("Invoice"),
 			"fieldtype": "Link",
 			"options": "Sales Invoice",
-			"width": 170,
+			"width": 200,
 		},
 		{"fieldname": "party_name", "label": _("Customer"), "fieldtype": "Data", "width": 190},
-		{"fieldname": "bin_no", "label": _("BIN"), "fieldtype": "Data", "width": 130},
+		{"fieldname": "bin_no", "label": _("BIN"), "fieldtype": "Data", "width": 145, "align": "left"},
 		{"fieldname": "base_net_total", "label": _("Value before VAT"), **currency},
 		{"fieldname": "supplementary_duty", "label": _("Supplementary Duty"), **currency},
 		{"fieldname": "output_vat", "label": _("Output VAT"), **currency},
